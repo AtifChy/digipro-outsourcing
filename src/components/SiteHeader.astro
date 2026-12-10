@@ -1,21 +1,30 @@
 ---
-import { company } from '../content/company';
-import Icon from './Icon.astro';
+import { company } from "../content/company";
+import Icon from "./Icon.astro";
 
 const links = [
-  { label: 'Services', href: '#services' },
-  { label: 'Finance & Accounting', href: '#finance' },
-  { label: 'About', href: '#about' },
+  { label: "Services", href: "#services" },
+  { label: "Finance & Accounting", href: "#finance" },
+  { label: "About", href: "#about" },
 ];
 const contact = company.contacts[0];
 ---
 
 <div class="contact-strip hidden min-[52rem]:block">
   <div class="shell flex items-center justify-between gap-4">
-    <a class="icon-label" href="#offices"><Icon name="pin" />{company.offices.map(({ city }) => city).join(' · ')}</a>
+    <a class="icon-label" href="#offices">
+      <Icon name="pin" />
+      {company.offices.map(({ city }) => city).join(" · ")}
+    </a>
     <div class="flex items-center gap-6">
-      <a class="icon-label" href={'tel:' + contact.phone.replaceAll(' ', '')}><Icon name="phone" />{contact.phone}</a>
-      <a class="icon-label" href={'mailto:' + contact.email}><Icon name="mail" />{contact.email}</a>
+      <a class="icon-label" href={"tel:" + contact.phone.replaceAll(" ", "")}>
+        <Icon name="phone" />
+        {contact.phone}
+      </a>
+      <a class="icon-label" href={"mailto:" + contact.email}>
+        <Icon name="mail" />
+        {contact.email}
+      </a>
     </div>
   </div>
 </div>
@@ -24,53 +33,77 @@ const contact = company.contacts[0];
   <div class="shell masthead">
     <a class="brand" href="/" aria-label={company.name}>
       <img src="/digipro-icon-192.jpg" width="42" height="42" alt="" />
-      <span><strong>DigiPro</strong><span>Outsourcing Limited</span></span>
+      <span>
+        <strong>DigiPro</strong>
+        <span>Outsourcing Limited</span>
+      </span>
     </a>
 
     <nav class="desktop-nav hidden items-center min-[52rem]:flex" aria-label="Main navigation">
-      {links.map((link) => <a class="nav-link" href={link.href}>{link.label}</a>)}
-      <a class="action nav-action" href="#contact">Contact us</a>
+      {links.map((link) => (
+        <a class="nav-link" href={link.href}>
+          {link.label}
+        </a>
+      ))}
+      <a class="action nav-action" href="#contact">
+        Contact us
+      </a>
     </nav>
 
     <details class="mobile-nav min-[52rem]:hidden">
       <summary class="icon-label">
-        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <svg
+          aria-hidden="true"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        >
           <path class="menu-lines" d="M4 6h16M4 12h16M4 18h16" />
           <path class="close-lines" d="m6 6 12 12M18 6 6 18" />
         </svg>
         Menu
       </summary>
       <nav aria-label="Main navigation">
-        {links.map((link) => <a class="nav-link" href={link.href}>{link.label}</a>)}
-        <a class="action nav-action" href="#contact">Contact us</a>
+        {links.map((link) => (
+          <a class="nav-link" href={link.href}>
+            {link.label}
+          </a>
+        ))}
+        <a class="action nav-action" href="#contact">
+          Contact us
+        </a>
       </nav>
     </details>
   </div>
 </header>
 
 <script>
-  const menu = document.querySelector<HTMLDetailsElement>('.mobile-nav');
-  const toggle = menu?.querySelector('summary');
+  const menu = document.querySelector<HTMLDetailsElement>(".mobile-nav");
+  const toggle = menu?.querySelector("summary");
 
   if (menu && toggle) {
-    menu.addEventListener('click', (event) => {
+    menu.addEventListener("click", (event) => {
       if (event.target instanceof Element && event.target.closest('a[href^="#"]')) {
         menu.open = false;
       }
     });
 
-    document.addEventListener('click', (event) => {
+    document.addEventListener("click", (event) => {
       if (event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
     });
 
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && menu.open) {
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menu.open) {
         menu.open = false;
         toggle.focus({ preventScroll: true });
       }
     });
 
-    window.matchMedia('(min-width: 52rem)').addEventListener('change', () => {
+    window.matchMedia("(min-width: 52rem)").addEventListener("change", () => {
       menu.open = false;
     });
   }

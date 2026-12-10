@@ -2,7 +2,8 @@
 version: 1
 slug: "src-pages-index-astro"
 primary_target: "src/pages/index.astro"
-related_targets: ["src/styles/global.css","src/layouts/Layout.astro","src/components/SiteHeader.astro"]
+related_targets:
+  ["src/styles/global.css", "src/layouts/Layout.astro", "src/components/SiteHeader.astro"]
 ---
 
 # Homepage
