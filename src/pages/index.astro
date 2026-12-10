@@ -1,16 +1,229 @@
 ---
+import { company } from '../content/company';
+import Icon from '../components/Icon.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import Layout from '../layouts/Layout.astro';
+
+const description =
+  'Accountant-led outsourcing for finance, accounting, tax, internal controls, and business operations in Bangladesh and abroad.';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="DigiPro Outsourcing Limited | Finance & Business Process Outsourcing" description={description}>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <SiteHeader />
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="headline">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <h1 id="headline">Outsourcing for finance and operations.</h1>
+          <p>Accountant-led support for businesses in Bangladesh and abroad, from day-to-day accounting to regulatory reporting and process automation.</p>
+          <div class="hero-actions flex flex-wrap items-center gap-3">
+            <a class="action" href="#services">Our services</a>
+            <a class="action action-outline" href="#contact">Discuss your requirements</a>
+          </div>
+        </div>
+        <img class="hero-visual" src="/images/finance-operations.webp" alt="" width="1058" height="600" fetchpriority="high" decoding="async" />
+      </div>
+    </section>
+
+    <section class="service-field" aria-labelledby="services">
+      <div class="shell section service-columns">
+        <div>
+          <h2 id="services" tabindex="-1">Our Services</h2>
+          <p>DigiPro brings hands-on experience in finance, accounting, information systems, and management to the work it takes on for clients.</p>
+          <img class="services-visual" src="/images/services.webp" alt="Service operations illustration" width="1000" height="504" loading="lazy" decoding="async" />
+        </div>
+        <div class="service-groups">
+          {company.services.map((service) => (
+            <section>
+              <h3>{service.title}</h3>
+              {service.scope && <p class="service-scope">{service.scope}</p>}
+              <ul>{service.areas.map((area) => <li>{area}</li>)}</ul>
+            </section>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="finance-field" aria-labelledby="finance">
+      <div class="shell section">
+        <div class="section-heading">
+          <h2 id="finance" tabindex="-1">Finance &amp; Accounting</h2>
+          <p>DigiPro tailors finance delivery to your workflows and scales staffing as workloads change. Explore the work the team can take on across each process.</p>
+        </div>
+        <div class="process-list">
+          {company.financeProcesses.map((process) => (
+            <details>
+              <summary>
+                <span class="icon-label"><Icon name={process.icon} />{process.title}</span>
+                <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45">
+                  <path d="M5 12h14" />
+                  <path class="vertical-stroke" d="M12 5v14" />
+                </svg>
+              </summary>
+              <ul>{process.tasks.map((task) => <li>{task}</li>)}</ul>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" aria-labelledby="why-title">
+      <div class="section-heading">
+        <h2 id="why-title">Why work with DigiPro?</h2>
+      </div>
+      <dl class="advantages">
+        {company.advantages.map((advantage) => (
+          <div>
+            <dt class="icon-label"><Icon name={advantage.icon} />{advantage.title}</dt>
+            <dd>{advantage.description}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="platform-field" aria-labelledby="systems-title">
+      <div class="shell section">
+        <div class="section-heading">
+          <h2 id="systems-title">Systems we work with</h2>
+          <p>DigiPro works with customized systems used by clients, including platforms for accounting, procurement, HR, and automation.</p>
+        </div>
+        <ul class="platforms">
+          {company.platforms.map((platform) => (
+            <li>
+              <img src={`/images/platforms/${platform.mark}.webp`} width={platform.width} height={platform.height} alt="" loading="lazy" decoding="async" />
+              <span>{platform.name}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="shell section" aria-labelledby="about">
+      <div class="about-overview">
+        <h2 id="about" tabindex="-1">About Us</h2>
+        <div>
+          <p>DigiPro Outsourcing Limited provides business process outsourcing (BPO) to clients in Bangladesh and abroad. The team has worked with some of Bangladesh’s largest enterprises and has experience in North America-focused financial services.</p>
+          <ul>
+            {company.specializations.map((specialization) => <li>{specialization}</li>)}
+          </ul>
+        </div>
+      </div>
+      <h3 class="founders-heading">The founders</h3>
+      <div class="leaders">
+        {company.leaders.map((leader) => (
+          <article>
+            <figure class:list={['portrait', { 'portrait--loose-crop': leader.portrait.looseCrop }]}>
+              <img src={`/images/${leader.portrait.file}.webp`} width={leader.portrait.width} height={leader.portrait.height} loading="lazy" decoding="async" alt="" />
+            </figure>
+            <h4>{leader.name}</h4>
+            <p class="role">{leader.role}</p>
+            <p class="leader-overview">{leader.description}</p>
+            <details class="bio">
+              <summary>Experience and qualifications</summary>
+              {leader.experience.map((paragraph) => <p>{paragraph}</p>)}
+            </details>
+          </article>
+        ))}
+      </div>
+      <div class="team-profile">
+        <div>
+          <h3>Accountant-led teams</h3>
+          <p>DigiPro’s company profile lists more than 50 professionals working under the guidance of qualified accountants.</p>
+        </div>
+        <dl class="qualifications">
+          {company.qualifications.map((qualification) => (
+            <div><dt>{qualification.label}</dt><dd>{qualification.count}</dd></div>
+          ))}
+        </dl>
+      </div>
+      <div class="governance">
+        <h3 class="icon-label"><Icon name="layers" />Process governance</h3>
+        <div>
+          <p>The company profile records these governance practices and their status.</p>
+          <dl class="governance-status">
+            <div>
+              <dt>In practice</dt>
+              <dd><ul>{company.governance.inPractice.map((practice) => <li>{practice}</li>)}</ul></dd>
+            </div>
+            <div>
+              <dt>In progress</dt>
+              <dd>{company.governance.inProgress}</dd>
+            </div>
+            <div>
+              <dt>Also listed</dt>
+              <dd>{company.governance.other}</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+      <div class="governance">
+        <h3 class="icon-label"><Icon name="shield" />Data security and compliance</h3>
+        <div>
+          <p>DigiPro also supports SOX and internal control over financial reporting (ICFR) testing.</p>
+          <ul>{company.securityPractices.map((practice) => <li>{practice}</li>)}</ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-field" aria-labelledby="contact">
+      <div class="shell section contact-columns">
+        <div>
+          <h2 id="contact" tabindex="-1">Talk to DigiPro</h2>
+          <p>Tell us which processes you need help with, or reach our team directly.</p>
+          <ul class="contact-list">
+            {company.contacts.map((contact) => (
+              <li>
+                <strong>{contact.name}</strong>
+                <a class="icon-label" href={'mailto:' + contact.email}><Icon name="mail" />{contact.email}</a>
+                <a class="icon-label" href={'tel:' + contact.phone.replaceAll(' ', '')}><Icon name="phone" />{contact.phone}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <form name="inquiry" method="POST" action="/inquiry/received/" data-netlify="true" netlify-honeypot="bot-field">
+          <h3>Send an inquiry</h3>
+          <input type="hidden" name="form-name" value="inquiry" />
+          <label hidden>Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+          <div class="form-grid">
+            <label>Name <input name="name" autocomplete="name" maxlength="120" required /></label>
+            <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+          </div>
+          <label>Company <span>(optional)</span><input name="company" autocomplete="organization" maxlength="180" /></label>
+          <label>How can we help? <textarea name="message" rows="5" maxlength="3000" required></textarea></label>
+          <button class="action" type="submit">Send inquiry</button>
+          {import.meta.env.DEV && (
+            <p class="preview-note" role="status" id="preview-note" hidden>
+              This local preview cannot send inquiries. You can contact DigiPro by email or phone.
+            </p>
+          )}
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer" id="offices" tabindex="-1">
+    <a class="footer-brand icon-label" href="/">
+      <img src="/digipro-icon-192.jpg" width="40" height="40" loading="lazy" decoding="async" alt="" />
+      <span>{company.name}</span>
+    </a>
+    {company.offices.map((office) => (
+      <address>
+        <strong class="icon-label"><Icon name="pin" />{office.city}</strong>
+        <span>{office.address}</span>
+      </address>
+    ))}
+  </footer>
+</Layout>
+
+<script>
+  if (import.meta.env.DEV) {
+    const note = document.querySelector('#preview-note');
+    note?.closest('form')?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      note.removeAttribute('hidden');
+    });
+  }
+</script>

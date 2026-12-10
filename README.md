@@ -1,43 +1,19 @@
-# Astro Starter Kit: Minimal
+# DigiPro Outsourcing Limited
+
+The public company website is built with Astro and Tailwind CSS. Company content lives in `src/content/company.ts`. The homepage and inquiry confirmation use a shared Astro layout.
+
+## Development
 
 ```sh
-bun create astro@latest -- --template minimal
+bun install --frozen-lockfile
+bun run dev --background
+bun run build
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Build output is in `dist/`. Manage the background development server with `bun run astro dev status`, `bun run astro dev logs`, and `bun run astro dev stop`.
 
-## 🚀 Project Structure
+## Inquiry form
 
-Inside of your Astro project, you'll see the following folders and files:
+The form is configured for Netlify Forms. If deploying to Netlify, enable form detection before deploying the static build. In the Netlify dashboard, configure notifications for the `inquiry` form and verify delivery with a test inquiry. Local development validates form fields and displays a preview message.
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `bun install`             | Installs dependencies                            |
-| `bun dev`             | Starts local dev server at `localhost:4321`      |
-| `bun build`           | Build your production site to `./dist/`          |
-| `bun preview`         | Preview your build locally, before deploying     |
-| `bun astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `bun astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+The favicon and masthead mark come from the [DigiPro Global website](https://digipro-global.com/). The Source Serif 4 font license is included in `public/fonts/`.

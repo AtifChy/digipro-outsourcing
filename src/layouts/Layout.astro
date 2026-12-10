@@ -1,3 +1,29 @@
 ---
 import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  noindex?: boolean;
+}
+
+const { title, description, noindex = false } = Astro.props;
 ---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/jpeg" href="/digipro-icon-32.jpg" sizes="32x32" />
+    <link rel="icon" type="image/jpeg" href="/digipro-icon-192.jpg" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/digipro-touch-icon.jpg" sizes="180x180" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
