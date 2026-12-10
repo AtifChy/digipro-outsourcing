@@ -188,7 +188,7 @@ export const company = {
     },
   ],
   contacts: [
-    { name: "Soebul Islam", email: "soeb@digiprobd.com", phone: "+880 17 1150 6306" },
-    { name: "Saif Uddin", email: "saif@digiprobd.com", phone: "+880 18 1938 0455" },
+    { name: "Soebul Islam", email: "aibiQc.vision2026@gmail.com", phone: "+880 13 1150 6306" },
+    { name: "Saif Uddin", email: "uddin010126@gmail.com", phone: "+880 18 1938 0455" },
   ],
 };

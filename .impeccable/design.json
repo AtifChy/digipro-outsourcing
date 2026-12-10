@@ -32,6 +32,10 @@
           "oklch(95% 0.017 245)"
         ]
       },
+      "brand-mark": {
+        "role": "brand",
+        "displayName": "DigiPro Cyan"
+      },
       "on-primary": {
         "role": "primary",
         "displayName": "White",
@@ -261,7 +265,7 @@
       "Source Serif 4 headlines with system sans-serif copy and controls",
       "White and pale blue content sections, a navy opening, and blue actions",
       "Flat sections and square controls with generous margins",
-      "Company profile imagery and original logo colors"
+      "Company profile imagery and the original cyan DigiPro mark"
     ],
     "rules": [
       {

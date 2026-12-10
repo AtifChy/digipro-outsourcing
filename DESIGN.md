@@ -4,6 +4,7 @@ description: A business-journal design system for DigiPro’s public website.
 colors:
   primary: "#2672ab"
   primary-hover: "#185f94"
+  brand-mark: "#0098db"
   on-primary: "#ffffff"
   paper: "#ffffff"
   deep-paper: "#eef3f8"
@@ -113,7 +114,7 @@ Imagery comes from the company profile. The opening illustration sits on navy, t
 - Source Serif 4 headlines with system sans-serif copy and controls
 - White and pale blue content sections, a navy opening, and blue actions
 - Flat sections and square controls with generous margins
-- Company profile imagery and original logo colors
+- Company profile imagery and the original cyan DigiPro mark
 
 ## Colors
 
@@ -122,7 +123,7 @@ Imagery comes from the company profile. The opening illustration sits on navy, t
 - **Action Blue** fills primary actions throughout the site and marks direct contact links, keyboard focus, the form caret, and text selection.
 - **Deep Blue** deepens the primary button and direct contact links on hover.
 - **White** supplies text on blue actions and selection.
-- Gold is part of the original DigiPro mark.
+- **Cyan** is reserved for the DigiPro mark.
 - Governance uses green beside **In practice** and amber beside **In progress**. The labels convey status independently of color.
 
 ### Neutral
