@@ -1,5 +1,6 @@
 export const company = {
   name: 'DigiPro Outsourcing Limited',
+  teamSize: '50+',
   specializations: [
     'Finance and accounting',
     'Regulatory reporting for tax and VAT',
@@ -17,6 +18,7 @@ export const company = {
   services: [
     {
       title: 'Professional Services',
+      icon: 'report' as const,
       areas: [
         'Finance and accounting',
         'Tax',
@@ -28,6 +30,7 @@ export const company = {
     },
     {
       title: 'Manpower Supply',
+      icon: 'people' as const,
       areas: [
         'Finance and accounting',
         'Tax',
@@ -41,6 +44,7 @@ export const company = {
     },
     {
       title: 'Information Technology',
+      icon: 'monitor' as const,
       areas: [
         'Automation using AI and business intelligence',
         'Maintenance',
@@ -50,6 +54,7 @@ export const company = {
     },
     {
       title: 'Efficiency & Effectiveness Review',
+      icon: 'layers' as const,
       scope: 'For finance, accounting, and depot processes',
       areas: [
         'Build a structured inventory of processes',

@@ -143,6 +143,14 @@
           "oklch(85% 0.010 250.1)",
           "oklch(95% 0.004 250.1)"
         ]
+      },
+      "status-in-practice": {
+        "role": "semantic",
+        "displayName": "In practice green"
+      },
+      "status-in-progress": {
+        "role": "semantic",
+        "displayName": "In progress amber"
       }
     },
     "typographyMeta": {
@@ -248,7 +256,7 @@
   ],
   "narrative": {
     "northStar": "The Business Journal",
-    "overview": "White and pale blue organize the content below a navy opening. Navy serif headings and fine rules guide readers between service lists, finance workflows, and company evidence. Company-profile illustrations and original logos sit on surfaces matched to their colors.",
+    "overview": "White and pale blue organize the content below a navy opening. Navy serif headings and fine rules guide readers between service lists, finance processes, and company evidence. Company-profile illustrations and original logos sit on surfaces matched to their colors.",
     "keyCharacteristics": [
       "Source Serif 4 headlines with system sans-serif copy and controls",
       "White and pale blue content sections, a navy opening, and blue actions",

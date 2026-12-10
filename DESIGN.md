@@ -12,6 +12,8 @@ colors:
   rule: "#b3c0ce"
   field-border: "#6d8196"
   reverse-muted: "#cbd8e6"
+  status-in-practice: "#23734f"
+  status-in-progress: "#a3590d"
 typography:
   display:
     fontFamily: "Source Serif 4, Georgia, serif"
@@ -27,9 +29,9 @@ typography:
     letterSpacing: "-0.025em"
   title:
     fontFamily: "Source Serif 4, Georgia, serif"
-    fontSize: "2rem"
+    fontSize: "2.25rem"
     fontWeight: 600
-    lineHeight: 1.02
+    lineHeight: 1.15
     letterSpacing: "-0.025em"
   body:
     fontFamily: "-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji"
@@ -47,9 +49,15 @@ typography:
     lineHeight: 1.35
   process-title:
     fontFamily: "Source Serif 4, Georgia, serif"
-    fontSize: "2.25rem"
+    fontSize: "2rem"
     fontWeight: 600
-    lineHeight: 1.15
+    lineHeight: 1.02
+  team-total-min:
+    fontSize: "2.75rem"
+  team-total-max:
+    fontSize: "4.25rem"
+  qualification-count:
+    fontSize: "1.85rem"
 rounded:
   square: "0px"
 spacing:
@@ -115,6 +123,7 @@ Imagery comes from the company profile. The opening illustration sits on navy, t
 - **Deep Blue** deepens the primary button and direct contact links on hover.
 - **White** supplies text on blue actions and selection.
 - Gold is part of the original DigiPro mark.
+- Governance uses green beside **In practice** and amber beside **In progress**. The labels convey status independently of color.
 
 ### Neutral
 
@@ -133,7 +142,7 @@ Source Serif 4 at weight 600 gives headlines and indexed titles the feel of prin
 
 - **Display** scales from 2.8rem to 6rem, with 0.98 line height and tight tracking.
 - **Headline** scales from 2.15rem to 4.25rem. **Title** scales from 1.4rem to 2rem. Both use 1.02 line height.
-- **Process title** scales from 1.48rem to 2.25rem with extra line height for wrapping inside a disclosure row.
+- **Process title** uses the section title scale of 1.4rem to 2rem. Team totals and qualification counts use tabular numerals.
 - **Body** uses 1rem with 1.6 line height. Paragraphs cap at 70ch, with shorter measures for section introductions.
 - **Labels** use compact, semibold sans-serif in sentence case. Qualification counts use tabular numerals.
 
@@ -169,9 +178,9 @@ The company mark and stacked wordmark sit beside service, finance, and company l
 
 A ruled native disclosure pairs a line icon and serif process title with a trailing plus. The pale-blue row fills with white on hover. In the open state the indicator becomes a minus, and the scope appears in an inset list beneath the title.
 
-### Service entries and qualifications
+### Service entries, qualifications, and governance
 
-Service entries use navy serif titles and muted sans-serif lists on white. Fine rules divide the entries. Qualifications use a ruled list with right-aligned tabular numerals.
+The service introduction pairs the section heading with its illustration. The lists below use the full section width, with two columns on larger screens and one on phones. Service entries pair distinct line icons with navy serif titles, and the lists and scope descriptions align to the title text. Team size and the six qualification counts use a numeric hierarchy and visible labels. The governance board groups practices under written status labels.
 
 ### Platform tiles and leadership profiles
 

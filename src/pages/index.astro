@@ -29,16 +29,18 @@ const description =
     </section>
 
     <section class="service-field" aria-labelledby="services">
-      <div class="shell section service-columns">
-        <div>
-          <h2 id="services" tabindex="-1">Our Services</h2>
-          <p>DigiPro brings hands-on experience in finance, accounting, information systems, and management to the work it takes on for clients.</p>
+      <div class="shell section">
+        <div class="service-intro">
+          <div>
+            <h2 id="services" tabindex="-1">Our Services</h2>
+            <p>DigiPro brings hands-on experience in finance, accounting, information systems, and management to the work it takes on for clients.</p>
+          </div>
           <img class="services-visual" src="/images/services.webp" alt="Service operations illustration" width="1000" height="504" loading="lazy" decoding="async" />
         </div>
         <div class="service-groups">
           {company.services.map((service) => (
             <section>
-              <h3>{service.title}</h3>
+              <h3 class="icon-label"><Icon name={service.icon} />{service.title}</h3>
               {service.scope && <p class="service-scope">{service.scope}</p>}
               <ul>{service.areas.map((area) => <li>{area}</li>)}</ul>
             </section>
@@ -49,7 +51,7 @@ const description =
 
     <section class="finance-field" aria-labelledby="finance">
       <div class="shell section">
-        <div class="section-heading">
+        <div class="section-heading section-heading--finance">
           <h2 id="finance" tabindex="-1">Finance &amp; Accounting</h2>
           <p>DigiPro tailors finance delivery to your workflows and scales staffing as workloads change. Explore the work the team can take on across each process.</p>
         </div>
@@ -131,7 +133,8 @@ const description =
       <div class="team-profile">
         <div>
           <h3>Accountant-led teams</h3>
-          <p>DigiPro’s company profile lists more than 50 professionals working under the guidance of qualified accountants.</p>
+          <p class="team-headcount"><strong>{company.teamSize}</strong> <span>professionals</span></p>
+          <p>Qualified accountants guide service delivery, according to the company profile.</p>
         </div>
         <dl class="qualifications">
           {company.qualifications.map((qualification) => (
@@ -144,16 +147,16 @@ const description =
         <div>
           <p>The company profile records these governance practices and their status.</p>
           <dl class="governance-status">
-            <div>
+            <div class="governance-active">
               <dt>In practice</dt>
               <dd><ul>{company.governance.inPractice.map((practice) => <li>{practice}</li>)}</ul></dd>
             </div>
-            <div>
+            <div class="governance-progress">
               <dt>In progress</dt>
               <dd>{company.governance.inProgress}</dd>
             </div>
             <div>
-              <dt>Also listed</dt>
+              <dt>Not yet started</dt>
               <dd>{company.governance.other}</dd>
             </div>
           </dl>
