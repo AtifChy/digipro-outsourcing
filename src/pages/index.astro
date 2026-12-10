@@ -228,9 +228,18 @@ const description =
                 <summary aria-label={`Experience and qualifications for ${leader.name}`}>
                   Experience and qualifications
                 </summary>
-                {leader.experience.map((paragraph) => (
-                  <p>{paragraph}</p>
-                ))}
+                <h5 class="mt-3 font-semibold">Career highlights</h5>
+                <ul class="mt-1 max-w-[65ch] list-disc space-y-1.5 pl-5 text-muted-ink">
+                  {leader.experience.map((highlight) => (
+                    <li>{highlight}</li>
+                  ))}
+                </ul>
+                <h5 class="mt-4 font-semibold">Qualifications</h5>
+                <ul class="mt-1 max-w-[65ch] list-disc space-y-1.5 pl-5 text-muted-ink">
+                  {leader.qualifications.map((qualification) => (
+                    <li>{qualification}</li>
+                  ))}
+                </ul>
               </details>
             </div>
           </article>

@@ -156,11 +156,17 @@ export const company = {
       specialty: "Bangladesh tax and VAT expert",
       portrait: { file: "saif-uddin", width: 322, height: 382, looseCrop: true },
       description:
-        "Brings more than 25 years of experience across KPMG Bangladesh and Malaysia, including service as a Director at KPMG Bangladesh.",
+        "Former Director at KPMG Bangladesh with more than 25 years of experience across KPMG in Bangladesh and Malaysia.",
       experience: [
-        "He led audit, tax, and advisory functions at KPMG's Chattogram office for more than eight years. His expertise includes audit, direct and indirect tax, transaction services, valuation, process development, and information systems audit. He also managed outsourced back-office operations for several foreign subsidiaries.",
-        "His biography in the company profile lists prior client work for BATBC, Unilever, James Finlay, KAFCO, and Youngone Group.",
-        "His qualifications include FCA (ICAB), ACA (England and Wales), and Certified Information Systems Auditor (CISA, USA).",
+        "Led audit, tax, and advisory at KPMG’s Chattogram office for more than eight years.",
+        "Managed outsourced back-office operations for several foreign subsidiaries.",
+        "Worked across audit, direct and indirect tax, transaction services, valuation, process development, and information systems audit.",
+        "Past clients include BATBC, Unilever, James Finlay, KAFCO, and Youngone Group.",
+      ],
+      qualifications: [
+        "Fellow Chartered Accountant (FCA), Institute of Chartered Accountants of Bangladesh",
+        "Associate Chartered Accountant (ACA), England and Wales",
+        "Certified Information Systems Auditor (CISA), USA",
       ],
     },
     {
@@ -169,11 +175,17 @@ export const company = {
       specialty: "BPO leadership",
       portrait: { file: "soebul-islam", width: 290, height: 297 },
       description:
-        "Brings 25 years of experience across telecom, outsourcing, multinational companies, and consulting for healthcare and financial institutions, including 20 years with Grameenphone and Telenor business units.",
+        "Has 25 years of experience across telecom, outsourcing, multinational companies, and consulting in healthcare and financial services, including 20 years with Grameenphone and Telenor business units.",
       experience: [
-        "He has led outsourcing work in Bangladesh and internationally. His expertise includes finance and accounting operations, transformation and change management, project management, and process simplification.",
-        "His past work includes assignments with Telenor business units in Serbia and Montenegro, Accenture, Unilever, Youngone Group, and Asian Development Bank consultancies.",
-        "He holds an MBA in Accounting from the University of Chittagong, completed part of his chartered accountancy training with KPMG Bangladesh, and is an Associate Financial Accountant (UK). He trained on site at London Business School and at Telenor headquarters in Oslo.",
+        "Led outsourcing work in Bangladesh and internationally, with expertise in finance and accounting operations, transformation, change management, project management, and process simplification.",
+        "Worked as a Transition and Operations Associate Manager at Accenture on assignments involving Grameenphone and Telenor’s businesses in Serbia and Montenegro.",
+        "Other assignments included work with Unilever, Youngone Group, and Asian Development Bank consultancies.",
+      ],
+      qualifications: [
+        "MBA in Accounting, University of Chittagong",
+        "Chartered Accountancy (Intermediate), KPMG Bangladesh",
+        "Associate Financial Accountant (AFA), UK",
+        "Leadership and functional training at London Business School and Telenor headquarters in Oslo",
       ],
     },
   ],
