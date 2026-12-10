@@ -1,6 +1,18 @@
 @import "tailwindcss";
 @import "@fontsource-variable/source-serif-4";
 
+@theme {
+  --color-paper: #ffffff;
+  --color-paper-deep: #eef3f8;
+  --color-ink: #10243a;
+  --color-muted-ink: #465b71;
+  --color-line: #b3c0ce;
+  --color-field-border: #6d8196;
+  --color-accent: #2672ab;
+  --color-accent-hover: #185f94;
+  --font-display: "Source Serif 4 Variable", Georgia, serif;
+}
+
 :root {
   color-scheme: light;
   --paper: #ffffff;
@@ -502,7 +514,23 @@ h3 {
 }
 
 .founders-heading {
-  margin-top: clamp(2.4rem, 5vw, 4.3rem);
+  max-width: 14ch;
+  margin-top: 0;
+}
+
+.founders-intro {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: clamp(3.5rem, 7vw, 6rem);
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.founders-intro p {
+  max-width: 34ch;
+  color: var(--muted-ink);
 }
 
 .team-profile {
@@ -510,8 +538,7 @@ h3 {
   grid-template-columns: 2fr 3fr;
   gap: 1.1rem 2rem;
   margin-top: 2.5rem;
-  padding-top: 3rem;
-  border-top: 1px solid var(--line);
+  padding-top: 0;
 }
 
 .team-profile>div>p {
@@ -574,16 +601,36 @@ h3 {
 }
 
 .leaders {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.4rem 2rem;
-  margin-top: 1.15rem;
+  margin-top: 0;
 }
 
 .leaders article {
-  border-top: 1px solid var(--line);
-  padding-top: 1rem;
+  display: grid;
+  grid-template-columns: minmax(14rem, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7rem);
   min-width: 0;
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.leaders .leader--reverse {
+  grid-template-columns: minmax(0, 1.15fr) minmax(14rem, 0.85fr);
+}
+
+.leader--reverse .portrait {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.leader--reverse .leader-copy {
+  grid-column: 1;
+  grid-row: 1;
+  padding-left: clamp(0rem, 5vw, 5rem);
+}
+
+.leader-copy {
+  max-width: 43rem;
 }
 
 .leaders h4 {
@@ -592,12 +639,22 @@ h3 {
 }
 
 .portrait {
-  width: clamp(7.25rem, 18vw, 10.75rem);
+  width: clamp(10rem, 22vw, 15rem);
   aspect-ratio: 1;
-  margin-bottom: 0.8rem;
+  justify-self: center;
+  margin: 0;
   border-radius: 50%;
   background: var(--paper-deep);
   overflow: hidden;
+}
+
+.leader-index {
+  margin-bottom: 0.8rem;
+  color: var(--accent-hover);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
 }
 
 .portrait img {
@@ -618,6 +675,15 @@ h3 {
 .leader-overview {
   margin-top: 0.65rem;
   color: var(--muted-ink);
+  max-width: 48ch;
+}
+
+.leader-specialty {
+  margin-top: 0.85rem;
+  color: var(--accent-hover);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.015em;
 }
 
 .role {
@@ -638,6 +704,7 @@ h3 {
   font-weight: 650;
   text-underline-offset: 0.2em;
   text-decoration: underline;
+  color: var(--accent-hover);
 }
 
 .bio p {
@@ -883,6 +950,30 @@ textarea {
   .team-profile,
   .about-overview {
     grid-template-columns: 1fr;
+  }
+
+  .founders-intro {
+    align-items: start;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .leaders article,
+  .leaders .leader--reverse {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 1.5rem;
+  }
+
+  .leaders .portrait,
+  .leaders .leader--reverse .portrait {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .leaders .leader-copy,
+  .leaders .leader--reverse .leader-copy {
+    grid-column: 2;
+    padding-left: 0;
   }
 
   .services-visual {

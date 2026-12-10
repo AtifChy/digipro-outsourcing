@@ -194,10 +194,13 @@ const description =
           </ul>
         </div>
       </div>
-      <h3 class="founders-heading">The founders</h3>
+      <div class="founders-intro">
+        <h3 class="founders-heading">Our founders</h3>
+        <p>Meet the founders guiding DigiPro’s finance, tax, and outsourcing work.</p>
+      </div>
       <div class="leaders">
-        {company.leaders.map((leader) => (
-          <article>
+        {company.leaders.map((leader, index) => (
+          <article class:list={["leader", { "leader--reverse": index % 2 === 1 }]}>
             <figure
               class:list={[
                 "portrait",
@@ -215,15 +218,21 @@ const description =
                 alt=""
               />
             </figure>
-            <h4>{leader.name}</h4>
-            <p class="role">{leader.role}</p>
-            <p class="leader-overview">{leader.description}</p>
-            <details class="bio">
-              <summary>Experience and qualifications</summary>
-              {leader.experience.map((paragraph) => (
-                <p>{paragraph}</p>
-              ))}
-            </details>
+            <div class="leader-copy">
+              <p class="leader-index">DigiPro leadership</p>
+              <h4>{leader.name}</h4>
+              <p class="role">{leader.role}</p>
+              <p class="leader-specialty">{leader.specialty}</p>
+              <p class="leader-overview">{leader.description}</p>
+              <details class="bio">
+                <summary aria-label={`Experience and qualifications for ${leader.name}`}>
+                  Experience and qualifications
+                </summary>
+                {leader.experience.map((paragraph) => (
+                  <p>{paragraph}</p>
+                ))}
+              </details>
+            </div>
           </article>
         ))}
       </div>
@@ -299,15 +308,8 @@ const description =
             ))}
           </ul>
         </div>
-        <form
-          name="inquiry"
-          method="POST"
-          action="/inquiry/received/"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-        >
+        <form name="inquiry" method="POST" action="/api/inquiry.php">
           <h3>Send an inquiry</h3>
-          <input type="hidden" name="form-name" value="inquiry" />
           <label hidden>
             Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off" />
           </label>
@@ -342,14 +344,7 @@ const description =
 
   <footer class="shell site-footer" id="offices" tabindex="-1">
     <a class="footer-brand icon-label" href="/">
-      <img
-        src="/digipro-mark.svg"
-        width="40"
-        height="40"
-        loading="lazy"
-        decoding="async"
-        alt=""
-      />
+      <img src="/digipro-mark.svg" width="40" height="40" loading="lazy" decoding="async" alt="" />
       <span>{company.name}</span>
     </a>
     {company.offices.map((office) => (

@@ -153,11 +153,12 @@ export const company = {
     {
       name: "Mohammad Saif Uddin, FCA",
       role: "Chairman",
+      specialty: "Bangladesh tax and VAT expert",
       portrait: { file: "saif-uddin", width: 322, height: 382, looseCrop: true },
       description:
-        "Has more than 20 years of professional experience across KPMG in Bangladesh and Malaysia, including more than eight years leading audit, tax, and advisory work at its Chattogram office.",
+        "Brings more than 25 years of experience across KPMG Bangladesh and Malaysia, including service as a Director at KPMG Bangladesh.",
       experience: [
-        "His expertise includes audit, direct and indirect tax, transaction services, valuation, process development, and information systems audit. He has managed full outsourced back-office operations for several foreign subsidiaries.",
+        "He led audit, tax, and advisory functions at KPMG's Chattogram office for more than eight years. His expertise includes audit, direct and indirect tax, transaction services, valuation, process development, and information systems audit. He also managed outsourced back-office operations for several foreign subsidiaries.",
         "His biography in the company profile lists prior client work for BATBC, Unilever, James Finlay, KAFCO, and Youngone Group.",
         "His qualifications include FCA (ICAB), ACA (England and Wales), and Certified Information Systems Auditor (CISA, USA).",
       ],
@@ -165,9 +166,10 @@ export const company = {
     {
       name: "Md. Soebul Islam",
       role: "Managing Director",
+      specialty: "BPO leadership",
       portrait: { file: "soebul-islam", width: 290, height: 297 },
       description:
-        "Has 20 years of experience across telecom, outsourcing, work with multinational companies, and consulting for healthcare and financial institutions. That includes 16 years with Grameenphone and Telenor business units.",
+        "Brings 25 years of experience across telecom, outsourcing, multinational companies, and consulting for healthcare and financial institutions, including 20 years with Grameenphone and Telenor business units.",
       experience: [
         "He has led outsourcing work in Bangladesh and internationally. His expertise includes finance and accounting operations, transformation and change management, project management, and process simplification.",
         "His past work includes assignments with Telenor business units in Serbia and Montenegro, Accenture, Unilever, Youngone Group, and Asian Development Bank consultancies.",
