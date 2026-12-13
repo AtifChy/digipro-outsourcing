@@ -71,7 +71,7 @@ const inquiryField =
     </section>
 
     <section aria-labelledby="services">
-      <div class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]">
+      <div class="py-section mx-auto w-[min(calc(100%-2*var(--spacing-gutter)),80rem)]">
         <div class="grid grid-cols-[1fr_1fr] items-start gap-[clamp(1.5rem,4vw,4rem)] [@media(width<=46rem)]:grid-cols-1">
           <div>
             <h2 id="services" tabindex="-1">
@@ -101,11 +101,11 @@ const inquiryField =
                 {service.title}
               </h3>
               {service.scope && (
-                <p class="text-muted-ink mt-[0.4rem] ml-[calc(24px_+_0.65rem)]">
+                <p class="text-muted-ink mt-[0.4rem] ml-[calc(24px+0.65rem)]">
                   {service.scope}
                 </p>
               )}
-              <ul class="text-muted-ink mt-[0.65rem] ml-[calc(24px_+_0.65rem)] grid list-disc gap-[0.2rem] pl-[1.1rem]">
+              <ul class="text-muted-ink mt-[0.65rem] ml-[calc(24px+0.65rem)] grid list-disc gap-[0.2rem] pl-[1.1rem]">
                 {service.areas.map((area) => (
                   <li>{area}</li>
                 ))}
@@ -117,11 +117,11 @@ const inquiryField =
     </section>
 
     <section class="bg-paper-deep" aria-labelledby="finance">
-      <div class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]">
+      <div class="py-section mx-auto w-[min(calc(100%-2*var(--spacing-gutter)),80rem)]">
         <div class="grid grid-cols-[3fr_2fr] items-start gap-x-8 gap-y-[0.8rem] [@media(width<=46rem)]:grid-cols-1">
           <h2
             id="finance"
-            class="scroll-mt-[calc(var(--spacing-masthead)_+_2rem)]"
+            class="scroll-mt-[calc(var(--spacing-masthead)+2rem)]"
             tabindex="-1"
           >
             Finance &amp; Accounting
@@ -165,7 +165,7 @@ const inquiryField =
     </section>
 
     <section
-      class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]"
+      class="py-section mx-auto w-[min(calc(100%-2*var(--spacing-gutter)),80rem)]"
       aria-labelledby="why-title"
     >
       <div class="grid grid-cols-[3fr_2fr] items-end gap-x-8 gap-y-[0.8rem] [@media(width<=46rem)]:grid-cols-1">
@@ -187,7 +187,7 @@ const inquiryField =
     </section>
 
     <section class="bg-paper-deep" aria-labelledby="systems-title">
-      <div class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]">
+      <div class="py-section mx-auto w-[min(calc(100%-2*var(--spacing-gutter)),80rem)]">
         <div class="grid grid-cols-[3fr_2fr] items-end gap-x-8 gap-y-[0.8rem] [@media(width<=46rem)]:grid-cols-1">
           <h2 id="systems-title">Systems we work with</h2>
           <p class="text-muted-ink max-w-[39ch]">
@@ -197,7 +197,7 @@ const inquiryField =
         </div>
         <ul class="border-line bg-line mt-[clamp(1.5rem,4vw,3rem)] grid grid-cols-4 gap-px border [@media(width<=34rem)]:grid-cols-2">
           {company.platforms.map((platform) => (
-            <li class="bg-paper grid min-h-[7.5rem] content-center justify-items-center gap-2 p-[0.8rem]">
+            <li class="bg-paper grid min-h-30 content-center justify-items-center gap-2 p-[0.8rem]">
               <img
                 src={`/images/platforms/${platform.mark}.webp`}
                 width={platform.width}
@@ -217,7 +217,7 @@ const inquiryField =
     </section>
 
     <section
-      class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]"
+      class="py-section mx-auto w-[min(calc(100%-2*var(--spacing-gutter)),80rem)]"
       aria-labelledby="about"
     >
       <div class="grid grid-cols-[2fr_3fr] gap-x-8 gap-y-[0.8rem] [@media(width<=46rem)]:grid-cols-1">
@@ -257,9 +257,9 @@ const inquiryField =
           >
             <figure
               class:list={[
-                "bg-paper-deep aspect-square w-[clamp(10rem,22vw,15rem)] justify-self-center overflow-hidden rounded-full [@media(width<=46rem)]:col-[1] [@media(width<=46rem)]:justify-self-start",
+                "bg-paper-deep aspect-square w-[clamp(10rem,22vw,15rem)] justify-self-center overflow-hidden rounded-full [@media(width<=46rem)]:col-1 [@media(width<=46rem)]:justify-self-start",
                 index % 2 === 1 &&
-                  "col-[2] row-[1] [@media(width<=34rem)]:row-auto",
+                  "col-2 row-1 [@media(width<=34rem)]:row-auto",
               ]}
             >
               <img
@@ -279,12 +279,12 @@ const inquiryField =
             </figure>
             <div
               class:list={[
-                "max-w-[43rem] [@media(34rem<width<=46rem)]:col-[2] [@media(width<=34rem)]:col-[1]",
+                "max-w-172 [@media(34rem<width<=46rem)]:col-2 [@media(width<=34rem)]:col-1",
                 index % 2 === 1 &&
-                  "col-[1] row-[1] pl-[clamp(0rem,5vw,5rem)] [@media(width<=34rem)]:row-auto [@media(width<=46rem)]:pl-0",
+                  "col-1 row-1 pl-[clamp(0rem,5vw,5rem)] [@media(width<=34rem)]:row-auto [@media(width<=46rem)]:pl-0",
               ]}
             >
-              <h4 class="font-display text-[clamp(1.4rem,2.5vw,2rem)] leading-[1.02] font-semibold tracking-[-0.025em]">
+              <h4 class="font-display text-[clamp(1.4rem,2.5vw,2rem)] leading-[1.02] font-semibold tracking-tight">
                 {leader.name}
               </h4>
               <p class="mt-[0.4rem] text-[0.88rem] font-bold">{leader.role}</p>
@@ -344,7 +344,7 @@ const inquiryField =
               <dt class="text-muted-ink text-[0.92rem] leading-[1.35] wrap-anywhere">
                 {qualification.label}
               </dt>
-              <dd class="font-display text-ink row-[1] text-[1.85rem] leading-none font-semibold tabular-nums">
+              <dd class="font-display text-ink row-1 text-[1.85rem] leading-none font-semibold tabular-nums">
                 {qualification.count}
               </dd>
             </div>
@@ -388,7 +388,7 @@ const inquiryField =
     </section>
 
     <section class="bg-paper-deep" aria-labelledby="contact">
-      <div class="py-section mx-auto grid min-h-[calc(100svh_-_var(--spacing-masthead)_+_1rem)] w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)] grid-cols-[1fr_1.2fr] content-start gap-x-[clamp(2.75rem,8vw,8rem)] gap-y-11 [@media(width<=46rem)]:grid-cols-1">
+      <div class="py-section mx-auto grid min-h-[calc(100svh-var(--spacing-masthead)+1rem)] w-[min(calc(100%-2*var(--spacing-gutter)),80rem)] grid-cols-[1fr_1.2fr] content-start gap-x-[clamp(2.75rem,8vw,8rem)] gap-y-11 [@media(width<=46rem)]:grid-cols-1">
         <div>
           <h2 id="contact" tabindex="-1">
             Contact DigiPro
@@ -402,7 +402,7 @@ const inquiryField =
               <strong class="mb-[0.15rem]">Email</strong>
               {company.contacts.email.map((email) => (
                 <a
-                  class="text-accent decoration-accent hover:text-accent-hover inline-flex min-h-[2.1rem] w-fit items-center gap-[0.65rem] [overflow-wrap:anywhere] underline underline-offset-[0.2em] hover:underline-offset-[0.25em] [&_svg]:size-4"
+                  class="text-accent decoration-accent hover:text-accent-hover inline-flex min-h-[2.1rem] w-fit items-center gap-[0.65rem] wrap-anywhere underline underline-offset-[0.2em] hover:underline-offset-[0.25em] [&_svg]:size-4"
                   href={"mailto:" + email}
                 >
                   <Icon name="mail" />
@@ -414,7 +414,7 @@ const inquiryField =
               <strong class="mb-[0.15rem]">Phone</strong>
               {company.contacts.phone.map((phone) => (
                 <a
-                  class="text-accent decoration-accent hover:text-accent-hover inline-flex min-h-[2.1rem] w-fit items-center gap-[0.65rem] [overflow-wrap:anywhere] underline underline-offset-[0.2em] hover:underline-offset-[0.25em] [&_svg]:size-4"
+                  class="text-accent decoration-accent hover:text-accent-hover inline-flex min-h-[2.1rem] w-fit items-center gap-[0.65rem] wrap-anywhere underline underline-offset-[0.2em] hover:underline-offset-[0.25em] [&_svg]:size-4"
                   href={"tel:" + phone.replaceAll(" ", "")}
                 >
                   <Icon name="phone" />
@@ -500,7 +500,7 @@ const inquiryField =
   </main>
 
   <footer
-    class="mx-auto grid w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)] grid-cols-3 gap-x-8 gap-y-[1.3rem] py-[2.3rem] text-[0.94rem] [@media(34rem<width<=46rem)]:grid-cols-2 [@media(width<=34rem)]:grid-cols-1"
+    class="mx-auto grid w-[min(calc(100%-2*var(--spacing-gutter)),80rem)] grid-cols-3 gap-x-8 gap-y-[1.3rem] py-[2.3rem] text-[0.94rem] [@media(34rem<width<=46rem)]:grid-cols-2 [@media(width<=34rem)]:grid-cols-1"
     id="offices"
     tabindex="-1"
   >
