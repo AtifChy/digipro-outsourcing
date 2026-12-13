@@ -211,7 +211,8 @@ export const company = {
     },
   ],
   contacts: {
-    email: ["aibiQc.vision2026@gmail.com", "uddin010126@gmail.com"],
+    // email: ["aibiQc.vision2026@gmail.com", "uddin010126@gmail.com"],
+    email: ["contact@digipro-outsourcing.com"],
     phone: ["+880 13 1150 6306", "+880 18 1938 0455"],
   },
 };

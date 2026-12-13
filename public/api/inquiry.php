@@ -1,6 +1,11 @@
 <?php
 require __DIR__ . '/vendor/autoload.php';
 
+// The PHP endpoint sits two directories below the private app root:
+// repository root locally, or the directory above public_html on cPanel.
+$dotenv = Dotenv\Dotenv::createUnsafeImmutable(dirname(__DIR__, 2));
+$dotenv->safeLoad();
+
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
@@ -38,13 +43,30 @@ if (
     exit('Please provide a valid name, email, and message.');
 }
 
-// --- SMTP Configuration (replace with your cPanel email details) ---
-$smtpHost = 'mail.digipro-outsourcing.com';
-$smtpPort = 465; // 465 for SSL, 587 for TLS
-$smtpUser = 'noreply@digipro-outsourcing.com';
-$smtpPass = 'Pass@2026@digipro';
-$recipientEmail = 'aibiQc.vision2026@gmail.com';
-// ------------------------------------------------------------------
+// SMTP credentials must be supplied by the PHP runtime environment.
+$smtpHost = trim((string) getenv('SMTP_HOST'));
+$smtpPortValue = trim((string) getenv('SMTP_PORT'));
+$smtpUser = trim((string) getenv('SMTP_USER'));
+$smtpPass = (string) getenv('SMTP_PASSWORD');
+$smtpFrom = trim((string) (getenv('SMTP_FROM') ?: $smtpUser));
+$recipientEmail = trim((string) getenv('SMTP_TO'));
+
+if (
+    $smtpHost === '' ||
+    $smtpPortValue === '' ||
+    !ctype_digit($smtpPortValue) ||
+    !in_array((int) $smtpPortValue, [465, 587], true) ||
+    $smtpUser === '' ||
+    $smtpPass === '' ||
+    !filter_var($smtpFrom, FILTER_VALIDATE_EMAIL) ||
+    !filter_var($recipientEmail, FILTER_VALIDATE_EMAIL)
+) {
+    error_log('Inquiry mail is unavailable because the SMTP environment is incomplete or invalid.');
+    http_response_code(500);
+    exit('Unable to send inquiry right now. Please try again later.');
+}
+
+$smtpPort = (int) $smtpPortValue;
 
 $mail = new PHPMailer(true);
 
@@ -61,7 +83,7 @@ try {
     $mail->CharSet = 'UTF-8';
     $mail->isHTML(false);
 
-    $mail->setFrom($smtpUser, 'DigiPro Website');
+    $mail->setFrom($smtpFrom, 'DigiPro Website');
     $mail->addAddress($recipientEmail);
     $mail->addReplyTo($email, $name);
 

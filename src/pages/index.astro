@@ -18,7 +18,7 @@ const inquiryField =
   description={description}
 >
   <a
-    class="bg-paper left-gutter fixed inset-x-auto top-0 z-40 translate-y-[-125%] px-4 py-[0.65rem] focus:translate-y-0"
+    class="bg-paper left-gutter fixed inset-x-auto top-0 z-40 translate-y-[-125%] px-4 py-icon focus:translate-y-0"
     href="#main"
   >
     Skip to content
@@ -40,11 +40,15 @@ const inquiryField =
             Outsourcing for finance and operations.
           </h1>
           <p class="text-light-muted mt-[1.1rem] max-w-[49ch] text-[clamp(1rem,1.45vw,1.2rem)]">
-            Accountant-led support for businesses in Bangladesh and abroad, from day-to-day
-            accounting to regulatory reporting and process automation.
+            Accountant-led support for businesses in Bangladesh and abroad, from
+            day-to-day accounting to regulatory reporting and process
+            automation.
           </p>
           <div class="mt-[clamp(1.35rem,2.5vw,2rem)] flex flex-wrap items-center gap-3">
-            <Action href="#services" class="border-accent min-h-12 w-fit border">
+            <Action
+              href="#services"
+              class="border-accent min-h-12 w-fit border"
+            >
               Our services
             </Action>
             <Action href="#contact" outline class="min-h-12 w-fit">
@@ -72,8 +76,9 @@ const inquiryField =
               Our Services
             </h2>
             <p class="text-muted-ink mt-[0.8rem] max-w-[46ch]">
-              DigiPro brings hands-on experience in finance, accounting, information systems, and
-              management to the work it takes on for clients.
+              DigiPro brings hands-on experience in finance, accounting,
+              information systems, and management to the work it takes on for
+              clients.
             </p>
           </div>
           <img
@@ -94,9 +99,11 @@ const inquiryField =
                 {service.title}
               </h3>
               {service.scope && (
-                <p class="text-muted-ink mt-[0.4rem] ml-[calc(24px+0.65rem)]">{service.scope}</p>
+                <p class="text-muted-ink mt-[0.4rem] ml-[calc(24px+0.65rem)]">
+                  {service.scope}
+                </p>
               )}
-              <ul class="text-muted-ink mt-[0.65rem] ml-[calc(24px+0.65rem)] grid list-disc gap-[0.2rem] pl-[1.1rem]">
+              <ul class="text-muted-ink mt-icon ml-[calc(24px+0.65rem)] grid list-disc gap-[0.2rem] pl-[1.1rem]">
                 {service.areas.map((area) => (
                   <li>{area}</li>
                 ))}
@@ -114,8 +121,9 @@ const inquiryField =
             Finance &amp; Accounting
           </h2>
           <p class="text-muted-ink max-w-[39ch]">
-            DigiPro tailors finance delivery to your workflows and scales staffing as workloads
-            change. Explore the work the team can take on across each process.
+            DigiPro tailors finance delivery to your workflows and scales
+            staffing as workloads change. Explore the work the team can take on
+            across each process.
           </p>
         </div>
         <div class="border-line mt-[clamp(1.45rem,3vw,2.5rem)] border-t">
@@ -161,7 +169,9 @@ const inquiryField =
               <Icon name={advantage.icon} />
               {advantage.title}
             </dt>
-            <dd class="text-muted-ink mt-2 ml-[2.15rem]">{advantage.description}</dd>
+            <dd class="text-muted-ink mt-2 ml-[2.15rem]">
+              {advantage.description}
+            </dd>
           </div>
         ))}
       </dl>
@@ -172,8 +182,8 @@ const inquiryField =
         <div class="stacked:grid-cols-1 grid grid-cols-[3fr_2fr] items-end gap-x-8 gap-y-[0.8rem]">
           <h2 id="systems-title">Systems we work with</h2>
           <p class="text-muted-ink max-w-[39ch]">
-            DigiPro works with customized systems used by clients, including platforms for
-            accounting, procurement, HR, and automation.
+            DigiPro works with customized systems used by clients, including
+            platforms for accounting, procurement, HR, and automation.
           </p>
         </div>
         <ul class="border-line bg-line compact:grid-cols-2 mt-[clamp(1.5rem,4vw,3rem)] grid grid-cols-4 gap-px border">
@@ -188,7 +198,9 @@ const inquiryField =
                 loading="lazy"
                 decoding="async"
               />
-              <span class="text-center text-[0.81rem] font-[650]">{platform.name}</span>
+              <span class="text-center text-[0.81rem] font-[650]">
+                {platform.name}
+              </span>
             </li>
           ))}
         </ul>
@@ -202,11 +214,12 @@ const inquiryField =
         </h2>
         <div>
           <p class="text-muted-ink">
-            DigiPro Outsourcing Limited provides business process outsourcing (BPO) to clients in
-            Bangladesh and abroad. The team has worked with some of Bangladesh’s largest enterprises
-            and has experience in North America-focused financial services.
+            DigiPro Outsourcing Limited provides business process outsourcing
+            (BPO) to clients in Bangladesh and abroad. The team has worked with
+            some of Bangladesh’s largest enterprises and has experience in North
+            America-focused financial services.
           </p>
-          <ul class="mt-[0.8rem] grid list-disc gap-[0.35rem] pl-5">
+          <ul class="mt-[0.8rem] text-muted-ink grid list-disc gap-[0.35rem] pl-5">
             {company.specializations.map((specialization) => (
               <li>{specialization}</li>
             ))}
@@ -216,7 +229,8 @@ const inquiryField =
       <div class="border-line stacked:flex-col stacked:items-start stacked:gap-[0.8rem] mt-[clamp(3.5rem,7vw,6rem)] flex items-end justify-between gap-8 border-b pb-6">
         <h3 class="mt-0 max-w-[14ch]">Our founders</h3>
         <p class="text-muted-ink max-w-[34ch]">
-          Meet the founders guiding DigiPro’s finance, tax, and outsourcing work.
+          Meet the founders guiding DigiPro’s finance, tax, and outsourcing
+          work.
         </p>
       </div>
       <div>
@@ -270,8 +284,10 @@ const inquiryField =
               <p class="text-accent-hover mt-[0.85rem] text-[0.9rem] font-bold tracking-[0.015em]">
                 {leader.specialty}
               </p>
-              <p class="text-muted-ink mt-[0.65rem] max-w-[48ch]">{leader.description}</p>
-              <details class="mt-[0.65rem]">
+              <p class="text-muted-ink mt-icon max-w-[48ch]">
+                {leader.description}
+              </p>
+              <details class="mt-icon">
                 <summary
                   class="text-accent-hover decoration-accent-hover min-h-11 w-fit cursor-pointer content-center font-[650] underline underline-offset-[0.2em]"
                   aria-label={`Experience and qualifications for ${leader.name}`}
@@ -305,12 +321,13 @@ const inquiryField =
             <span class="font-bold">professionals</span>
           </p>
           <p class="text-muted-ink mt-[0.6rem]">
-            Qualified accountants guide service delivery, according to the company profile.
+            Qualified accountants guide service delivery, according to the
+            company profile.
           </p>
         </div>
         <dl class="compact:grid-cols-2 grid grid-cols-3 content-start gap-4">
           {company.qualifications.map((qualification) => (
-            <div class="border-line grid content-start gap-1 border-t pt-[0.65rem]">
+            <div class="border-line grid content-start gap-1 border-t pt-icon">
               <dt class="text-muted-ink text-[0.92rem] leading-[1.35] wrap-anywhere">
                 {qualification.label}
               </dt>
@@ -328,7 +345,8 @@ const inquiryField =
         </h3>
         <div>
           <p class="text-muted-ink">
-            The company profile records these governance practices and their status.
+            The company profile records these governance practices and their
+            status.
           </p>
           <ul class="text-muted-ink my-[0.6rem] list-disc pl-5 [&>li+li]:mt-[0.3rem]">
             {company.governance.map((practice) => (
@@ -344,7 +362,8 @@ const inquiryField =
         </h3>
         <div>
           <p class="text-muted-ink">
-            DigiPro also supports SOX and internal control over financial reporting (ICFR) testing.
+            DigiPro also supports SOX and internal control over financial
+            reporting (ICFR) testing.
           </p>
           <ul class="text-muted-ink my-[0.6rem] list-disc pl-5 [&>li+li]:mt-[0.3rem]">
             {company.securityPractices.map((practice) => (
@@ -362,7 +381,8 @@ const inquiryField =
             Contact DigiPro
           </h2>
           <p class="text-muted-ink mt-[0.8rem]">
-            Tell us which processes you need help with, or reach our team directly.
+            Tell us which processes you need help with, or reach our team
+            directly.
           </p>
           <div class="mt-[1.8rem] grid gap-[1.2rem]">
             <div class="grid justify-items-start gap-1">
@@ -400,7 +420,12 @@ const inquiryField =
           <h3>Send an inquiry</h3>
           <label class={inquiryLabel} hidden>
             Leave this blank{" "}
-            <input class={inquiryField} name="bot-field" tabindex="-1" autocomplete="off" />
+            <input
+              class={inquiryField}
+              name="bot-field"
+              tabindex="-1"
+              autocomplete="off"
+            />
           </label>
           <div class="compact:grid-cols-1 grid grid-cols-2 gap-[0.9rem]">
             <label class={inquiryLabel}>
@@ -447,7 +472,8 @@ const inquiryField =
           <Action class="min-h-12 w-fit">Send inquiry</Action>
           {import.meta.env.DEV && (
             <p class="text-muted-ink" role="status" id="preview-note" hidden>
-              This local preview cannot send inquiries. You can contact DigiPro by email or phone.
+              This local preview cannot send inquiries. You can contact DigiPro
+              by email or phone.
             </p>
           )}
         </form>
@@ -464,7 +490,14 @@ const inquiryField =
       class="gap-icon stacked:col-span-full inline-flex w-fit items-center self-start leading-[1.2] font-[750]"
       href="/"
     >
-      <img src="/digipro-mark.svg" width="40" height="40" loading="lazy" decoding="async" alt="" />
+      <img
+        src="/digipro-mark.svg"
+        width="40"
+        height="40"
+        loading="lazy"
+        decoding="async"
+        alt=""
+      />
       <span>{company.name}</span>
     </a>
     {company.offices.map((office) => (
