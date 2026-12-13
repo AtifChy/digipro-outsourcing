@@ -6,38 +6,60 @@ import Layout from "../layouts/Layout.astro";
 
 const description =
   "Accountant-led outsourcing for finance, accounting, tax, internal controls, and business operations in Bangladesh and abroad.";
+
+const inquiryLabel = "block text-[0.92rem] font-[650]";
+const inquiryField =
+  "mt-[0.27rem] block w-full rounded-none border border-field-border bg-paper p-[0.68rem] text-[1rem] font-normal text-ink caret-accent";
 ---
 
 <Layout
   title="DigiPro Outsourcing Limited | Finance & Business Process Outsourcing"
   description={description}
 >
-  <a class="skip-link" href="#main">
+  <a
+    class="bg-paper fixed inset-x-auto top-0 left-gutter z-40 translate-y-[-125%] px-4 py-[0.65rem] focus:translate-y-0"
+    href="#main"
+  >
     Skip to content
   </a>
 
   <SiteHeader />
 
   <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="headline">
-      <div class="shell hero-grid">
-        <div class="hero-copy">
-          <h1 id="headline">Outsourcing for finance and operations.</h1>
-          <p>
-            Accountant-led support for businesses in Bangladesh and abroad, from day-to-day
-            accounting to regulatory reporting and process automation.
+    <section
+      class="bg-ink py-[clamp(2.6rem,5.6vw,5.3rem)] text-white **:focus-visible:outline-white"
+      aria-labelledby="headline"
+    >
+      <div class="mx-auto grid w-[min(calc(100%-2*var(--spacing-gutter)),80rem)] grid-cols-[minmax(0,1.12fr)_minmax(0,1fr)] items-center gap-[clamp(2rem,5vw,5rem)] [@media(width<=46rem)]:grid-cols-1">
+        <div>
+          <h1
+            class="max-w-[13ch] text-[clamp(2.65rem,5.3vw,5.2rem)] leading-none tracking-[-0.04em] [@media(width<=46rem)]:max-w-[17ch]"
+            id="headline"
+          >
+            Outsourcing for finance and operations.
+          </h1>
+          <p class="text-light-muted mt-[1.1rem] max-w-[49ch] text-[clamp(1rem,1.45vw,1.2rem)]">
+            Accountant-led support for businesses in Bangladesh and abroad, from
+            day-to-day accounting to regulatory reporting and process
+            automation.
           </p>
-          <div class="hero-actions flex flex-wrap items-center gap-3">
-            <a class="action" href="#services">
+          <div class="mt-[clamp(1.35rem,2.5vw,2rem)] flex flex-wrap items-center gap-3">
+            <a
+              class="border-accent bg-accent hover:bg-accent-hover inline-flex min-h-12 w-fit cursor-pointer items-center justify-center gap-[0.85rem] border px-4 py-[0.7rem] text-[0.91rem] leading-[1.35] font-[650] text-white"
+              href="#services"
+            >
               Our services
             </a>
-            <a class="action action-outline" href="#contact">
+            <a
+              class="border-light-muted hover:bg-paper hover:text-ink inline-flex min-h-12 w-fit cursor-pointer items-center justify-center gap-[0.85rem] border bg-transparent px-4 py-[0.7rem] text-[0.91rem] leading-[1.35] font-[650] text-white"
+              href="#contact"
+            >
               Discuss your requirements
             </a>
           </div>
         </div>
         <img
-          class="hero-visual"
+          class="aspect-5/4 h-auto w-full object-cover [@media(width<=46rem)]:aspect-video"
           src="/images/finance-operations.webp"
           alt=""
           width="1058"
@@ -48,20 +70,21 @@ const description =
       </div>
     </section>
 
-    <section class="service-field" aria-labelledby="services">
-      <div class="shell section">
-        <div class="service-intro">
+    <section aria-labelledby="services">
+      <div class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]">
+        <div class="grid grid-cols-[1fr_1fr] items-start gap-[clamp(1.5rem,4vw,4rem)] [@media(width<=46rem)]:grid-cols-1">
           <div>
             <h2 id="services" tabindex="-1">
               Our Services
             </h2>
-            <p>
-              DigiPro brings hands-on experience in finance, accounting, information systems, and
-              management to the work it takes on for clients.
+            <p class="text-muted-ink mt-[0.8rem] max-w-[46ch]">
+              DigiPro brings hands-on experience in finance, accounting,
+              information systems, and management to the work it takes on for
+              clients.
             </p>
           </div>
           <img
-            class="services-visual"
+            class="h-auto w-[min(100%,30rem)] justify-self-end [@media(width<=46rem)]:justify-self-start"
             src="/images/services.webp"
             alt="Service operations illustration"
             width="1000"
@@ -70,15 +93,19 @@ const description =
             decoding="async"
           />
         </div>
-        <div class="service-groups">
+        <div class="mt-[clamp(1.75rem,4vw,3.25rem)] grid grid-cols-2 gap-x-[clamp(1.5rem,5vw,4.5rem)] [@media(width<=34rem)]:grid-cols-1">
           {company.services.map((service) => (
-            <section>
-              <h3 class="icon-label">
+            <section class="border-line border-t pt-4 pb-[1.3rem]">
+              <h3 class="inline-flex items-start gap-[0.65rem] text-[clamp(1.35rem,2.1vw,1.75rem)] leading-[1.15] [&_svg]:mt-[0.05em]">
                 <Icon name={service.icon} />
                 {service.title}
               </h3>
-              {service.scope && <p class="service-scope">{service.scope}</p>}
-              <ul>
+              {service.scope && (
+                <p class="text-muted-ink mt-[0.4rem] ml-[calc(24px_+_0.65rem)]">
+                  {service.scope}
+                </p>
+              )}
+              <ul class="text-muted-ink mt-[0.65rem] ml-[calc(24px_+_0.65rem)] grid list-disc gap-[0.2rem] pl-[1.1rem]">
                 {service.areas.map((area) => (
                   <li>{area}</li>
                 ))}
@@ -89,22 +116,27 @@ const description =
       </div>
     </section>
 
-    <section class="finance-field" aria-labelledby="finance">
-      <div class="shell section">
-        <div class="section-heading section-heading--finance">
-          <h2 id="finance" tabindex="-1">
+    <section class="bg-paper-deep" aria-labelledby="finance">
+      <div class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]">
+        <div class="grid grid-cols-[3fr_2fr] items-start gap-x-8 gap-y-[0.8rem] [@media(width<=46rem)]:grid-cols-1">
+          <h2
+            id="finance"
+            class="scroll-mt-[calc(var(--spacing-masthead)_+_2rem)]"
+            tabindex="-1"
+          >
             Finance &amp; Accounting
           </h2>
-          <p>
-            DigiPro tailors finance delivery to your workflows and scales staffing as workloads
-            change. Explore the work the team can take on across each process.
+          <p class="text-muted-ink max-w-[39ch]">
+            DigiPro tailors finance delivery to your workflows and scales
+            staffing as workloads change. Explore the work the team can take on
+            across each process.
           </p>
         </div>
-        <div class="process-list">
+        <div class="border-line mt-[clamp(1.45rem,3vw,2.5rem)] border-t">
           {company.financeProcesses.map((process) => (
-            <details>
-              <summary>
-                <span class="icon-label">
+            <details class="group border-line border-b">
+              <summary class="font-display hover:bg-paper flex cursor-pointer list-none items-center justify-between gap-3 px-[0.45rem] py-[clamp(0.75rem,2vw,1.15rem)] text-[clamp(1.48rem,3vw,2.25rem)] leading-[1.15] font-semibold [&::-webkit-details-marker]:hidden">
+                <span class="inline-flex items-center gap-[0.65rem]">
                   <Icon name={process.icon} />
                   {process.title}
                 </span>
@@ -118,10 +150,10 @@ const description =
                   stroke-width="1.45"
                 >
                   <path d="M5 12h14" />
-                  <path class="vertical-stroke" d="M12 5v14" />
+                  <path class="group-open:hidden" d="M12 5v14" />
                 </svg>
               </summary>
-              <ul>
+              <ul class="text-muted-ink grid list-disc gap-[0.35rem] px-4 pb-5 pl-[2.9rem]">
                 {process.tasks.map((task) => (
                   <li>{task}</li>
                 ))}
@@ -132,84 +164,111 @@ const description =
       </div>
     </section>
 
-    <section class="shell section" aria-labelledby="why-title">
-      <div class="section-heading">
+    <section
+      class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]"
+      aria-labelledby="why-title"
+    >
+      <div class="grid grid-cols-[3fr_2fr] items-end gap-x-8 gap-y-[0.8rem] [@media(width<=46rem)]:grid-cols-1">
         <h2 id="why-title">Why work with DigiPro?</h2>
       </div>
-      <dl class="advantages">
+      <dl class="mt-[clamp(1.5rem,4vw,3rem)] grid grid-cols-2 gap-x-[clamp(1.5rem,5vw,5rem)] [@media(width<=34rem)]:grid-cols-1">
         {company.advantages.map((advantage) => (
-          <div>
-            <dt class="icon-label">
+          <div class="border-line border-t pt-[1.05rem] pb-5">
+            <dt class="font-display inline-flex items-center gap-[0.65rem] text-[clamp(1.35rem,2.25vw,1.8rem)] leading-[1.15] font-semibold">
               <Icon name={advantage.icon} />
               {advantage.title}
             </dt>
-            <dd>{advantage.description}</dd>
+            <dd class="text-muted-ink mt-2 ml-[2.15rem]">
+              {advantage.description}
+            </dd>
           </div>
         ))}
       </dl>
     </section>
 
-    <section class="platform-field" aria-labelledby="systems-title">
-      <div class="shell section">
-        <div class="section-heading">
+    <section class="bg-paper-deep" aria-labelledby="systems-title">
+      <div class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]">
+        <div class="grid grid-cols-[3fr_2fr] items-end gap-x-8 gap-y-[0.8rem] [@media(width<=46rem)]:grid-cols-1">
           <h2 id="systems-title">Systems we work with</h2>
-          <p>
-            DigiPro works with customized systems used by clients, including platforms for
-            accounting, procurement, HR, and automation.
+          <p class="text-muted-ink max-w-[39ch]">
+            DigiPro works with customized systems used by clients, including
+            platforms for accounting, procurement, HR, and automation.
           </p>
         </div>
-        <ul class="platforms">
+        <ul class="border-line bg-line mt-[clamp(1.5rem,4vw,3rem)] grid grid-cols-4 gap-px border [@media(width<=34rem)]:grid-cols-2">
           {company.platforms.map((platform) => (
-            <li>
+            <li class="bg-paper grid min-h-[7.5rem] content-center justify-items-center gap-2 p-[0.8rem]">
               <img
                 src={`/images/platforms/${platform.mark}.webp`}
                 width={platform.width}
                 height={platform.height}
                 alt=""
+                class="h-12 w-[min(100%,7rem)] object-contain"
                 loading="lazy"
                 decoding="async"
               />
-              <span>{platform.name}</span>
+              <span class="text-center text-[0.81rem] font-[650]">
+                {platform.name}
+              </span>
             </li>
           ))}
         </ul>
       </div>
     </section>
 
-    <section class="shell section" aria-labelledby="about">
-      <div class="about-overview">
+    <section
+      class="py-section mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)]"
+      aria-labelledby="about"
+    >
+      <div class="grid grid-cols-[2fr_3fr] gap-x-8 gap-y-[0.8rem] [@media(width<=46rem)]:grid-cols-1">
         <h2 id="about" tabindex="-1">
           About Us
         </h2>
         <div>
-          <p>
-            DigiPro Outsourcing Limited provides business process outsourcing (BPO) to clients in
-            Bangladesh and abroad. The team has worked with some of Bangladesh’s largest enterprises
-            and has experience in North America-focused financial services.
+          <p class="text-muted-ink">
+            DigiPro Outsourcing Limited provides business process outsourcing
+            (BPO) to clients in Bangladesh and abroad. The team has worked with
+            some of Bangladesh’s largest enterprises and has experience in North
+            America-focused financial services.
           </p>
-          <ul>
+          <ul class="mt-[0.8rem] grid list-disc gap-[0.35rem] pl-5">
             {company.specializations.map((specialization) => (
               <li>{specialization}</li>
             ))}
           </ul>
         </div>
       </div>
-      <div class="founders-intro">
-        <h3 class="founders-heading">Our founders</h3>
-        <p>Meet the founders guiding DigiPro’s finance, tax, and outsourcing work.</p>
+      <div class="border-line mt-[clamp(3.5rem,7vw,6rem)] flex items-end justify-between gap-8 border-b pb-6 [@media(width<=46rem)]:flex-col [@media(width<=46rem)]:items-start [@media(width<=46rem)]:gap-[0.8rem]">
+        <h3 class="mt-0 max-w-[14ch]">Our founders</h3>
+        <p class="text-muted-ink max-w-[34ch]">
+          Meet the founders guiding DigiPro’s finance, tax, and outsourcing
+          work.
+        </p>
       </div>
-      <div class="leaders">
+      <div>
         {company.leaders.map((leader, index) => (
-          <article class:list={["leader", { "leader--reverse": index % 2 === 1 }]}>
+          <article
+            class:list={[
+              "border-line grid min-w-0 items-center gap-[clamp(2rem,7vw,7rem)] border-b py-[clamp(2rem,4vw,3.5rem)] [@media(34rem<width<=46rem)]:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] [@media(34rem<width<=46rem)]:gap-6 [@media(width<=34rem)]:grid-cols-1 [@media(width<=34rem)]:gap-4",
+              index % 2 === 1
+                ? "grid-cols-[minmax(0,1.15fr)_minmax(14rem,0.85fr)]"
+                : "grid-cols-[minmax(14rem,0.85fr)_minmax(0,1.15fr)]",
+            ]}
+          >
             <figure
               class:list={[
-                "portrait",
-                {
-                  "portrait--loose-crop": leader.portrait.looseCrop,
-                },
+                "bg-paper-deep aspect-square w-[clamp(10rem,22vw,15rem)] justify-self-center overflow-hidden rounded-full [@media(width<=46rem)]:col-[1] [@media(width<=46rem)]:justify-self-start",
+                index % 2 === 1 &&
+                  "col-[2] row-[1] [@media(width<=34rem)]:row-auto",
               ]}
             >
               <img
+                class:list={[
+                  "h-full w-full",
+                  leader.portrait.looseCrop
+                    ? "origin-top translate-y-[5%] scale-[1.55] object-contain object-top"
+                    : "translate-y-[6%] object-cover object-[center_42%]",
+                ]}
                 src={`/images/${leader.portrait.file}.webp`}
                 width={leader.portrait.width}
                 height={leader.portrait.height}
@@ -218,24 +277,44 @@ const description =
                 alt=""
               />
             </figure>
-            <div class="leader-copy">
-              <p class="leader-index">DigiPro leadership</p>
-              <h4>{leader.name}</h4>
-              <p class="role">{leader.role}</p>
-              <p class="leader-specialty">{leader.specialty}</p>
-              <p class="leader-overview">{leader.description}</p>
-              <details class="bio">
-                <summary aria-label={`Experience and qualifications for ${leader.name}`}>
+            <div
+              class:list={[
+                "max-w-[43rem] [@media(34rem<width<=46rem)]:col-[2] [@media(width<=34rem)]:col-[1]",
+                index % 2 === 1 &&
+                  "col-[1] row-[1] pl-[clamp(0rem,5vw,5rem)] [@media(width<=34rem)]:row-auto [@media(width<=46rem)]:pl-0",
+              ]}
+            >
+              <h4 class="font-display text-[clamp(1.4rem,2.5vw,2rem)] leading-[1.02] font-semibold tracking-[-0.025em]">
+                {leader.name}
+              </h4>
+              <p class="mt-[0.4rem] text-[0.88rem] font-bold">{leader.role}</p>
+              <p class="text-muted-ink mt-2 text-sm/relaxed">
+                {leader.credentials.map((credential) => (
+                  <span class="block">{credential}</span>
+                ))}
+                <span class="block">{leader.formerRoles}</span>
+              </p>
+              <p class="text-accent-hover mt-[0.85rem] text-[0.9rem] font-bold tracking-[0.015em]">
+                {leader.specialty}
+              </p>
+              <p class="text-muted-ink mt-[0.65rem] max-w-[48ch]">
+                {leader.description}
+              </p>
+              <details class="mt-[0.65rem]">
+                <summary
+                  class="text-accent-hover decoration-accent-hover min-h-11 w-fit cursor-pointer content-center font-[650] underline underline-offset-[0.2em]"
+                  aria-label={`Experience and qualifications for ${leader.name}`}
+                >
                   Experience and qualifications
                 </summary>
                 <h5 class="mt-3 font-semibold">Career highlights</h5>
-                <ul class="mt-1 max-w-[65ch] list-disc space-y-1.5 pl-5 text-muted-ink">
+                <ul class="text-muted-ink mt-1 max-w-[65ch] list-disc space-y-1.5 pl-5">
                   {leader.experience.map((highlight) => (
                     <li>{highlight}</li>
                   ))}
                 </ul>
                 <h5 class="mt-4 font-semibold">Qualifications</h5>
-                <ul class="mt-1 max-w-[65ch] list-disc space-y-1.5 pl-5 text-muted-ink">
+                <ul class="text-muted-ink mt-1 max-w-[65ch] list-disc space-y-1.5 pl-5">
                   {leader.qualifications.map((qualification) => (
                     <li>{qualification}</li>
                   ))}
@@ -245,47 +324,61 @@ const description =
           </article>
         ))}
       </div>
-      <div class="team-profile">
+      <div class="mt-10 grid grid-cols-[2fr_3fr] gap-x-8 gap-y-[1.1rem] [@media(width<=46rem)]:grid-cols-1">
         <div>
           <h3>Accountant-led teams</h3>
-          <p class="team-headcount">
-            <strong>{company.teamSize}</strong> <span>professionals</span>
+          <p class="text-ink mt-[0.6rem] flex flex-wrap items-baseline gap-x-[0.6rem] gap-y-1">
+            <strong class="font-display text-accent-hover text-[clamp(2.75rem,5vw,4.25rem)] leading-none font-semibold tabular-nums">
+              {company.teamSize}
+            </strong>{" "}
+            <span class="font-bold">professionals</span>
           </p>
-          <p>Qualified accountants guide service delivery, according to the company profile.</p>
+          <p class="text-muted-ink mt-[0.6rem]">
+            Qualified accountants guide service delivery, according to the
+            company profile.
+          </p>
         </div>
-        <dl class="qualifications">
+        <dl class="grid grid-cols-3 content-start gap-4 [@media(width<=34rem)]:grid-cols-2">
           {company.qualifications.map((qualification) => (
-            <div>
-              <dt>{qualification.label}</dt>
-              <dd>{qualification.count}</dd>
+            <div class="border-line grid content-start gap-1 border-t pt-[0.65rem]">
+              <dt class="text-muted-ink text-[0.92rem] leading-[1.35] wrap-anywhere">
+                {qualification.label}
+              </dt>
+              <dd class="font-display text-ink row-[1] text-[1.85rem] leading-none font-semibold tabular-nums">
+                {qualification.count}
+              </dd>
             </div>
           ))}
         </dl>
       </div>
-      <div class="governance">
-        <h3 class="icon-label">
+      <div class="border-line mt-[clamp(2.4rem,5vw,4.3rem)] grid grid-cols-[2fr_3fr] gap-x-8 gap-y-[0.8rem] border-t pt-[1.4rem] [@media(width<=46rem)]:grid-cols-1">
+        <h3 class="inline-flex items-center gap-[0.65rem] self-start">
           <Icon name="layers" />
           Process governance
         </h3>
         <div>
-          <p>The company profile records these governance practices and their status.</p>
-          <ul>
+          <p class="text-muted-ink">
+            The company profile records these governance practices and their
+            status.
+          </p>
+          <ul class="text-muted-ink my-[0.6rem] list-disc pl-5 [&>li+li]:mt-[0.3rem]">
             {company.governance.map((practice) => (
               <li>{practice}</li>
             ))}
           </ul>
         </div>
       </div>
-      <div class="governance">
-        <h3 class="icon-label">
+      <div class="border-line mt-[clamp(2.4rem,5vw,4.3rem)] grid grid-cols-[2fr_3fr] gap-x-8 gap-y-[0.8rem] border-t pt-[1.4rem] [@media(width<=46rem)]:grid-cols-1">
+        <h3 class="inline-flex items-center gap-[0.65rem] self-start">
           <Icon name="shield" />
           Data security and compliance
         </h3>
         <div>
-          <p>
-            DigiPro also supports SOX and internal control over financial reporting (ICFR) testing.
+          <p class="text-muted-ink">
+            DigiPro also supports SOX and internal control over financial
+            reporting (ICFR) testing.
           </p>
-          <ul>
+          <ul class="text-muted-ink my-[0.6rem] list-disc pl-5 [&>li+li]:mt-[0.3rem]">
             {company.securityPractices.map((practice) => (
               <li>{practice}</li>
             ))}
@@ -294,56 +387,111 @@ const description =
       </div>
     </section>
 
-    <section class="contact-field" aria-labelledby="contact">
-      <div class="shell section contact-columns">
+    <section class="bg-paper-deep" aria-labelledby="contact">
+      <div class="py-section mx-auto grid min-h-[calc(100svh_-_var(--spacing-masthead)_+_1rem)] w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)] grid-cols-[1fr_1.2fr] content-start gap-x-[clamp(2.75rem,8vw,8rem)] gap-y-11 [@media(width<=46rem)]:grid-cols-1">
         <div>
           <h2 id="contact" tabindex="-1">
-            Talk to DigiPro
+            Contact DigiPro
           </h2>
-          <p>Tell us which processes you need help with, or reach our team directly.</p>
-          <ul class="contact-list">
-            {company.contacts.map((contact) => (
-              <li>
-                <strong>{contact.name}</strong>
-                <a class="icon-label" href={"mailto:" + contact.email}>
+          <p class="text-muted-ink mt-[0.8rem]">
+            Tell us which processes you need help with, or reach our team
+            directly.
+          </p>
+          <div class="mt-[1.8rem] grid gap-[1.2rem]">
+            <div class="grid justify-items-start gap-1">
+              <strong class="mb-[0.15rem]">Email</strong>
+              {company.contacts.email.map((email) => (
+                <a
+                  class="text-accent decoration-accent hover:text-accent-hover inline-flex min-h-[2.1rem] w-fit items-center gap-[0.65rem] [overflow-wrap:anywhere] underline underline-offset-[0.2em] hover:underline-offset-[0.25em] [&_svg]:size-4"
+                  href={"mailto:" + email}
+                >
                   <Icon name="mail" />
-                  {contact.email}
+                  {email}
                 </a>
-                <a class="icon-label" href={"tel:" + contact.phone.replaceAll(" ", "")}>
+              ))}
+            </div>
+            <div class="grid justify-items-start gap-1">
+              <strong class="mb-[0.15rem]">Phone</strong>
+              {company.contacts.phone.map((phone) => (
+                <a
+                  class="text-accent decoration-accent hover:text-accent-hover inline-flex min-h-[2.1rem] w-fit items-center gap-[0.65rem] [overflow-wrap:anywhere] underline underline-offset-[0.2em] hover:underline-offset-[0.25em] [&_svg]:size-4"
+                  href={"tel:" + phone.replaceAll(" ", "")}
+                >
                   <Icon name="phone" />
-                  {contact.phone}
+                  {phone}
                 </a>
-              </li>
-            ))}
-          </ul>
+              ))}
+            </div>
+          </div>
         </div>
-        <form name="inquiry" method="POST" action="/api/inquiry.php">
+        <form
+          class="border-ink grid gap-[0.95rem] border-t-2 pt-4"
+          name="inquiry"
+          method="POST"
+          action="/api/inquiry.php"
+        >
           <h3>Send an inquiry</h3>
-          <label hidden>
-            Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off" />
+          <label class={inquiryLabel} hidden>
+            Leave this blank{" "}
+            <input
+              class={inquiryField}
+              name="bot-field"
+              tabindex="-1"
+              autocomplete="off"
+            />
           </label>
-          <div class="form-grid">
-            <label>
-              Name <input name="name" autocomplete="name" maxlength="120" required />
+          <div class="grid grid-cols-2 gap-[0.9rem] [@media(width<=34rem)]:grid-cols-1">
+            <label class={inquiryLabel}>
+              Name{" "}
+              <input
+                class={inquiryField}
+                name="name"
+                autocomplete="name"
+                maxlength="120"
+                required
+              />
             </label>
-            <label>
+            <label class={inquiryLabel}>
               Email{" "}
-              <input name="email" type="email" autocomplete="email" maxlength="254" required />
+              <input
+                class={inquiryField}
+                name="email"
+                type="email"
+                autocomplete="email"
+                maxlength="254"
+                required
+              />
             </label>
           </div>
-          <label>
-            Company <span>(optional)</span>
-            <input name="company" autocomplete="organization" maxlength="180" />
+          <label class={inquiryLabel}>
+            Company <span class="text-muted-ink font-normal">(optional)</span>
+            <input
+              class={inquiryField}
+              name="company"
+              autocomplete="organization"
+              maxlength="180"
+            />
           </label>
-          <label>
-            How can we help? <textarea name="message" rows="5" maxlength="3000" required></textarea>
+          <label class={inquiryLabel}>
+            How can we help?{" "}
+            <textarea
+              class:list={[inquiryField, "resize-y"]}
+              name="message"
+              rows="5"
+              maxlength="3000"
+              required
+            ></textarea>
           </label>
-          <button class="action" type="submit">
+          <button
+            class="bg-accent hover:bg-accent-hover inline-flex min-h-12 w-fit cursor-pointer items-center justify-center gap-[0.85rem] px-4 py-[0.7rem] text-[0.91rem] leading-[1.35] font-[650] text-white"
+            type="submit"
+          >
             Send inquiry
           </button>
           {import.meta.env.DEV && (
-            <p class="preview-note" role="status" id="preview-note" hidden>
-              This local preview cannot send inquiries. You can contact DigiPro by email or phone.
+            <p class="text-muted-ink" role="status" id="preview-note" hidden>
+              This local preview cannot send inquiries. You can contact DigiPro
+              by email or phone.
             </p>
           )}
         </form>
@@ -351,14 +499,28 @@ const description =
     </section>
   </main>
 
-  <footer class="shell site-footer" id="offices" tabindex="-1">
-    <a class="footer-brand icon-label" href="/">
-      <img src="/digipro-mark.svg" width="40" height="40" loading="lazy" decoding="async" alt="" />
+  <footer
+    class="mx-auto grid w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)] grid-cols-3 gap-x-8 gap-y-[1.3rem] py-[2.3rem] text-[0.94rem] [@media(34rem<width<=46rem)]:grid-cols-2 [@media(width<=34rem)]:grid-cols-1"
+    id="offices"
+    tabindex="-1"
+  >
+    <a
+      class="inline-flex w-fit items-center gap-[0.65rem] self-start leading-[1.2] font-[750] [@media(width<=46rem)]:col-span-full"
+      href="/"
+    >
+      <img
+        src="/digipro-mark.svg"
+        width="40"
+        height="40"
+        loading="lazy"
+        decoding="async"
+        alt=""
+      />
       <span>{company.name}</span>
     </a>
     {company.offices.map((office) => (
-      <address>
-        <strong class="icon-label">
+      <address class="text-muted-ink grid justify-items-start gap-1 not-italic">
+        <strong class="text-ink inline-flex items-center gap-[0.65rem] [&_svg]:size-4">
           <Icon name="pin" />
           {office.city}
         </strong>

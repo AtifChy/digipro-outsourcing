@@ -8,6 +8,12 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Styling
+
+Use Tailwind CSS utilities for all site styling. Put utilities in Astro markup and use Tailwind variants for responsive layouts, interaction states, and accessibility. Use arbitrary values or variants when a built-in utility needs a project-specific value or selector.
+
+Keep `src/styles/global.css` for Tailwind and font imports, font registration, and shared `@theme` tokens. Do not add handwritten selectors, Astro `<style>` blocks, inline styles, or `@apply` wrappers. Reuse repeated markup and utility classes through Astro components.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

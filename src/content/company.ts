@@ -151,12 +151,16 @@ export const company = {
   ],
   leaders: [
     {
-      name: "Mohammad Saif Uddin, FCA",
+      name: "Mohammad Saif Uddin",
       role: "Chairman",
+      credentials: [
+        "Qualified Chartered Accountant (England and Wales, ICAB)",
+        "Certified Information System Auditor",
+      ],
+      formerRoles: "Former Director, KPMG Bangladesh",
       specialty: "Bangladesh tax and VAT expert",
       portrait: { file: "saif-uddin", width: 322, height: 382, looseCrop: true },
-      description:
-        "Former Director at KPMG Bangladesh with more than 25 years of experience across KPMG in Bangladesh and Malaysia.",
+      description: "More than 25 years of experience across KPMG in Bangladesh and Malaysia.",
       experience: [
         "Led audit, tax, and advisory at KPMG’s Chattogram office for more than eight years.",
         "Managed outsourced back-office operations for several foreign subsidiaries.",
@@ -164,6 +168,9 @@ export const company = {
         "Past clients include BATBC, Unilever, James Finlay, KAFCO, and Youngone Group.",
       ],
       qualifications: [
+        "Qualified Chartered Accountant (England and Wales, ICAB)",
+        "Certified Information System Auditor",
+        "Ex Director KPMG Bangladesh",
         "Fellow Chartered Accountant (FCA), Institute of Chartered Accountants of Bangladesh",
         "Associate Chartered Accountant (ACA), England and Wales",
         "Certified Information Systems Auditor (CISA), USA",
@@ -172,6 +179,8 @@ export const company = {
     {
       name: "Md. Soebul Islam",
       role: "Managing Director",
+      credentials: ["MBA (CU), CA (Inter), AFA"],
+      formerRoles: "Formerly with Accenture, Telenor (Grameenphone), and KPMG",
       specialty: "BPO leadership",
       portrait: { file: "soebul-islam", width: 290, height: 297 },
       description:
@@ -201,8 +210,8 @@ export const company = {
         "Delowar Bhaban, 3rd Floor, 104 Agrabad Commercial Area, Chattogram 4100, Bangladesh",
     },
   ],
-  contacts: [
-    { name: "Soebul Islam", email: "aibiQc.vision2026@gmail.com", phone: "+880 13 1150 6306" },
-    { name: "Saif Uddin", email: "uddin010126@gmail.com", phone: "+880 18 1938 0455" },
-  ],
+  contacts: {
+    email: ["aibiQc.vision2026@gmail.com", "uddin010126@gmail.com"],
+    phone: ["+880 13 1150 6306", "+880 18 1938 0455"],
+  },
 };

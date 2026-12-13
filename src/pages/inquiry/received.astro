@@ -3,17 +3,28 @@ import Layout from "../../layouts/Layout.astro";
 ---
 
 <Layout title="Inquiry received | DigiPro Outsourcing Limited" noindex>
-  <main class="shell receipt">
-    <a class="brand" href="/" aria-label="DigiPro Outsourcing Limited">
-      <img src="/digipro-mark.svg" width="42" height="42" alt="" />
+  <main class="mx-auto w-[min(calc(100%_-_2_*_var(--spacing-gutter)),80rem)] py-[var(--spacing-section)]">
+    <a
+      class="inline-flex w-fit items-center gap-[0.7rem] leading-none"
+      href="/"
+      aria-label="DigiPro Outsourcing Limited"
+    >
+      <img class="rounded-full" src="/digipro-mark.svg" width="42" height="42" alt="" />
       <span>
-        <strong>DigiPro</strong>
-        <span>Outsourcing Limited</span>
+        <strong class="font-display block text-[2rem] leading-[0.95] font-semibold tracking-[-0.04em]">
+          DigiPro
+        </strong>
+        <span class="mt-[0.27rem] block text-[0.74rem] font-[650]">Outsourcing Limited</span>
       </span>
     </a>
-    <h1>Thank you for your inquiry.</h1>
-    <p>Your message has been submitted to DigiPro.</p>
-    <a class="action" href="/">
+    <h1 class="mt-12 text-[clamp(2.8rem,7.35vw,6rem)] leading-[0.98] tracking-[-0.04em]">
+      Thank you for your inquiry.
+    </h1>
+    <p class="my-4 mb-[1.6rem]">Your message has been submitted to DigiPro.</p>
+    <a
+      class="bg-accent hover:bg-accent-hover inline-flex min-h-12 w-fit items-center justify-center gap-[0.85rem] px-4 py-[0.7rem] text-[0.91rem] leading-[1.35] font-[650] text-white"
+      href="/"
+    >
       Return to homepage
     </a>
   </main>

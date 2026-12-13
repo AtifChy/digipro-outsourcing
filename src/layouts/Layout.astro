@@ -11,7 +11,10 @@ const { title, description, noindex = false } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html
+  lang="en"
+  class="bg-paper text-ink selection:bg-accent [:where(&)_:is(h1,h2,h3)]:font-display [:where(&)_:where(:focus-visible)]:outline-accent [scrollbar-color:var(--color-muted-ink)_var(--color-paper)] [color-scheme:light] selection:text-white [:where(&)_:is(h1,h2,h3)]:leading-[1.02] [:where(&)_:is(h1,h2,h3)]:font-semibold [:where(&)_:is(h1,h2,h3)]:tracking-[-0.025em] [:where(&)_:where(:focus-visible)]:outline-2 [:where(&)_:where(:focus-visible)]:outline-offset-4 [:where(&)_:where(:is(main,footer,h2)[id])]:scroll-mt-[calc(var(--spacing-masthead)_+_1rem)] [:where(&)_h2]:text-[clamp(2.15rem,4.5vw,4.25rem)] [:where(&)_h3]:text-[clamp(1.4rem,2.5vw,2rem)] [:where(&)_p]:max-w-[70ch]"
+>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -22,7 +25,7 @@ const { title, description, noindex = false } = Astro.props;
     <link rel="icon" type="image/svg+xml" href="/digipro-mark.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/digipro-touch-icon.png" />
   </head>
-  <body>
+  <body class="text-base leading-[1.6]">
     <slot />
   </body>
 </html>
