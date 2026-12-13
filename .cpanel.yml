@@ -1,0 +1,12 @@
+---
+deployment:
+  tasks:
+    - >-
+      set -o pipefail &&
+      test -f index.html &&
+      test -f api/inquiry.php &&
+      test -f api/.htaccess &&
+      test -f api/vendor/autoload.php &&
+      test -d "$HOME/public_html" &&
+      git archive --format=tar HEAD -- . ':(exclude).cpanel.yml' |
+      /bin/tar -xf - -C "$HOME/public_html/"

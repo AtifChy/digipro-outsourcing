@@ -19,7 +19,7 @@ The site inquiry endpoint is `public/api/inquiry.php` and sends mail through PHP
 
 | Variable | Required | Description |
 | --- | --- | --- |
-| `SMTP_HOST` | yes | SMTP server hostname |
+| `SMTP_HOST` | yes | Outgoing SMTP hostname from cPanel's **Email Accounts → Connect Devices**, supplied as a bare hostname |
 | `SMTP_PORT` | yes | `465` for implicit SSL or `587` for STARTTLS |
 | `SMTP_USER` | yes | SMTP login username |
 | `SMTP_PASSWORD` | yes | SMTP login password |
@@ -37,6 +37,15 @@ php -S localhost:8000 -t dist
 
 The Astro dev server does not execute PHP. Open the site from the PHP server when testing the inquiry endpoint. Restart PHP after changing environment values.
 
-The PHP host must serve the built site (the contents of `dist/`) as its document root and have PHP with OpenSSL plus the included `api/vendor/` dependencies available. On cPanel, upload the build contents to `public_html/`, keep `.env` one directory above it, then send a test inquiry. Do not add SMTP values to `PUBLIC_` variables or client-side code.
+The PHP host must serve the built site (the contents of `dist/`) as its document root and have PHP with OpenSSL plus the included `api/vendor/` dependencies available. Do not add SMTP values to `PUBLIC_` variables or client-side code.
+
+## Deploy to cPanel
+
+On each push to `master`, GitHub Actions installs dependencies, builds the site, and publishes the contents of `dist/` with `.cpanel.yml` to GitHub's `deploy` branch using the built-in `GITHUB_TOKEN`. cPanel pulls that branch on demand and publishes the build to `$HOME/public_html/`.
+
+1. Push the workflow to `master` and wait for a successful run to create the `deploy` branch.
+2. In cPanel's **Git™ Version Control**, choose **Create** and turn on **Clone a Repository**. For a public repository, enter `https://github.com/AtifChy/digipro-outsourcing.git` as the clone URL. Set the repository path to `/home/digiproo/repositories/digipro-outsourcing`, outside the document root, and name it `digipro-outsourcing`. For a private repository, use cPanel's SSH clone setup with a read-only GitHub deploy key. [cPanel guide to private repositories](https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-set-up-access-to-private-repositories/)
+3. Open **Manage** for the repository, set **Checked-Out Branch** to `deploy`, and click **Update**. Confirm the domain's document root is `public_html` and place the SMTP `.env` one directory above it. Use the outgoing SMTP hostname and port from **Email Accounts → Connect Devices** for the mailbox you use as `SMTP_USER`. [cPanel mail client settings](https://docs.cpanel.net/cpanel/email/set-up-mail-client/)
+4. After a successful GitHub Actions run, open **Pull or Deploy**, click **Update from Remote**, then click **Deploy HEAD Commit**. The deployment copies the tracked build files, including `api/.htaccess`, and leaves existing files that are absent from the build in place. After the first deploy, open the site and submit a test inquiry. [cPanel guide to pull deployment](https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-set-up-deployment/)
 
 The favicon and masthead mark come from the [DigiPro Global website](https://digipro-global.com/). The Source Serif 4 font license is included in `public/fonts/`.

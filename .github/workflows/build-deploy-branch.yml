@@ -1,0 +1,82 @@
+name: Build and deploy to cPanel
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+    inputs:
+      build_only:
+        description: Build and validate without deploying
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cpanel-production-release
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require the master branch
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF" != "refs/heads/master" ]]; then
+            echo "This workflow only runs releases from master." >&2
+            exit 1
+          fi
+
+      - name: Check out source
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Set up PHP and Composer
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer
+          coverage: none
+
+      - name: Install JavaScript dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Install production PHP dependencies
+        run: composer install --working-dir=public/api --no-dev --prefer-dist --no-interaction --no-progress --optimize-autoloader
+
+      - name: Build site
+        run: bun run build
+
+      - name: Check deployment files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for path in \
+            dist/index.html \
+            dist/api/inquiry.php \
+            dist/api/.htaccess \
+            dist/api/vendor/autoload.php \
+            .cpanel.yml; do
+            if [[ ! -f "$path" ]]; then
+              echo "Required deployment file is missing: $path" >&2
+              exit 1
+            fi
+          done
+          cp .cpanel.yml dist/.cpanel.yml
+
+      - name: Publish deployment branch
+        if: ${{ inputs.build_only != true }}
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: deploy
+          enable_jekyll: true
