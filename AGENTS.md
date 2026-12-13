@@ -1,3 +1,7 @@
+## Agent workflow
+
+plan in sol and deploy luna subagents for implementations.
+
 ## Development
 
 When starting the dev server, use background mode:
@@ -12,7 +16,7 @@ Manage the background server with `astro dev stop`, `astro dev status`, and `ast
 
 Use Tailwind CSS utilities for all site styling. Put utilities in Astro markup and use Tailwind variants for responsive layouts, interaction states, and accessibility. Use arbitrary values or variants when a built-in utility needs a project-specific value or selector.
 
-Keep `src/styles/global.css` for Tailwind and font imports, font registration, and shared `@theme` tokens. Do not add handwritten selectors, Astro `<style>` blocks, inline styles, or `@apply` wrappers. Reuse repeated markup and utility classes through Astro components.
+Keep `src/styles/global.css` for Tailwind and font imports, font registration, shared `@theme` tokens, and shared Tailwind responsive variants. Do not add handwritten selectors, Astro `<style>` blocks, inline styles, or `@apply` wrappers. Reuse repeated markup and utility classes through Astro components.
 
 ## Documentation
 

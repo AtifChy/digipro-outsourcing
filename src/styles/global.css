@@ -2,6 +2,10 @@
 @import "@fontsource-variable/source-sans-3";
 @import "@fontsource-variable/source-serif-4";
 
+@custom-variant compact (@media (width <= 34rem));
+@custom-variant stacked (@media (width <= 46rem));
+@custom-variant intermediate (@media (34rem < width <= 46rem));
+
 @theme {
   --color-paper: #ffffff;
   --color-paper-deep: #eef3f8;
@@ -17,4 +21,8 @@
   --spacing-gutter: clamp(1.25rem, 5.3vw, 5rem);
   --spacing-section: clamp(3.25rem, 7vw, 6.5rem);
   --spacing-masthead: 4.5rem;
+  --spacing-shell: min(calc(100% - 2 * var(--spacing-gutter)), 80rem);
+  --spacing-icon: 0.65rem;
+  --spacing-anchor-roomy: calc(var(--spacing-masthead) + 2rem);
+  --breakpoint-nav: 52rem;
 }
