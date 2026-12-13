@@ -20,5 +20,9 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
+# Local analysis artifacts
+/graphify-out/
+/dist.zip
+
 # jetbrains setting folder
 .idea/
