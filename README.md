@@ -1,6 +1,16 @@
 # DigiPro Outsourcing Limited
 
-The public company website is built with Astro and Tailwind CSS. Company content lives in `src/content/company.ts`. The homepage and inquiry confirmation use a shared Astro layout.
+The public company website is built with Astro, Svelte 5 and Tailwind CSS v4. It is a single-page marketing site with an inquiry confirmation page. Sections are Svelte components; shared design tokens, animations and base styles live in `src/styles/global.css`.
+
+## Structure
+
+| Path | Purpose |
+| --- | --- |
+| `src/pages/index.astro` | Homepage shell, theme bootstrapping, section order |
+| `src/components/` | Hero, platform marquee, services, finance, company and inquiry sections |
+| `src/pages/inquiry/received.astro` | Thank-you page shown after a successful inquiry |
+| `src/styles/global.css` | Tailwind imports, theme tokens, keyframes and base layer |
+| `public/api/` | PHPMailer endpoint, Composer manifest, Apache rules |
 
 ## Development
 
@@ -48,4 +58,4 @@ On each push to `master`, GitHub Actions installs dependencies, builds the site,
 3. Open **Manage** for the repository, set **Checked-Out Branch** to `deploy`, and click **Update**. Confirm the domain's document root is `public_html` and place the SMTP `.env` one directory above it. Use the outgoing SMTP hostname and port from **Email Accounts → Connect Devices** for the mailbox you use as `SMTP_USER`. [cPanel mail client settings](https://docs.cpanel.net/cpanel/email/set-up-mail-client/)
 4. After a successful GitHub Actions run, open **Pull or Deploy**, click **Update from Remote**, then click **Deploy HEAD Commit**. The deployment copies the tracked build files, including `api/.htaccess`, and leaves existing files that are absent from the build in place. After the first deploy, open the site and submit a test inquiry. [cPanel guide to pull deployment](https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-set-up-deployment/)
 
-The favicon and masthead mark come from the [DigiPro Global website](https://digipro-global.com/). The Source Serif 4 font license is included in `public/fonts/`.
+The favicon and masthead mark come from the [DigiPro Global website](https://digipro-global.com/). Body and heading text uses the variable Source Sans 3 font from `@fontsource-variable/source-sans-3`, which is covered by the SIL Open Font License.
