@@ -1,0 +1,57 @@
+---
+import '../../styles/global.css';
+import Check from '@lucide/svelte/icons/check';
+import ArrowRight from '@lucide/svelte/icons/arrow-right';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<script is:inline>
+			try {
+				const theme = localStorage.getItem('digipro-theme');
+				document.documentElement.classList.toggle('dark',
+					theme ? theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+			} catch {
+				document.documentElement.classList.toggle('dark', matchMedia('(prefers-color-scheme: dark)').matches);
+			}
+		</script>
+		<meta name="viewport" content="width=device-width" />
+		<title>Inquiry received | DigiPro Outsourcing Ltd.</title>
+		<meta name="robots" content="noindex" />
+		<link rel="icon" href="/digipro.svg" />
+	</head>
+	<body class="bg-midnight bg-deep-wash text-white antialiased">
+		<main class="wrap flex min-h-svh flex-col py-10 sm:py-14">
+			<a href="/" class="inline-flex w-fit items-center gap-2.5 text-[29px] leading-none font-extrabold tracking-tight focus-visible:outline-white">
+				<img src="/digipro.svg" class="size-12" alt="" width="48" height="48" />
+				<span>DigiPro<small class="mt-1 block text-[10px] font-semibold tracking-[.1em] uppercase">Outsourcing Ltd.</small></span>
+			</a>
+
+			<div class="my-auto py-16">
+				<span class="inline-flex size-14 items-center justify-center rounded-full bg-aqua/15 text-aqua ring-1 ring-aqua/30">
+					<Check size={28} strokeWidth={2} aria-hidden="true" />
+				</span>
+				<p class="mt-8 text-xs font-extrabold tracking-[0.15em] text-sky-200 uppercase">Inquiry received</p>
+				<h1 class="mt-4 max-w-[16ch] text-display font-bold tracking-tight text-balance">Thank you for your inquiry.</h1>
+				<p class="mt-6 max-w-[54ch] text-lede text-slate-100">
+					Your message has been sent to DigiPro. A member of our team will get back to you shortly.
+				</p>
+				<div class="mt-10 flex flex-wrap items-center gap-4">
+					<a href="/" class="inline-flex h-14 items-center gap-3 rounded-xl bg-aqua px-7 text-base font-bold text-midnight shadow-lg shadow-midnight/40 transition-colors hover:bg-cyan-200 focus-visible:outline-white">
+						Return home <ArrowRight class="size-5" aria-hidden="true" />
+					</a>
+					<a href="mailto:contact@digipro-outsourcing.com" class="inline-flex h-14 items-center rounded-xl border border-white/40 px-6 text-base font-semibold text-white transition-colors hover:border-white hover:bg-white hover:text-midnight focus-visible:outline-white">
+						Email us
+					</a>
+				</div>
+			</div>
+
+			<footer class="flex flex-wrap items-center justify-between gap-4 border-t border-white/20 pt-6 text-sm text-slate-300">
+				<p>DigiPro Outsourcing Ltd.</p>
+				<a href="mailto:contact@digipro-outsourcing.com" class="hover:text-sky-200 focus-visible:outline-white">contact@digipro-outsourcing.com</a>
+			</footer>
+		</main>
+	</body>
+</html>

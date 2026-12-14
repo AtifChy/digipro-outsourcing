@@ -7,7 +7,7 @@
 	const field = 'mt-2 border-input bg-background text-base font-normal caret-brand-ink focus-visible:border-brand-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink user-invalid:border-destructive user-invalid:outline-destructive dark:bg-background';
 </script>
 
-<form name="inquiry" method="POST" action="https://www.digipro-outsourcing.com/api/inquiry.php"
+<form name="inquiry" method="POST" action="/api/inquiry.php"
 	class="grid gap-5 rounded-2xl bg-card p-6 text-foreground shadow-panel sm:p-9" aria-labelledby="inquiry-title">
 	<h3 id="inquiry-title" class="text-3xl font-bold">Send an inquiry</h3>
 	<label hidden>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
