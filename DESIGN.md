@@ -1,198 +1,251 @@
 ---
 name: DigiPro Outsourcing Limited
-description: A business-journal design system for DigiPro’s public website.
+description: A deep-navy, cyan-accented design system for DigiPro's public website.
 colors:
-  primary: "#2672ab"
-  primary-hover: "#185f94"
-  brand-mark: "#0098db"
+  midnight: "#041931"
+  aqua: "#55defc"
+  panel: "#103451"
+  panel-raised: "#1c466b"
+  panel-ink: "#a3e5ff"
+  background: "#ffffff"
+  foreground: "#051e39"
+  surface: "#eef5fb"
+  copy: "#304961"
+  ink-secondary: "#102f4f"
+  brand-ink: "#00688c"
+  divider: "#bfcede"
+  primary: "#006c9d"
   on-primary: "#ffffff"
-  paper: "#ffffff"
-  deep-paper: "#eef3f8"
-  navy-ink: "#10243a"
-  muted-ink: "#465b71"
-  rule: "#b3c0ce"
-  field-border: "#6d8196"
-  reverse-muted: "#cbd8e6"
-  status-in-practice: "#23734f"
-  status-in-progress: "#a3590d"
+  tab-hover: "#d7ebfb"
+  tab-active: "#073e6d"
+  dark-background: "#041222"
+  dark-foreground: "#f6fbff"
+  dark-surface: "#0c2239"
+  dark-card: "#102a44"
+  dark-copy: "#d0e1ef"
+  dark-brand-ink: "#65e0ff"
+  dark-divider: "#365674"
+  dark-primary: "#5adfff"
 typography:
-  display:
-    fontFamily: "Source Serif 4, Georgia, serif"
+  hero:
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
     fontSize: "6rem"
-    fontWeight: 600
-    lineHeight: 0.98
-    letterSpacing: "-0.04em"
-  headline:
-    fontFamily: "Source Serif 4, Georgia, serif"
-    fontSize: "4.25rem"
-    fontWeight: 600
+    fontWeight: 700
+    lineHeight: 1.055
+    letterSpacing: "-0.025em"
+  display:
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
+    fontSize: "5rem"
+    fontWeight: 700
     lineHeight: 1.02
     letterSpacing: "-0.025em"
-  title:
-    fontFamily: "Source Serif 4, Georgia, serif"
-    fontSize: "2.25rem"
-    fontWeight: 600
+  heading:
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
+    fontSize: "62px"
+    fontWeight: 700
+    lineHeight: 1.12
+    letterSpacing: "-0.025em"
+  heading-sm:
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
+    fontSize: "44px"
+    fontWeight: 700
     lineHeight: 1.15
     letterSpacing: "-0.025em"
+  title:
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
+    fontSize: "26px"
+    fontWeight: 700
+    lineHeight: 1.25
+  lede:
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
+    fontSize: "1.55rem"
+    fontWeight: 400
+    lineHeight: 1.45
   body:
-    fontFamily: "-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji"
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.6
   label:
-    fontFamily: "-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji"
-    fontSize: "0.92rem"
-    fontWeight: 650
-  action:
-    fontFamily: "-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji"
-    fontSize: "0.91rem"
-    fontWeight: 650
-    lineHeight: 1.35
-  process-title:
-    fontFamily: "Source Serif 4, Georgia, serif"
-    fontSize: "2rem"
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
+    fontSize: "13px"
+    fontWeight: 700
+    letterSpacing: "0.15em"
+  wordmark:
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
+    fontSize: "29px"
+    fontWeight: 800
+    lineHeight: 1
+  wordmark-caption:
+    fontFamily: "Source Sans 3 Variable, system-ui, sans-serif"
+    fontSize: "10px"
     fontWeight: 600
-    lineHeight: 1.02
-  team-total-min:
-    fontSize: "2.75rem"
-  team-total-max:
-    fontSize: "4.25rem"
-  qualification-count:
-    fontSize: "1.85rem"
+    letterSpacing: "0.1em"
 rounded:
-  square: "0px"
+  panel: "20px"
+  control: "7px"
+  action: "19px"
 spacing:
-  gutter-min: "1.25rem"
-  gutter-max: "5rem"
-  section-min: "3.25rem"
-  section-max: "6.5rem"
-  shell-max: "80rem"
-  icon-gap: "0.65rem"
+  gutter: "86% of the viewport, capped at 80rem"
+  section: "clamp(60px, 7vw, 120px)"
+  field-gap: "1.25rem"
 components:
+  button-hero:
+    backgroundColor: "{colors.aqua}"
+    textColor: "{colors.midnight}"
+    typography: "{typography.body}"
+    rounded: "{rounded.action}"
+    padding: "0 1.75rem"
   button-primary:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
-    typography: "{typography.action}"
-    rounded: "{rounded.square}"
-    padding: "0.7rem 1rem"
-  button-primary-hover:
-    backgroundColor: "{colors.primary-hover}"
-  field:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.navy-ink}"
-    rounded: "{rounded.square}"
-    padding: "0.68rem"
-  masthead-nav:
-    textColor: "{colors.navy-ink}"
-    typography: "{typography.label}"
-    padding: "0.6rem 0rem"
-  process-disclosure:
-    textColor: "{colors.navy-ink}"
-    typography: "{typography.process-title}"
-  process-disclosure-hover:
-    backgroundColor: "{colors.paper}"
-  service-entry:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.navy-ink}"
-    padding: "1rem 0rem 1.3rem"
-  leader-biography:
-    textColor: "{colors.navy-ink}"
+    rounded: "{rounded.action}"
+  button-outline-on-navy:
+    borderColor: "rgba(255, 255, 255, 0.7)"
+    backgroundColor: "rgba(4, 25, 49, 0.3)"
+    textColor: "#ffffff"
+    rounded: "{rounded.action}"
+  platform-band:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink-secondary}"
+  service-panel:
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.ink-secondary}"
+    rounded: "{rounded.panel}"
+  finance-panel:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.panel}"
+  tab-active:
+    backgroundImage: "linear-gradient(105deg, #0b5e94, #062f52)"
+    textColor: "#ffffff"
+    rounded: "{rounded.control}"
+  policy-card:
+    backgroundColor: "{colors.panel}"
+    textColor: "#ffffff"
+    rounded: "{rounded.panel}"
+  founder-portrait:
+    rounded: "9999px"
+    size: "104px"
 ---
 
 # Design System: DigiPro Outsourcing Limited
 
 ## Overview
 
-**Creative North Star: "The Business Journal"**
+**Creative North Star: "Operations in expert hands."**
 
-DigiPro reads like a business journal. White, pale blue and navy support a substantial serif headline. Wide margins and horizontal rules help readers move between short introductions, detailed service lists and supporting evidence.
+The redesigned site reads as a confident, modern B2B operations brand rather than a printed company profile. A deep navy opening with aqua accents gives way to crisp white and pale-blue content bands, rounded white panels and a strong sans-serif hierarchy. The tone is calm and substantial: big statements, generous air, and evidence arranged in tidy, scannable panels.
 
-Imagery comes from the company profile. The opening illustration sits on navy, the services illustration sits on white, and the eight platform marks keep their original colors on white tiles. Thin line icons lead readers into process rows and identify contact details.
+**Key characteristics:**
 
-**Key Characteristics:**
-
-- Source Serif 4 headlines with system sans-serif copy and controls
-- White and pale blue content sections, a navy opening, and blue actions
-- Flat sections and square controls with generous margins
-- Company profile imagery and the original cyan DigiPro mark
+- Deep midnight navy for the hero, "Why DigiPro" and contact bands; aqua for primary hero actions, icons and accents
+- White and pale-blue content sections grouped into rounded panels with soft, low-opacity shadows
+- A single variable sans family (Source Sans 3) across display and body, with tight tracking on large headings
+- Full light and dark themes driven by CSS custom properties, with dark values widening the navy family rather than switching palettes
+- Lucide line icons, original platform marks and circular founder portraits
 
 ## Colors
 
 ### Primary
 
-- **Action Blue** fills primary actions throughout the site and marks direct contact links, keyboard focus, the form caret, and text selection.
-- **Deep Blue** deepens the primary button and direct contact links on hover.
-- **White** supplies text on blue actions and selection.
-- **Cyan** is reserved for the DigiPro mark.
-- Governance uses green beside **In practice** and amber beside **In progress**. The labels convey status independently of color.
+- **Midnight** (`#041931`) is the anchor surface: hero, policy cards, contact band and footer. In dark mode it stays the brand ground while page backgrounds drop to `#041222`.
+- **Aqua** (`#55defc`) carries hero calls to action, icon accents, kickers and the hero title period. It is the only high-chroma accent on navy.
+- **Brand Ink** (`#00688c`, dark `#65e0ff`) marks roles, icon accents, tab affordances and brand links on light surfaces.
+- **Primary** (`#006c9d`, dark `#5adfff`) fills shadcn buttons and the inquiry submit action.
 
 ### Neutral
 
-- **Paper** is the main canvas, the platform tile fill and the field fill. It also serves as headline text on Navy Ink.
-- **Deep Paper** groups finance, platform and contact content and backs portraits.
-- **Navy Ink** carries headlines, navigation and strong rules. It fills the opening.
-- **Muted Ink** supplies supporting prose, field annotations and addresses on light surfaces.
-- **Rule** defines fine dividers and the platform grid. **Field Border** gives text inputs a stronger outline.
-- **Reverse Muted** supplies supporting copy and the outline of the secondary action on Navy Ink.
+- **Background** (`#ffffff`, dark `#041222`) is the page canvas; **Card** (`#ffffff`, dark `#102a44`) is the form and accordion surface.
+- **Surface** (`#eef5fb`, dark `#0c2239`) backs the services section, finance tabs and platform band; `surface-wash` is its soft diagonal gradient variant used inside panels.
+- **Foreground** (`#051e39`, dark `#f6fbff`) is headline and body ink. **Copy** (`#304961`, dark `#d0e1ef`) is supporting prose. **Ink Secondary** (`#102f4f`, dark `#edf6ff`) is tab labels and emphasis.
+- **Divider** (`#bfcede`, dark `#365674`) draws rules between rows and list items.
 
-**Action colors.** Use white text on blue for primary actions. On navy, keep the blue outline visible when the button darkens on hover.
+### Gradients
+
+- **Deep wash** paints the "Why DigiPro", contact and thank-you bands: a cyan radial glow at the top-right over a 120° navy gradient.
+- **Hero** layers three gradients over imagery: a cyan floor glow, a horizontal midnight scrim from 17% to 80%, and a vertical scrim that darkens the base.
+- **Platform wash** and **tab-active wash** are light and dark-mode aware; the active finance tab uses a navy gradient rather than a flat fill.
+
+**Color rule.** On navy, body copy uses `slate-100`/`slate-300` and accents use aqua or `sky-200`; on white, accents use Brand Ink. Never place aqua text on white.
 
 ## Typography
 
-Source Serif 4 at weight 600 gives headlines and indexed titles the feel of print. Georgia carries the display role while the local font loads. The system sans-serif handles prose, navigation, labels, form controls and contact details.
+One family, Source Sans 3 Variable (`@fontsource-variable/source-sans-3`), with system-ui fallback. Weight and scale do the work: 700 for headings and controls, 600 for roles and secondary headings, 400 for prose.
 
-- **Display** scales from 2.8rem to 6rem, with 0.98 line height and tight tracking.
-- **Headline** scales from 2.15rem to 4.25rem. **Title** scales from 1.4rem to 2rem. Both use 1.02 line height.
-- **Process title** uses the section title scale of 1.4rem to 2rem. Team totals and qualification counts use tabular numerals.
-- **Body** uses 1rem with 1.6 line height. Paragraphs cap at 70ch, with shorter measures for section introductions.
-- **Labels** use compact, semibold sans-serif in sentence case. Qualification counts use tabular numerals.
+- **Hero** is the only true display size, clamped from 64px to 96px with 1.055 line height and tight tracking; mobile overrides to `10.5vw`.
+- **Display** (clamp 2.8rem–5rem) is used by "Contact DigiPro" and the thank-you headline. **Heading** (38–62px), **heading-md** (36–54px) and **heading-sm** (32–44px) scale section titles.
+- **Title** (clamp 20–26px) sizes policy and card headings. **Lede** (1.25–1.55rem, 1.45) introduces sections and profiles. **Body** is 1rem at 1.6; large paragraph copy uses `text-lg`.
+- **Kickers** are 13px/700 with `0.15em` uppercase tracking, paired with a short aqua rule in the hero and plain uppercase labels elsewhere.
+- Founder names scale from 1.35rem to 1.8rem; the credential line below the role is 1rem semibold in Ink Secondary.
 
 ## Layout
 
-The centered shell caps at 80rem. Side gutters scale from 1.25rem to 5rem and section spacing scales from 3.25rem to 6.5rem. Paper and ink sections may span the viewport while their contents share the shell edges.
+The shell (`wrap`) is 86% of the viewport capped at 80rem, centered. Sections use `--spacing-section: clamp(60px, 7vw, 120px)` vertical padding. Panels use a 20px radius.
 
-Wide section headings pair a headline with a shorter supporting column. The opening pairs the service offer and actions with a company profile image. Service and contact content use a 1 to 1.2 split. Below 52rem, a compact menu replaces the desktop links and contact strip. At 46rem and below, the opening, heading, service, contact, team and governance columns follow a single reading order. At 34rem and below, paired forms and content lists become single columns, and the platform grid reduces from four columns to two.
+- Hero is a full-height carousel (min 690px, 85svh, max 940px) with its own fixed header offset (95px, 77px on mobile).
+- Services uses a 40/60 split; finance uses 38/62 and flips to stacked tabs at 801px; about pairs a 1/1.12 intro with the team chart.
+- Benefits form a four-column grid, two columns below 980px and one below 540px. Policy cards are two columns with 16px gaps.
+- Founders sit in two columns (gap 2–5rem), each with a 104px portrait that shrinks to 80px below 600px.
+- Mobile breakpoints are deliberately pixel-based to preserve the approved layouts: 901px (header/nav), 801px (finance), 760px (services, platform band), 621px (hero type and controls), 600px (founders, contact), 410px (contact grid).
 
 ## Elevation & Depth
 
-Paper, Deep Paper and Navy Ink establish hierarchy through changes in background tone. Fine rules divide related entries, with a stronger rule introducing the inquiry form. Controls stay flat through hover and focus, with background changes, underlines and outlines indicating state. A soft shadow separates the open mobile menu from the content below.
+Depth comes from tone and soft shadow, not borders. Panels use `--panel-shadow` (a long, low-opacity navy shadow plus a faint contact shadow). The fixed header gains a stronger shadow and a denser navy backdrop once scrolled, and the mobile sheet floats over a dimmed page. Gradients (deep wash, hero, tab-active) supply the atmospheric depth; hover states raise contrast rather than lift elements.
 
 ## Shapes
 
-Buttons, fields, section imagery and grid cells use square corners. The circular company mark appears in the masthead and footer. Use simple outline icons with round caps and joins at 24px for editorial labels and 16px for contact details. Keep platform marks within their cells using contain sizing. Founder portraits use circular crops with source framing adjusted to give faces similar scale.
+- Panels and imagery: 20px `rounded-panel`; policy cards and the inquiry card use the same language.
+- Actions: fully rounded pills (`rounded-4xl`, effectively a pill in this theme); icon buttons are circles.
+- Finance tabs: 10px `rounded-xl`; the active tab is a navy gradient pill with an aqua arrow.
+- Portraits and the company mark are circles; the platform marks stay inside fixed-width cells with `object-contain` and are never recolored.
+- Lucide outline icons use 1.6–1.7 stroke widths at 20–36px.
 
 ## Components
 
-### Primary action
+### Header
 
-Primary actions use square corners, a 3rem minimum height and white text on blue. The navy opening pairs a blue Services link with an outlined inquiry link. Use a 2px blue focus outline on paper and a light outline on navy.
+Fixed, translucent midnight with `backdrop-blur` and a white/20 bottom border; 94px tall and tightening to 76px after 8px of scroll. It hides on downward scroll and returns on upward scroll, but stays visible while in-page navigation is settling. Desktop links are semibold with an aqua underline on hover and `aria-current="location"` on the active section. Below 901px the links move into a sheet with 44px touch targets; a ghost icon button toggles the theme and an outlined "Get in Touch" action sits beside it.
 
-### Form fields
+### Hero carousel
 
-Fields sit beneath persistent labels. A one-pixel Field Border defines square Paper inputs, with Navy Ink for entered text and Action Blue for the caret and focus outline. Optional annotations use Muted Ink at regular weight. The message field can resize vertically.
+Three photographic slides with a blurred apex transition, autoplaying every 6s and pausing on hover, focus, touch and hidden tabs. Each slide: aqua-ruled kicker, two-line 700 headline ending in an aqua period, short lede, and an aqua pill CTA. Slide progress uses a two-tone bar with `01`/`03` counters; prev/next outline buttons fade in on hover and sit at the bottom corners on mobile. Swipe gestures are supported and reduced motion disables autoplay.
 
-### Masthead navigation
+### Platform band and marquee
 
-The company mark and stacked wordmark sit beside service, finance, and company links and a filled contact action. The masthead stays at the top while scrolling. Below 52rem, a native disclosure opens the same links in a paper panel with 2.75rem touch targets. In-page navigation lands on focusable headings just below the masthead. Escape closes the mobile panel and returns focus to its control.
+Pale gradient band with a left-aligned heading and an edge-masked marquee of eight real platform logos. Two identical tracks run a 36s linear loop; the container pauses both on hover or press. Reduced motion replaces the marquee with a static grid and hides the duplicate track.
 
-### Finance process disclosure
+### Services accordion
 
-A ruled native disclosure pairs a line icon and serif process title with a trailing plus. The pale-blue row fills with white on hover. In the open state the indicator becomes a minus, and the scope appears in an inset list beneath the title.
+Pale surface section with a 40/60 split: heading and office photo on the left, a white shadowed accordion on the right. Each item pairs a Brand Ink Lucide icon with a 600-weight title and a plus/minus icon; one panel is open at a time, with copy indented to the title and a divider between rows.
 
-### Service entries, qualifications, and governance
+### Finance tabs
 
-The service introduction pairs the section heading with its illustration. The lists below use the full section width, with two columns on larger screens and one on phones. Service entries pair distinct line icons with navy serif titles, and the lists and scope descriptions align to the title text. Team size and the six qualification counts use a numeric hierarchy and visible labels. The governance board groups practices under written status labels.
+Heading, lede and a three-item tab list on the left; a pale panel of task rows on the right. Desktop tabs are vertical pills; below 801px they become a three-column horizontal row above the panel. The active tab uses the navy gradient with white text and an aqua arrow. All panels share a subgrid so switching tabs never changes the section height; hidden panels stay in the grid and only fade visibility.
 
-### Platform tiles and leadership profiles
+### Why DigiPro
 
-Platform cells center a contained mark above its visible name. Leadership profiles use a thin top rule, a portrait, serif name, sans-serif role and summary, and an underlined native disclosure for the longer biography.
+Deep-wash navy band. Four outlined aqua icons with short benefit copy in a four-column grid. Below it, a two-column set of raised policy cards (`panel` fill, white/15 ring) whose triggers hide the default chevron and expand into icon-led detail rows. Divider borders are suppressed on the last row to avoid a double rule.
+
+### About, team chart and founders
+
+White section. The intro pairs a heading and two paragraphs with a container-query team card: a multicolor segmented donut, a count-up "50+" total and a six-row legend with tabular counts. Founders follow a top rule in a two-column layout; each profile is a circular portrait spanning two rows beside the name and Brand Ink role, then a bold credential line and two short bio paragraphs.
+
+### Contact, inquiry form and footer
+
+Deep-wash band with a two-column split: "Let's talk" kicker, display heading, email link and a four-cell contact grid (offices, phones, emails) on the left; a white inquiry card on the right. Fields sit under persistent labels with a 2px Brand Ink focus outline; the message is required with custom validation. The submit is a primary pill with an arrow icon. The footer repeats the mark, site URL and copyright on a white/20 top rule.
+
+### Thank-you page
+
+Standalone dark page that forces the dark theme and shares the deep-wash gradient. An aqua check inside a tinted circle, the display headline, a short confirmation, an aqua "Return home" pill and an outlined "Email us" pill, with the company mark above and a contact footer below.
 
 ## Do's and Don'ts
 
-- Do align full-width sections to the same inner shell and use rules to group related material.
-- Do use the approved company profile images and preserve the proportions of portraits and platform marks.
-- Do use visible focus outlines and preserve the native open and closed states of disclosures.
-- Don't add shadows to the ruled rows, tiles or form controls.
-- Don't recolor the platform marks to match the site palette.
+- Do build page bands from the existing tokens (`bg-surface`, `bg-midnight`, `bg-deep-wash`, `bg-surface-wash`, `shadow-panel`) rather than inventing new surfaces.
+- Do keep large headings at 700 with tight tracking, and reserve aqua for navy surfaces and accents.
+- Do preserve both themes by styling with the custom properties in `src/styles/global.css`; use `dark:` only for one-off image swaps such as the QuickBooks and Workday marks.
+- Do keep motion subtle and honor `prefers-reduced-motion` for the marquee, carousel and reveal animations.
+- Don't add borders or hard shadows to panels that already use `shadow-panel`.
+- Don't recolor the platform logos or crop founder portraits below their circular frame.
+- Don't reintroduce the old serif display face or square controls; the current identity is a single sans family with pill actions and rounded panels.
 
-Implementation is defined in `@src/styles/global.css`, `@src/pages/index.astro` and `@src/components/Icon.astro`.
+Implementation lives in `@src/styles/global.css`, `@src/pages/index.astro` and `@src/components/*.svelte`.
