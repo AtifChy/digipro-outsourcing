@@ -183,7 +183,7 @@
 	</div>
 	{#each [-1, 1] as step}
 		<Button variant="outline" size="icon"
-			class="absolute top-[calc(50%-22px)] size-11 border-white/60 bg-midnight/60 text-white opacity-0 pointer-events-none hover:bg-white hover:text-midnight focus-visible:pointer-events-auto focus-visible:opacity-100 focus-visible:outline-white group-hover/hero:pointer-events-auto group-hover/hero:opacity-100 max-[901px]:top-auto max-[901px]:bottom-4.5 {step < 0 ? 'left-[calc(3.5%-22px)] max-[901px]:left-[7%]' : 'right-[calc(3.5%-22px)] max-[901px]:right-[7%]'}"
+			class="absolute top-[calc(50%-22px)] size-11 border-white/60 bg-white/10 text-white backdrop-blur-md opacity-0 pointer-events-none hover:bg-white hover:text-midnight focus-visible:pointer-events-auto focus-visible:opacity-100 focus-visible:outline-white group-hover/hero:pointer-events-auto group-hover/hero:opacity-100 max-[901px]:top-auto max-[901px]:bottom-4.5 {step < 0 ? 'left-[calc(3.5%-22px)] max-[901px]:left-[7%]' : 'right-[calc(3.5%-22px)] max-[901px]:right-[7%]'}"
 			aria-label={step < 0 ? 'Previous slide' : 'Next slide'} onclick={() => move(step)}>
 			{#if step < 0}<ChevronLeft class="size-5" />{:else}<ChevronRight class="size-5" />{/if}
 		</Button>
