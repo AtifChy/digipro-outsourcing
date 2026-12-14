@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="digipro-disc">
+      <circle cx="512" cy="512" r="512"/>
+    </clipPath>
+  </defs>
+  <circle cx="512" cy="512" r="512" fill="#0098db"/>
+  <path fill="#fff" fill-rule="evenodd" clip-path="url(#digipro-disc)"
+    d="M682.67 0H768V529
+       A256 252 0 0 1 341.33 716.83
+       V1024H256V529
+       A256 252 0 0 1 682.67 341.17
+       Z
+       M678.5 529
+       A166.5 166.5 0 1 0 345.5 529
+       A166.5 166.5 0 1 0 678.5 529
+       Z"/>
+</svg>
