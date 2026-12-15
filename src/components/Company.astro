@@ -171,7 +171,7 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
       <InquiryForm client:visible />
     </div>
 
-    <footer class="flex items-center justify-between gap-6 border-t border-white/20 pt-6 max-[600px]:flex-wrap max-[600px]:items-start max-[600px]:gap-4">
+    <footer class="grid grid-cols-[1fr_auto_1fr] items-center gap-6 border-t border-white/20 pt-6 max-[600px]:flex max-[600px]:flex-wrap max-[600px]:items-start max-[600px]:justify-between max-[600px]:gap-4">
       <a
         class="inline-flex items-center gap-2.5 text-base font-extrabold text-white no-underline focus-visible:outline-sky-200"
         href="/"
@@ -183,12 +183,12 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
         </span>
       </a>
       <a
-        class="text-xs text-slate-300 no-underline hover:text-sky-200 focus-visible:outline-sky-200"
+        class="justify-self-center text-xs text-slate-300 no-underline hover:text-sky-200 focus-visible:outline-sky-200"
         href="https://www.digipro-outsourcing.com"
       >
         www.digipro-outsourcing.com
       </a>
-      <p class="m-0 text-xs text-slate-300 max-[600px]:basis-full">
+      <p class="m-0 justify-self-end text-xs text-slate-300 max-[600px]:basis-full">
         © {new Date().getFullYear()} DigiPro Outsourcing Limited
       </p>
     </footer>
