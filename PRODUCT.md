@@ -27,8 +27,14 @@ The company profile groups its offering into professional services, staffing, in
 ## Capabilities and Constraints
 
 - Explain service coverage and the firm's approach to data security, compliance, and delivery continuity.
-- Provide a general business inquiry form and direct email and phone contact. Include both office locations. The form handler and routing are open decisions.
-- Use the public company name DigiPro Outsourcing Limited. Keep descriptions of controls, qualifications, and service experience tied to the company profile.
+- Provide a general business inquiry form and direct email and phone contact. Include both office locations.
+- Keep descriptions of controls, qualifications, and service experience tied to the company profile.
+- The inquiry form posts to a PHP handler (`public/api/inquiry.php`) that sends mail through PHPMailer over SMTP, then sends the visitor to a confirmation page at `/inquiry/received`. Mail credentials live in server environment variables and must never reach client-side code or `PUBLIC_` variables.
+- The site is a single marketing page plus the confirmation page, built by Astro and published to a PHP-capable cPanel host as the contents of `dist/`. The Astro dev server does not run the inquiry endpoint; testing it requires the built output behind PHP.
+
+## Brand Commitments
+
+- The company is named publicly as DigiPro Outsourcing Limited. Use the full legal name wherever the site names the firm.
 
 ## Evidence on Hand
 

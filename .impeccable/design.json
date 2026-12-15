@@ -1,287 +1,617 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T05:42:21.040Z",
+  "generatedAt": "2026-12-15T08:34:28.072Z",
   "title": "Design System: DigiPro Outsourcing Limited",
   "extensions": {
     "colorMeta": {
+      "midnight": {
+        "role": "primary",
+        "displayName": "Midnight",
+        "canonical": "#041931",
+        "tonalRamp": [
+          "oklch(15% 0.019 253.1)",
+          "oklch(26% 0.037 253.1)",
+          "oklch(38% 0.052 253.1)",
+          "oklch(49% 0.055 253.1)",
+          "oklch(61% 0.050 253.1)",
+          "oklch(73% 0.040 253.1)",
+          "oklch(85% 0.028 253.1)",
+          "oklch(95% 0.017 253.1)"
+        ]
+      },
+      "aqua": {
+        "role": "primary",
+        "displayName": "Aqua",
+        "canonical": "#55defc",
+        "tonalRamp": [
+          "oklch(15% 0.043 215.1)",
+          "oklch(26% 0.084 215.1)",
+          "oklch(38% 0.117 215.1)",
+          "oklch(49% 0.124 215.1)",
+          "oklch(61% 0.111 215.1)",
+          "oklch(73% 0.089 215.1)",
+          "oklch(85% 0.062 215.1)",
+          "oklch(95% 0.037 215.1)"
+        ]
+      },
+      "panel": {
+        "role": "primary",
+        "displayName": "Panel Navy",
+        "canonical": "#103451",
+        "tonalRamp": [
+          "oklch(15% 0.023 246.5)",
+          "oklch(26% 0.045 246.5)",
+          "oklch(38% 0.063 246.5)",
+          "oklch(49% 0.066 246.5)",
+          "oklch(61% 0.059 246.5)",
+          "oklch(73% 0.048 246.5)",
+          "oklch(85% 0.033 246.5)",
+          "oklch(95% 0.020 246.5)"
+        ]
+      },
+      "panel-raised": {
+        "role": "primary",
+        "displayName": "Raised Panel",
+        "canonical": "#1c466b",
+        "tonalRamp": [
+          "oklch(15% 0.028 248.1)",
+          "oklch(26% 0.053 248.1)",
+          "oklch(38% 0.075 248.1)",
+          "oklch(49% 0.079 248.1)",
+          "oklch(61% 0.071 248.1)",
+          "oklch(73% 0.057 248.1)",
+          "oklch(85% 0.039 248.1)",
+          "oklch(95% 0.024 248.1)"
+        ]
+      },
+      "panel-ink": {
+        "role": "primary",
+        "displayName": "Panel Ink",
+        "canonical": "#a3e5ff",
+        "tonalRamp": [
+          "oklch(15% 0.026 224.4)",
+          "oklch(26% 0.051 224.4)",
+          "oklch(38% 0.071 224.4)",
+          "oklch(49% 0.075 224.4)",
+          "oklch(61% 0.068 224.4)",
+          "oklch(73% 0.054 224.4)",
+          "oklch(85% 0.038 224.4)",
+          "oklch(95% 0.023 224.4)"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Page Canvas",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(26% 0.000 89.9)",
+          "oklch(38% 0.000 89.9)",
+          "oklch(49% 0.000 89.9)",
+          "oklch(61% 0.000 89.9)",
+          "oklch(73% 0.000 89.9)",
+          "oklch(85% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
+        ]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Foreground Ink",
+        "canonical": "#051e39",
+        "tonalRamp": [
+          "oklch(15% 0.021 252.8)",
+          "oklch(26% 0.041 252.8)",
+          "oklch(38% 0.058 252.8)",
+          "oklch(49% 0.061 252.8)",
+          "oklch(61% 0.055 252.8)",
+          "oklch(73% 0.044 252.8)",
+          "oklch(85% 0.030 252.8)",
+          "oklch(95% 0.018 252.8)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Pale Surface",
+        "canonical": "#eef5fb",
+        "tonalRamp": [
+          "oklch(15% 0.004 243.7)",
+          "oklch(26% 0.007 243.7)",
+          "oklch(38% 0.010 243.7)",
+          "oklch(49% 0.011 243.7)",
+          "oklch(61% 0.010 243.7)",
+          "oklch(73% 0.008 243.7)",
+          "oklch(85% 0.005 243.7)",
+          "oklch(95% 0.003 243.7)"
+        ]
+      },
+      "copy": {
+        "role": "neutral",
+        "displayName": "Copy",
+        "canonical": "#304961",
+        "tonalRamp": [
+          "oklch(15% 0.018 248.2)",
+          "oklch(26% 0.035 248.2)",
+          "oklch(38% 0.049 248.2)",
+          "oklch(49% 0.051 248.2)",
+          "oklch(61% 0.046 248.2)",
+          "oklch(73% 0.037 248.2)",
+          "oklch(85% 0.026 248.2)",
+          "oklch(95% 0.015 248.2)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#102f4f",
+        "tonalRamp": [
+          "oklch(15% 0.024 251.8)",
+          "oklch(26% 0.047 251.8)",
+          "oklch(38% 0.065 251.8)",
+          "oklch(49% 0.069 251.8)",
+          "oklch(61% 0.062 251.8)",
+          "oklch(73% 0.049 251.8)",
+          "oklch(85% 0.034 251.8)",
+          "oklch(95% 0.021 251.8)"
+        ]
+      },
+      "brand-ink": {
+        "role": "brand",
+        "displayName": "Brand Ink",
+        "canonical": "#00688c",
+        "tonalRamp": [
+          "oklch(15% 0.034 231.0)",
+          "oklch(26% 0.067 231.0)",
+          "oklch(38% 0.093 231.0)",
+          "oklch(49% 0.098 231.0)",
+          "oklch(61% 0.088 231.0)",
+          "oklch(73% 0.070 231.0)",
+          "oklch(85% 0.049 231.0)",
+          "oklch(95% 0.029 231.0)"
+        ]
+      },
+      "divider": {
+        "role": "neutral",
+        "displayName": "Divider",
+        "canonical": "#bfcede",
+        "tonalRamp": [
+          "oklch(15% 0.010 249.9)",
+          "oklch(26% 0.019 249.9)",
+          "oklch(38% 0.026 249.9)",
+          "oklch(49% 0.028 249.9)",
+          "oklch(61% 0.025 249.9)",
+          "oklch(73% 0.020 249.9)",
+          "oklch(85% 0.014 249.9)",
+          "oklch(95% 0.008 249.9)"
+        ]
+      },
       "primary": {
         "role": "primary",
         "displayName": "Action Blue",
+        "canonical": "#006c9d",
         "tonalRamp": [
-          "oklch(15% 0.042 244)",
-          "oklch(26% 0.071 244)",
-          "oklch(38% 0.099 244)",
-          "oklch(49% 0.119 244)",
-          "oklch(61% 0.104 244)",
-          "oklch(73% 0.080 244)",
-          "oklch(85% 0.049 244)",
-          "oklch(95% 0.018 244)"
+          "oklch(15% 0.039 238.4)",
+          "oklch(26% 0.077 238.4)",
+          "oklch(38% 0.107 238.4)",
+          "oklch(49% 0.113 238.4)",
+          "oklch(61% 0.101 238.4)",
+          "oklch(73% 0.081 238.4)",
+          "oklch(85% 0.056 238.4)",
+          "oklch(95% 0.034 238.4)"
         ]
-      },
-      "primary-hover": {
-        "role": "primary",
-        "displayName": "Deep Blue",
-        "tonalRamp": [
-          "oklch(15% 0.040 245)",
-          "oklch(26% 0.068 245)",
-          "oklch(38% 0.094 245)",
-          "oklch(49% 0.113 245)",
-          "oklch(61% 0.098 245)",
-          "oklch(73% 0.076 245)",
-          "oklch(85% 0.046 245)",
-          "oklch(95% 0.017 245)"
-        ]
-      },
-      "brand-mark": {
-        "role": "brand",
-        "displayName": "DigiPro Cyan"
       },
       "on-primary": {
         "role": "primary",
-        "displayName": "White",
+        "displayName": "On Primary",
+        "canonical": "#ffffff",
         "tonalRamp": [
-          "oklch(15% 0.000 0)",
-          "oklch(26% 0.000 0)",
-          "oklch(38% 0.000 0)",
-          "oklch(49% 0.000 0)",
-          "oklch(61% 0.000 0)",
-          "oklch(73% 0.000 0)",
-          "oklch(85% 0.000 0)",
-          "oklch(95% 0.000 0)"
+          "oklch(15% 0.000 89.9)",
+          "oklch(26% 0.000 89.9)",
+          "oklch(38% 0.000 89.9)",
+          "oklch(49% 0.000 89.9)",
+          "oklch(61% 0.000 89.9)",
+          "oklch(73% 0.000 89.9)",
+          "oklch(85% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
         ]
       },
-      "paper": {
+      "tab-hover": {
         "role": "neutral",
-        "displayName": "Paper",
+        "displayName": "Tab Hover",
+        "canonical": "#d7ebfb",
         "tonalRamp": [
-          "oklch(15% 0.000 0)",
-          "oklch(26% 0.000 0)",
-          "oklch(38% 0.000 0)",
-          "oklch(49% 0.000 0)",
-          "oklch(61% 0.000 0)",
-          "oklch(73% 0.000 0)",
-          "oklch(85% 0.000 0)",
-          "oklch(95% 0.000 0)"
+          "oklch(15% 0.011 242.0)",
+          "oklch(26% 0.021 242.0)",
+          "oklch(38% 0.029 242.0)",
+          "oklch(49% 0.030 242.0)",
+          "oklch(61% 0.027 242.0)",
+          "oklch(73% 0.022 242.0)",
+          "oklch(85% 0.015 242.0)",
+          "oklch(95% 0.009 242.0)"
         ]
       },
-      "deep-paper": {
+      "tab-active": {
+        "role": "primary",
+        "displayName": "Tab Active",
+        "canonical": "#073e6d",
+        "tonalRamp": [
+          "oklch(15% 0.034 250.5)",
+          "oklch(26% 0.066 250.5)",
+          "oklch(38% 0.092 250.5)",
+          "oklch(49% 0.097 250.5)",
+          "oklch(61% 0.087 250.5)",
+          "oklch(73% 0.070 250.5)",
+          "oklch(85% 0.048 250.5)",
+          "oklch(95% 0.029 250.5)"
+        ]
+      },
+      "dark-background": {
         "role": "neutral",
-        "displayName": "Deep Paper",
+        "displayName": "Dark Canvas",
+        "canonical": "#041222",
         "tonalRamp": [
-          "oklch(15% 0.006 248)",
-          "oklch(26% 0.010 248)",
-          "oklch(38% 0.014 248)",
-          "oklch(49% 0.017 248)",
-          "oklch(61% 0.015 248)",
-          "oklch(73% 0.011 248)",
-          "oklch(85% 0.007 248)",
-          "oklch(95% 0.003 248)"
+          "oklch(15% 0.014 251.4)",
+          "oklch(26% 0.027 251.4)",
+          "oklch(38% 0.037 251.4)",
+          "oklch(49% 0.039 251.4)",
+          "oklch(61% 0.035 251.4)",
+          "oklch(73% 0.028 251.4)",
+          "oklch(85% 0.020 251.4)",
+          "oklch(95% 0.012 251.4)"
         ]
       },
-      "navy-ink": {
+      "dark-foreground": {
         "role": "neutral",
-        "displayName": "Navy Ink",
+        "displayName": "Dark Foreground",
+        "canonical": "#f6fbff",
         "tonalRamp": [
-          "oklch(15% 0.017 252.3)",
-          "oklch(26% 0.030 252.3)",
-          "oklch(38% 0.041 252.3)",
-          "oklch(49% 0.049 252.3)",
-          "oklch(61% 0.043 252.3)",
-          "oklch(73% 0.033 252.3)",
-          "oklch(85% 0.020 252.3)",
-          "oklch(95% 0.007 252.3)"
+          "oklch(15% 0.003 241.7)",
+          "oklch(26% 0.005 241.7)",
+          "oklch(38% 0.007 241.7)",
+          "oklch(49% 0.008 241.7)",
+          "oklch(61% 0.007 241.7)",
+          "oklch(73% 0.005 241.7)",
+          "oklch(85% 0.004 241.7)",
+          "oklch(95% 0.002 241.7)"
         ]
       },
-      "muted-ink": {
+      "dark-surface": {
         "role": "neutral",
-        "displayName": "Muted Ink",
+        "displayName": "Dark Surface",
+        "canonical": "#0c2239",
         "tonalRamp": [
-          "oklch(15% 0.015 250.0)",
-          "oklch(26% 0.027 250.0)",
-          "oklch(38% 0.037 250.0)",
-          "oklch(49% 0.044 250.0)",
-          "oklch(61% 0.038 250.0)",
-          "oklch(73% 0.030 250.0)",
-          "oklch(85% 0.018 250.0)",
-          "oklch(95% 0.007 250.0)"
+          "oklch(15% 0.018 251.6)",
+          "oklch(26% 0.035 251.6)",
+          "oklch(38% 0.050 251.6)",
+          "oklch(49% 0.052 251.6)",
+          "oklch(61% 0.047 251.6)",
+          "oklch(73% 0.038 251.6)",
+          "oklch(85% 0.026 251.6)",
+          "oklch(95% 0.016 251.6)"
         ]
       },
-      "rule": {
+      "dark-card": {
         "role": "neutral",
-        "displayName": "Rule",
+        "displayName": "Dark Card",
+        "canonical": "#102a44",
         "tonalRamp": [
-          "oklch(15% 0.009 250.1)",
-          "oklch(26% 0.015 250.1)",
-          "oklch(38% 0.020 250.1)",
-          "oklch(49% 0.024 250.1)",
-          "oklch(61% 0.021 250.1)",
-          "oklch(73% 0.016 250.1)",
-          "oklch(85% 0.010 250.1)",
-          "oklch(95% 0.004 250.1)"
+          "oklch(15% 0.020 250.7)",
+          "oklch(26% 0.039 250.7)",
+          "oklch(38% 0.055 250.7)",
+          "oklch(49% 0.058 250.7)",
+          "oklch(61% 0.052 250.7)",
+          "oklch(73% 0.042 250.7)",
+          "oklch(85% 0.029 250.7)",
+          "oklch(95% 0.017 250.7)"
         ]
       },
-      "field-border": {
+      "dark-copy": {
         "role": "neutral",
-        "displayName": "Field Border",
+        "displayName": "Dark Copy",
+        "canonical": "#d0e1ef",
         "tonalRamp": [
-          "oklch(15% 0.014 249.8)",
-          "oklch(26% 0.024 249.8)",
-          "oklch(38% 0.033 249.8)",
-          "oklch(49% 0.040 249.8)",
-          "oklch(61% 0.035 249.8)",
-          "oklch(73% 0.027 249.8)",
-          "oklch(85% 0.016 249.8)",
-          "oklch(95% 0.006 249.8)"
+          "oklch(15% 0.009 242.8)",
+          "oklch(26% 0.018 242.8)",
+          "oklch(38% 0.025 242.8)",
+          "oklch(49% 0.026 242.8)",
+          "oklch(61% 0.024 242.8)",
+          "oklch(73% 0.019 242.8)",
+          "oklch(85% 0.013 242.8)",
+          "oklch(95% 0.008 242.8)"
         ]
       },
-      "reverse-muted": {
+      "dark-brand-ink": {
+        "role": "brand",
+        "displayName": "Dark Brand Ink",
+        "canonical": "#65e0ff",
+        "tonalRamp": [
+          "oklch(15% 0.041 217.0)",
+          "oklch(26% 0.080 217.0)",
+          "oklch(38% 0.111 217.0)",
+          "oklch(49% 0.117 217.0)",
+          "oklch(61% 0.105 217.0)",
+          "oklch(73% 0.084 217.0)",
+          "oklch(85% 0.058 217.0)",
+          "oklch(95% 0.035 217.0)"
+        ]
+      },
+      "dark-divider": {
         "role": "neutral",
-        "displayName": "Reverse Muted",
+        "displayName": "Dark Divider",
+        "canonical": "#365674",
         "tonalRamp": [
-          "oklch(15% 0.008 250.1)",
-          "oklch(26% 0.014 250.1)",
-          "oklch(38% 0.020 250.1)",
-          "oklch(49% 0.024 250.1)",
-          "oklch(61% 0.021 250.1)",
-          "oklch(73% 0.016 250.1)",
-          "oklch(85% 0.010 250.1)",
-          "oklch(95% 0.004 250.1)"
+          "oklch(15% 0.022 247.9)",
+          "oklch(26% 0.042 247.9)",
+          "oklch(38% 0.059 247.9)",
+          "oklch(49% 0.062 247.9)",
+          "oklch(61% 0.056 247.9)",
+          "oklch(73% 0.045 247.9)",
+          "oklch(85% 0.031 247.9)",
+          "oklch(95% 0.019 247.9)"
         ]
       },
-      "status-in-practice": {
-        "role": "semantic",
-        "displayName": "In practice green"
-      },
-      "status-in-progress": {
-        "role": "semantic",
-        "displayName": "In progress amber"
+      "dark-primary": {
+        "role": "primary",
+        "displayName": "Dark Primary",
+        "canonical": "#5adfff",
+        "tonalRamp": [
+          "oklch(15% 0.043 216.6)",
+          "oklch(26% 0.083 216.6)",
+          "oklch(38% 0.116 216.6)",
+          "oklch(49% 0.123 216.6)",
+          "oklch(61% 0.110 216.6)",
+          "oklch(73% 0.088 216.6)",
+          "oklch(85% 0.061 216.6)",
+          "oklch(95% 0.037 216.6)"
+        ]
       }
     },
     "typographyMeta": {
+      "hero": {
+        "displayName": "Hero",
+        "purpose": "Homepage carousel headline only. The token records the 96px wide-screen maximum; mobile overrides to 10.5vw."
+      },
       "display": {
         "displayName": "Display",
-        "purpose": "Opening headlines and receipt headline. The token records the wide-screen maximum."
+        "purpose": "Contact band and thank-you headlines. The token records the 5rem wide-screen maximum."
       },
-      "headline": {
-        "displayName": "Headline",
-        "purpose": "Major section headings. The token records the wide-screen maximum."
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Primary section titles such as Our services, Why DigiPro and About DigiPro."
+      },
+      "heading-sm": {
+        "displayName": "Heading small",
+        "purpose": "Sub-section titles above a top rule, such as Our founders."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Leadership, governance and form headings. The token records the wide-screen maximum."
+        "purpose": "Policy card and accordion headings. The token records the 26px wide-screen maximum."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Section and profile introductions."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Supporting copy, lists, contact details and entered form text."
+        "purpose": "Supporting copy, task rows, contact details and entered form text."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Compact navigation and persistent field labels."
+        "purpose": "Uppercase kickers and contact column labels."
       },
-      "action": {
-        "displayName": "Action",
-        "purpose": "Primary link and submit text."
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "DigiPro masthead wordmark beside the mark."
       },
-      "process-title": {
-        "displayName": "Process title",
-        "purpose": "Finance process disclosure labels. The token records the wide-screen maximum."
+      "wordmark-caption": {
+        "displayName": "Wordmark caption",
+        "purpose": "Uppercase Outsourcing Ltd. line under the wordmark."
       }
     },
-    "shadows": [],
-    "motion": [],
-    "breakpoints": [
+    "shadows": [
       {
-        "name": "stacked sections",
-        "value": "46rem"
+        "name": "panel",
+        "value": "0 16px 40px -22px rgb(12 62 113 / 0.26), 0 3px 8px -4px rgb(16 61 96 / 0.15)",
+        "purpose": "Light-mode resting shadow for service accordion, finance panel, policy cards and the inquiry card."
       },
       {
-        "name": "compact layout",
-        "value": "34rem"
+        "name": "panel-dark",
+        "value": "0 16px 38px -16px rgb(1 9 21 / 0.6), inset 0 1px rgb(255 255 255 / 0.06)",
+        "purpose": "Dark-mode replacement for the same panels, adding a 1px inner highlight."
+      },
+      {
+        "name": "navbar",
+        "value": "0 8px 28px -8px rgb(0 12 32 / 0.38)",
+        "purpose": "Masthead shadow that appears once the page has scrolled past 8px."
+      },
+      {
+        "name": "hero-action",
+        "value": "0 10px 15px -3px rgb(4 25 49 / 0.4), 0 4px 6px -4px rgb(4 25 49 / 0.4)",
+        "purpose": "Lifts the aqua hero call to action off the photographic slide."
+      }
+    ],
+    "motion": [
+      {
+        "name": "marquee",
+        "value": "36s linear infinite",
+        "purpose": "Platform logo band; pauses on hover or press and becomes a static grid under reduced motion."
+      },
+      {
+        "name": "reveal",
+        "value": "0.2s ease-out",
+        "purpose": "Finance task list fades in when a process tab is selected."
+      },
+      {
+        "name": "appear",
+        "value": "0.2s ease-out",
+        "purpose": "Back-to-top button entrance."
+      },
+      {
+        "name": "arrive",
+        "value": "0.95s cubic-bezier(0.2, 0.75, 0.25, 1)",
+        "purpose": "Team chart donut ring entrance, rotating from -145deg at 0.92 scale as the card enters the viewport."
+      },
+      {
+        "name": "tick-draw",
+        "value": "0.45s cubicOut after 140ms",
+        "purpose": "Inquiry confirmation check draws itself in on hydration; the server renders it already drawn and the animation is skipped under reduced motion."
+      },
+      {
+        "name": "slide-change",
+        "value": "0.5s ease-out",
+        "purpose": "Hero slide crossfade with a 12px rise and 4px blur; autoplay advances every 6s and stops for reduced motion."
+      },
+      {
+        "name": "header-state",
+        "value": "0.2s",
+        "purpose": "Masthead height, background and shadow change on scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "benefits 4 to 2 columns",
+        "value": "980px"
+      },
+      {
+        "name": "header and nav to sheet",
+        "value": "901px"
+      },
+      {
+        "name": "about split stacks",
+        "value": "900px"
+      },
+      {
+        "name": "finance tabs to horizontal",
+        "value": "801px"
+      },
+      {
+        "name": "services and platform band stack",
+        "value": "760px"
+      },
+      {
+        "name": "hero type and controls",
+        "value": "621px"
+      },
+      {
+        "name": "founders and contact stack",
+        "value": "600px"
+      },
+      {
+        "name": "benefits to one column",
+        "value": "540px"
+      },
+      {
+        "name": "contact grid to one column",
+        "value": "410px"
       }
     ]
   },
   "components": [
     {
-      "name": "Primary services link",
+      "name": "Hero action button",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Blue primary action leading to the full service overview.",
-      "html": "<a class=\"ds-action\" href=\"#services\">Our services</a>",
-      "css": ".ds-action { display: inline-flex; width: fit-content; min-block-size: 3rem; align-items: center; justify-content: center; gap: 0.85rem; padding: 0.7rem 1rem; border: 0; border-radius: 0; background: var(--accent, #2672ab); color: white; font: 650 0.91rem/1.35 var(--font-sans, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji); text-decoration: none; cursor: pointer; }\n.ds-action:hover { background: var(--accent-hover, #185f94); }\n.ds-action:focus-visible { outline: 2px solid var(--accent, #2672ab); outline-offset: 4px; }\n.ds-action svg { flex: none; }"
+      "refersTo": "button-hero",
+      "description": "Aqua pill on the hero slide that opens the services section.",
+      "html": "<a class=\"ds-hero-action\" href=\"#services\">Explore Services <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-hero-action { display: inline-flex; align-items: center; justify-content: center; gap: 1.25rem; height: 3.5rem; padding: 0 1.75rem; border: 1px solid transparent; border-radius: 19px; background: #55defc; color: #041931; font: 700 1rem/1.5 \"Source Sans 3 Variable\", system-ui, sans-serif; text-decoration: none; white-space: nowrap; box-shadow: 0 10px 15px -3px rgb(4 25 49 / 0.4), 0 4px 6px -4px rgb(4 25 49 / 0.4); transition: background-color 0.15s ease, translate 0.15s ease; }\n.ds-hero-action:hover { background: #a5f3fc; }\n.ds-hero-action:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }\n.ds-hero-action:active { translate: 0 1px; }\n.ds-hero-action svg { flex: none; width: 1.25rem; height: 1.25rem; }"
     },
     {
-      "name": "Inquiry submit button",
+      "name": "Primary action button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Text-only button for sending the inquiry form.",
-      "html": "<button class=\"ds-action\" type=\"submit\">Send inquiry</button>",
-      "css": ".ds-action { display: inline-flex; width: fit-content; min-block-size: 3rem; align-items: center; justify-content: center; gap: 0.85rem; padding: 0.7rem 1rem; border: 0; border-radius: 0; background: var(--accent, #2672ab); color: white; font: 650 0.91rem/1.35 var(--font-sans, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji); text-decoration: none; cursor: pointer; }\n.ds-action:hover { background: var(--accent-hover, #185f94); }\n.ds-action:focus-visible { outline: 2px solid var(--accent, #2672ab); outline-offset: 4px; }\n.ds-action svg { flex: none; }"
+      "description": "Action Blue pill for form submission and in-page primary actions.",
+      "html": "<button class=\"ds-primary-action\" type=\"submit\">Send inquiry <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17 17 7\"/><path d=\"M8 7h9v9\"/></svg></button>",
+      "css": ".ds-primary-action { display: inline-flex; align-items: center; justify-content: center; gap: 1rem; height: 3rem; padding: 0 1.5rem; border: 1px solid transparent; border-radius: 19px; background: #006c9d; color: #ffffff; font: 600 1rem/1.5 \"Source Sans 3 Variable\", system-ui, sans-serif; white-space: nowrap; cursor: pointer; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); transition: filter 0.15s ease, translate 0.15s ease; }\n.ds-primary-action:hover { filter: brightness(0.9); }\n.ds-primary-action:focus-visible { outline: 3px solid var(--ring, #0084b4); outline-offset: 4px; }\n.ds-primary-action:active { translate: 0 1px; }\n.ds-primary-action:disabled { opacity: 0.5; pointer-events: none; }\n.ds-primary-action svg { flex: none; width: 1.25rem; height: 1.25rem; }"
     },
     {
-      "name": "Inquiry fields",
-      "kind": "input",
-      "refersTo": "field",
-      "description": "Persistent field labels, a muted optional annotation and a vertically resizable message.",
-      "html": "<div class=\"ds-fields\"><label class=\"ds-field-label\">Company <span>(optional)</span><input class=\"ds-field\" name=\"company\" autocomplete=\"organization\" maxlength=\"180\"></label><label class=\"ds-field-label\">How can we help?<textarea class=\"ds-field\" name=\"message\" rows=\"5\" maxlength=\"3000\" required></textarea></label></div>",
-      "css": ".ds-fields { display: grid; gap: 0.95rem; }\n.ds-field-label { display: block; color: var(--ink, #10243a); font: 650 0.92rem/1.6 var(--font-sans, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji); }\n.ds-field-label span { font-weight: 400; color: var(--muted-ink, #465b71); }\n.ds-field { display: block; box-sizing: border-box; width: 100%; margin-top: 0.27rem; padding: 0.68rem; border: 1px solid #6d8196; border-radius: 0; background: var(--paper, #ffffff); color: var(--ink, #10243a); caret-color: var(--accent, #2672ab); font: 400 1rem/1.6 var(--font-sans, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji); }\ntextarea.ds-field { resize: vertical; }\n.ds-field:focus-visible { outline: 2px solid var(--accent, #2672ab); outline-offset: 4px; }"
+      "name": "Outline action on navy",
+      "kind": "button",
+      "refersTo": "button-outline-on-navy",
+      "description": "Translucent outlined pill for actions that sit on the midnight masthead or deep-wash bands.",
+      "html": "<a class=\"ds-navy-outline\" href=\"#contact\">Get in Touch <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17 17 7\"/><path d=\"M8 7h9v9\"/></svg></a>",
+      "css": ".ds-navy-outline { display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem; height: 2.75rem; padding: 0 1.25rem; border: 1px solid rgb(255 255 255 / 0.7); border-radius: 19px; background: rgb(4 25 49 / 0.3); color: #ffffff; font: 600 1rem/1.5 \"Source Sans 3 Variable\", system-ui, sans-serif; text-decoration: none; white-space: nowrap; transition: background-color 0.15s ease, color 0.15s ease, translate 0.15s ease; }\n.ds-navy-outline:hover { background: #ffffff; color: #041931; }\n.ds-navy-outline:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }\n.ds-navy-outline:active { translate: 0 1px; }\n.ds-navy-outline svg { flex: none; width: 1.25rem; height: 1.25rem; }"
     },
     {
       "name": "Masthead navigation",
       "kind": "nav",
-      "refersTo": "masthead-nav",
-      "description": "Sticky masthead links with a contact action. On narrow screens the same links open from a native Menu disclosure.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#services\">Services</a><a href=\"#finance\">Finance &amp; Accounting</a><a href=\"#about\">About</a><a class=\"ds-nav-action\" href=\"#contact\">Contact us</a></nav>",
-      "css": ".ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(1rem, 2.6vw, 2.25rem); }\n.ds-nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--ink, #10243a); font: 650 0.92rem/1.6 var(--font-sans, system-ui, sans-serif); text-decoration: none; }\n.ds-nav a:hover:not(.ds-nav-action) { text-decoration: underline; text-underline-offset: 0.25em; }\n.ds-nav a:focus-visible { outline: 2px solid var(--accent, #2672ab); outline-offset: 4px; }\n.ds-nav .ds-nav-action { padding-inline: 1rem; background: var(--accent, #2672ab); color: white; }\n.ds-nav .ds-nav-action:hover { background: #185f94; }"
+      "description": "Fixed translucent midnight header with aqua-underlined links and the contact action; collapses to a sheet below 901px.",
+      "html": "<header class=\"ds-masthead\"><a class=\"ds-masthead-brand\" href=\"#home\">DigiPro<small>Outsourcing Ltd.</small></a><nav class=\"ds-masthead-nav\" aria-label=\"Main navigation\"><a href=\"#services\">Services</a><a href=\"#why\" aria-current=\"location\">Why DigiPro</a><a href=\"#about\">About Us</a><a class=\"ds-masthead-cta\" href=\"#contact\">Get in Touch</a></nav></header>",
+      "css": ".ds-masthead { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 94px; padding: 0 7%; background: rgb(4 25 49 / 0.5); border-bottom: 1px solid rgb(255 255 255 / 0.2); backdrop-filter: blur(12px) saturate(1.5); color: #ffffff; }\n.ds-masthead-brand { display: inline-flex; align-items: center; gap: 0.625rem; color: #ffffff; font: 800 29px/1 \"Source Sans 3 Variable\", system-ui, sans-serif; letter-spacing: -0.025em; text-decoration: none; }\n.ds-masthead-brand small { font: 600 10px/1.2 \"Source Sans 3 Variable\", system-ui, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; }\n.ds-masthead-nav { display: flex; align-items: center; gap: clamp(24px, 3.3vw, 60px); font: 600 1rem/1.5 \"Source Sans 3 Variable\", system-ui, sans-serif; }\n.ds-masthead-nav a { position: relative; padding: 0.625rem 0; color: #ffffff; text-decoration: none; transition: color 0.2s ease; }\n.ds-masthead-nav a::after { content: \"\"; position: absolute; inset-inline: 0; bottom: 1px; height: 2px; background: #55defc; transform: scaleX(0); transition: transform 0.25s ease; }\n.ds-masthead-nav a:hover, .ds-masthead-nav a[aria-current=\"location\"] { color: #55defc; }\n.ds-masthead-nav a:hover::after, .ds-masthead-nav a[aria-current=\"location\"]::after { transform: scaleX(1); }\n.ds-masthead-nav a:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }\n.ds-masthead-nav a.ds-masthead-cta { height: 2.75rem; display: inline-flex; align-items: center; padding: 0 1.25rem; border: 1px solid rgb(255 255 255 / 0.7); border-radius: 19px; background: rgb(4 25 49 / 0.3); }\n.ds-masthead-nav a.ds-masthead-cta:hover { background: #ffffff; color: #041931; }"
     },
     {
-      "name": "Finance process disclosure",
+      "name": "Services accordion",
       "kind": "custom",
-      "refersTo": "process-disclosure",
-      "description": "A ruled process row with a leading line icon and native open and closed states.",
-      "html": "<details class=\"ds-process\"><summary><span class=\"ds-process-label\"><svg aria-hidden=\"true\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3h12v18l-3-2-3 2-3-2-3 2V3Zm3 5h6m-6 4h6\"/></svg>Procure to Pay</span><svg aria-hidden=\"true\" width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\"><path d=\"M5 12h14\"/><path class=\"ds-process-vertical\" d=\"M12 5v14\"/></svg></summary><ul><li>Process local and foreign vendor invoices from receipt to payment.</li></ul></details>",
-      "css": ".ds-process { border-block: 1px solid var(--line, #b3c0ce); color: var(--ink, #10243a); }\n.ds-process summary { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding: clamp(0.75rem, 2vw, 1.15rem) 0.45rem; list-style: none; font: 600 clamp(1.48rem, 3vw, 2.25rem)/1.15 var(--display, \"Source Serif 4\", Georgia, serif); cursor: pointer; }\n.ds-process summary::-webkit-details-marker { display: none; }\n.ds-process summary:hover { background: var(--paper, #ffffff); }\n.ds-process summary:focus-visible { outline: 2px solid var(--accent, #2672ab); outline-offset: 4px; }\n.ds-process-label { display: inline-flex; align-items: center; gap: 0.65rem; }\n.ds-process svg { flex: none; }\n.ds-process[open] .ds-process-vertical { display: none; }\n.ds-process ul { display: grid; gap: 0.35rem; margin: 0; padding: 0 1rem 1.25rem 2.9rem; color: var(--muted-ink, #465b71); font: 400 1rem/1.6 var(--font-sans, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji); list-style: disc; }"
+      "refersTo": "service-panel",
+      "description": "White shadowed panel of service rows, one open at a time, each led by a Brand Ink icon.",
+      "html": "<div class=\"ds-services\"><details class=\"ds-service\" open><summary><svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><path d=\"M8 6h8M8 11h2M8 15h2M8 19h2M14 11v6\"/></svg><span>Finance &amp; accounting</span><svg class=\"ds-service-sign\" aria-hidden=\"true\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14\"/><path class=\"ds-service-vertical\" d=\"M12 5v14\"/></svg></summary><p>We handle supplier invoices and payments, customer billing and collections, and month-end reporting.</p></details><details class=\"ds-service\"><summary><svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6M9 15l2 2 4-4\"/></svg><span>Tax, audit &amp; compliance</span><svg class=\"ds-service-sign\" aria-hidden=\"true\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14\"/><path class=\"ds-service-vertical\" d=\"M12 5v14\"/></svg></summary><p>We prepare tax and VAT reports, support internal audits and help test financial reporting controls under SOX and ICFR.</p></details></div>",
+      "css": ".ds-services { overflow: hidden; border-radius: 13px; background: #ffffff; color: #051e39; box-shadow: 0 16px 40px -22px rgb(12 62 113 / 0.26), 0 3px 8px -4px rgb(16 61 96 / 0.15); }\n.ds-service + .ds-service { border-top: 1px solid var(--divider, #bfcede); }\n.ds-service summary { display: flex; align-items: center; gap: 0.75rem; padding: 1.25rem 1.5rem; list-style: none; cursor: pointer; font: 600 1.25rem/1.4 \"Source Sans 3 Variable\", system-ui, sans-serif; transition: color 0.15s ease; }\n.ds-service summary::-webkit-details-marker { display: none; }\n.ds-service summary:hover { color: var(--brand-ink, #00688c); }\n.ds-service summary:focus-visible { outline: 3px solid var(--ring, #0084b4); outline-offset: -3px; }\n.ds-service summary > svg:first-child { flex: none; width: 22px; height: 22px; color: var(--brand-ink, #00688c); }\n.ds-service summary span { flex: 1; }\n.ds-service .ds-service-sign { flex: none; width: 19px; height: 19px; color: var(--brand-ink, #00688c); }\n.ds-service[open] .ds-service-vertical { display: none; }\n.ds-service p { margin: 0; padding: 0 1.5rem 1.5rem 2.625rem; color: var(--copy, #304961); font: 400 1rem/1.6 \"Source Sans 3 Variable\", system-ui, sans-serif; }"
     },
     {
-      "name": "Business services entry",
-      "kind": "custom",
-      "refersTo": "service-entry",
-      "description": "A navy serif title and muted service list with a fine divider on white.",
-      "html": "<section class=\"ds-service\"><h3>Information Technology</h3><ul><li>IT operations</li><li>IT service desk</li></ul></section>",
-      "css": ".ds-service { color: var(--ink, #10243a); background: var(--paper, #ffffff); border-top: 1px solid var(--line, #b3c0ce); padding: 1rem 0 1.3rem; }\n.ds-service h3 { margin: 0; font: 600 clamp(1.35rem, 2.2vw, 1.8rem)/1.15 var(--display, Georgia, serif); }\n.ds-service ul { display: grid; gap: 0.2rem; margin: 0.65rem 0 0; padding-left: 1.2rem; color: var(--muted-ink, #465b71); list-style: disc; }"
+      "name": "Finance process tab",
+      "kind": "button",
+      "refersTo": "tab-active",
+      "description": "Vertical pill tab list; the active tab becomes a navy gradient with an aqua arrow, and turns into a three-column row below 801px.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Finance processes\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Order to Cash</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Procure to Pay <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Record to Report</button></div>",
+      "css": ".ds-tabs { display: flex; flex-direction: column; gap: 0.375rem; }\n.ds-tab { display: flex; align-items: center; gap: 0.375rem; width: 100%; padding: 1rem 1.375rem; border: 1px solid transparent; border-radius: 10px; background: var(--surface, #eef5fb); color: var(--ink-secondary, #102f4f); font: 600 1.2rem/1.5 \"Source Sans 3 Variable\", system-ui, sans-serif; text-align: left; cursor: pointer; transition: background-color 0.15s ease, color 0.15s ease; }\n.ds-tab:hover { background: var(--tab-hover, #d7ebfb); }\n.ds-tab[aria-selected=\"true\"] { background-image: linear-gradient(105deg, #0b5e94, #062f52); color: #ffffff; }\n.ds-tab[aria-selected=\"true\"] svg { margin-left: auto; color: #55defc; }\n.ds-tab:focus-visible { outline: 3px solid var(--ring, #0084b4); outline-offset: 2px; }\n.ds-tab svg { flex: none; width: 20px; height: 20px; }\n@media (max-width: 800px) { .ds-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.375rem; } .ds-tab { padding: 0.75rem 0.3125rem; font-size: 1rem; line-height: 1.2; text-wrap: balance; justify-content: center; text-align: center; } .ds-tab svg { display: none; } }"
     },
     {
-      "name": "Leader biography disclosure",
+      "name": "Finance process panel",
       "kind": "custom",
-      "refersTo": "leader-biography",
-      "description": "Underlined native disclosure below a leader’s profile summary.",
-      "html": "<details class=\"ds-bio\"><summary>Experience and qualifications</summary><p>His qualifications include FCA (ICAB), ACA (England and Wales), and Certified Information Systems Auditor (CISA).</p></details>",
-      "css": ".ds-bio { margin-top: 0.65rem; color: var(--ink, #10243a); font: 400 1rem/1.6 var(--font-sans, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji); }\n.ds-bio summary { min-height: 2.75rem; width: fit-content; align-content: center; cursor: pointer; font-weight: 650; text-decoration: underline; text-underline-offset: 0.2em; }\n.ds-bio summary:focus-visible { outline: 2px solid var(--accent, #2672ab); outline-offset: 4px; }\n.ds-bio p { margin-block: 0.45rem 0.7rem; color: var(--muted-ink, #465b71); }"
+      "refersTo": "finance-panel",
+      "description": "Pale washed panel of task rows with a divider between rows and a Brand Ink icon per task.",
+      "html": "<div class=\"ds-process-panel\"><div class=\"ds-process-row\"><svg aria-hidden=\"true\" width=\"25\" height=\"25\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 2h16v20H4z\"/><path d=\"M8 6h8M8 11h5M8 16h3\"/></svg><div><h4>Supplier invoices</h4><p>Receive and pay utility bills and invoices from local and overseas suppliers.</p></div></div><div class=\"ds-process-row\"><svg aria-hidden=\"true\" width=\"25\" height=\"25\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/></svg><div><h4>Lease payments</h4><p>Maintain lease schedules and make payments as they fall due.</p></div></div></div>",
+      "css": ".ds-process-panel { display: grid; border-radius: 20px; background: var(--surface-wash, linear-gradient(118deg, #f4fbff, #e9f2ff)); padding: 0.375rem clamp(22px, 2.4vw, 36px); color: #051e39; box-shadow: 0 16px 40px -22px rgb(12 62 113 / 0.26), 0 3px 8px -4px rgb(16 61 96 / 0.15); }\n.ds-process-row { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1rem; padding: 1.25rem 0; }\n.ds-process-row + .ds-process-row { border-top: 1px solid var(--divider, #bfcede); }\n.ds-process-row > svg { flex: none; width: 25px; height: 25px; margin-top: 0.125rem; color: var(--brand-ink, #00688c); }\n.ds-process-row h4 { margin: 0 0 0.25rem; font: 700 1.25rem/1.4 \"Source Sans 3 Variable\", system-ui, sans-serif; }\n.ds-process-row p { margin: 0; color: var(--copy, #304961); font: 400 1rem/1.5 \"Source Sans 3 Variable\", system-ui, sans-serif; }"
+    },
+    {
+      "name": "Policy card",
+      "kind": "card",
+      "refersTo": "policy-card",
+      "description": "Raised navy card on the Why DigiPro band with a plus toggle that rotates open.",
+      "html": "<article class=\"ds-policy\"><div><h3>Process governance</h3><p>How we review service quality and manage financial controls.</p></div><span class=\"ds-policy-toggle\" aria-hidden=\"true\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></span></article>",
+      "css": ".ds-policy { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: clamp(20px, 2.3vw, 34px); border-radius: 13px; background: #103451; color: #ffffff; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.15), 0 16px 40px -22px rgb(12 62 113 / 0.26), 0 3px 8px -4px rgb(16 61 96 / 0.15); }\n.ds-policy h3 { margin: 0; font: 700 26px/1.25 \"Source Sans 3 Variable\", system-ui, sans-serif; letter-spacing: -0.025em; }\n.ds-policy p { margin: 0.5rem 0 0; color: #f1f5f9; font: 400 1rem/1.6 \"Source Sans 3 Variable\", system-ui, sans-serif; text-wrap: pretty; }\n.ds-policy-toggle { display: grid; flex: none; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 9999px; background: #1c466b; color: #a3e5ff; transition: background-color 0.2s ease, color 0.2s ease, rotate 0.2s ease; }\n.ds-policy:hover .ds-policy-toggle, .ds-policy:focus-within .ds-policy-toggle { background: #55defc; color: #041931; }\n.ds-policy:focus-visible { outline: 3px solid #55defc; outline-offset: 4px; }\n.ds-policy-toggle svg { width: 20px; height: 20px; }"
+    },
+    {
+      "name": "Founder profile",
+      "kind": "custom",
+      "refersTo": "founder-portrait",
+      "description": "Two-column founder entry with a circular 104px portrait, Brand Ink role, credential line and bio paragraphs.",
+      "html": "<article class=\"ds-founder\"><div class=\"ds-founder-portrait\" aria-hidden=\"true\"></div><h4>Mohammad Saif Uddin</h4><p class=\"ds-role\">Chairman</p><p class=\"ds-credential\">CA (England and Wales, ICAB) · CISA</p><p class=\"ds-bio\">A former director at KPMG Bangladesh, Saif is a qualified Chartered Accountant and Certified Information Systems Auditor.</p></article>",
+      "css": ".ds-founder { display: grid; grid-template-columns: 104px 1fr; align-content: start; align-items: center; column-gap: 1.375rem; color: #051e39; }\n.ds-founder-portrait { grid-row: span 2; width: 100%; aspect-ratio: 1; border-radius: 9999px; background: var(--surface-wash, linear-gradient(118deg, #f4fbff, #e9f2ff)); box-shadow: inset 0 0 0 1px rgb(16 47 79 / 0.12); }\n.ds-founder h4 { align-self: end; margin: 0; font: 700 clamp(1.35rem, 2vw, 1.8rem)/1.15 \"Source Sans 3 Variable\", system-ui, sans-serif; letter-spacing: -0.025em; }\n.ds-founder .ds-role { align-self: start; margin: 0.3125rem 0 0; color: var(--brand-ink, #00688c); font: 600 1.125rem/1.5 \"Source Sans 3 Variable\", system-ui, sans-serif; }\n.ds-founder .ds-credential { grid-column: 1 / -1; margin: 0.875rem 0 0; color: var(--ink-secondary, #102f4f); font: 600 1rem/1.6 \"Source Sans 3 Variable\", system-ui, sans-serif; }\n.ds-founder .ds-bio { grid-column: 1 / -1; margin: 0.875rem 0 0; color: var(--copy, #304961); font: 400 1.125rem/1.6 \"Source Sans 3 Variable\", system-ui, sans-serif; }\n@media (max-width: 600px) { .ds-founder { grid-template-columns: 80px 1fr; column-gap: 1rem; } }"
+    },
+    {
+      "name": "Inquiry card and fields",
+      "kind": "input",
+      "description": "White card on the contact band: persistent labels, rounded fields, a required message and the primary submit.",
+      "html": "<form class=\"ds-inquiry\" method=\"post\" action=\"/api/inquiry.php\"><h3>Send an inquiry</h3><label>Full name<input class=\"ds-field\" name=\"name\" autocomplete=\"name\" required></label><label>Company <span class=\"ds-optional\">(optional)</span><input class=\"ds-field\" name=\"company\" autocomplete=\"organization\"></label><label>How can we help?<textarea class=\"ds-field\" name=\"message\" rows=\"5\" required></textarea></label><button class=\"ds-primary-action\" type=\"submit\">Send inquiry</button></form>",
+      "css": ".ds-inquiry { display: grid; gap: 1.25rem; border-radius: 13px; background: #ffffff; padding: 1.5rem; color: #051e39; box-shadow: 0 16px 40px -22px rgb(12 62 113 / 0.26), 0 3px 8px -4px rgb(16 61 96 / 0.15); }\n.ds-inquiry h3 { margin: 0; font: 700 1.875rem/1.2 \"Source Sans 3 Variable\", system-ui, sans-serif; }\n.ds-inquiry label { display: block; font: 600 1rem/1.6 \"Source Sans 3 Variable\", system-ui, sans-serif; }\n.ds-inquiry .ds-optional { font-weight: 400; color: var(--copy, #304961); }\n.ds-field { display: block; box-sizing: border-box; width: 100%; height: 2.75rem; margin-top: 0.5rem; padding: 0 0.75rem; border: 1px solid #72869b; border-radius: 13px; background: #ffffff; color: #051e39; font: 400 1rem/1.5 \"Source Sans 3 Variable\", system-ui, sans-serif; caret-color: var(--brand-ink, #00688c); transition: border-color 0.15s ease, outline-color 0.15s ease; }\ntextarea.ds-field { height: auto; min-height: 8rem; padding: 0.5rem 0.75rem; resize: vertical; }\n.ds-field:focus-visible { border-color: var(--brand-ink, #00688c); outline: 2px solid var(--brand-ink, #00688c); outline-offset: 2px; }\n.ds-field:user-invalid { border-color: oklch(0.577 0.245 27.325); outline-color: oklch(0.577 0.245 27.325); }\n.ds-inquiry .ds-primary-action { justify-self: start; }"
     }
   ],
   "narrative": {
-    "northStar": "The Business Journal",
-    "overview": "White and pale blue organize the content below a navy opening. Navy serif headings and fine rules guide readers between service lists, finance processes, and company evidence. Company-profile illustrations and original logos sit on surfaces matched to their colors.",
+    "northStar": "Operations in expert hands.",
+    "overview": "The redesigned site reads as a confident, modern B2B operations brand rather than a printed company profile. A deep navy opening with aqua accents gives way to crisp white and pale-blue content bands, rounded white panels and a strong sans-serif hierarchy. The tone is calm and substantial: big statements, generous air, and evidence arranged in tidy, scannable panels.",
     "keyCharacteristics": [
-      "Source Serif 4 headlines with system sans-serif copy and controls",
-      "White and pale blue content sections, a navy opening, and blue actions",
-      "Flat sections and square controls with generous margins",
-      "Company profile imagery and the original cyan DigiPro mark"
+      "Deep midnight navy for the hero, \"Why DigiPro\" and contact bands; aqua for primary hero actions, icons and accents",
+      "White and pale-blue content sections grouped into rounded panels with soft, low-opacity shadows",
+      "A single variable sans family (Source Sans 3) across display and body, with tight tracking on large headings",
+      "Full light and dark themes driven by CSS custom properties, with dark values widening the navy family rather than switching palettes",
+      "Lucide line icons, original platform marks and circular founder portraits"
     ],
     "rules": [
       {
-        "name": "Action colors",
-        "body": "Use white text on blue for primary actions. On navy, keep the blue outline visible when the button darkens on hover.",
+        "name": "Color rule",
+        "body": "On navy, body copy uses `slate-100`/`slate-300` and accents use aqua or `sky-200`; on white, accents use Brand Ink. Never place aqua text on white.",
         "section": "colors"
       }
     ],
     "dos": [
-      "Do align full-width sections to the same inner shell and use rules to group related material.",
-      "Do use the approved company profile images and preserve the proportions of portraits and platform marks.",
-      "Do use visible focus outlines and preserve the native open and closed states of disclosures."
+      "Do build page bands from the existing tokens (`bg-surface`, `bg-midnight`, `bg-deep-wash`, `bg-surface-wash`, `shadow-panel`) rather than inventing new surfaces.",
+      "Do keep large headings at 700 with tight tracking, and reserve aqua for navy surfaces and accents.",
+      "Do preserve both themes by styling with the custom properties in `src/styles/global.css`; use `dark:` only for one-off image swaps such as the QuickBooks and Workday marks.",
+      "Do keep motion subtle and honor `prefers-reduced-motion` for the marquee, carousel and reveal animations."
     ],
     "donts": [
-      "Don't add shadows to the ruled rows, tiles or form controls.",
-      "Don't recolor the platform marks to match the site palette."
+      "Don't add borders or hard shadows to panels that already use `shadow-panel`.",
+      "Don't recolor the platform logos or crop founder portraits below their circular frame.",
+      "Don't reintroduce the old serif display face or square controls; the current identity is a single sans family with pill actions and rounded panels."
     ]
   }
 }
