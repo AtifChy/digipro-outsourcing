@@ -1,0 +1,1 @@
+import{J as e}from"./client.C2-EmedN.js";e(),typeof window<`u`&&((globalThis.__svelte??={}).v??=new Set).add(`5`);
