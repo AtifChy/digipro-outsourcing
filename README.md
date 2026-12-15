@@ -4,13 +4,13 @@ The public company website is built with Astro, Svelte 5 and Tailwind CSS v4. It
 
 ## Structure
 
-| Path | Purpose |
-| --- | --- |
-| `src/pages/index.astro` | Homepage shell, theme bootstrapping, section order |
-| `src/components/` | Hero, platform marquee, services, finance, company and inquiry sections |
-| `src/pages/inquiry/received.astro` | Thank-you page shown after a successful inquiry |
-| `src/styles/global.css` | Tailwind imports, theme tokens, keyframes and base layer |
-| `public/api/` | PHPMailer endpoint, Composer manifest, Apache rules |
+| Path                               | Purpose                                                                 |
+| ---------------------------------- | ----------------------------------------------------------------------- |
+| `src/pages/index.astro`            | Homepage shell, theme bootstrapping, section order                      |
+| `src/components/`                  | Hero, platform marquee, services, finance, company and inquiry sections |
+| `src/pages/inquiry/received.astro` | Thank-you page shown after a successful inquiry                         |
+| `src/styles/global.css`            | Tailwind imports, theme tokens, keyframes and base layer                |
+| `public/api/`                      | PHPMailer endpoint, Composer manifest, Apache rules                     |
 
 ## Development
 
@@ -27,14 +27,14 @@ PHP dependencies are installed from `public/api/composer.lock` and are excluded 
 
 The site inquiry endpoint is `public/api/inquiry.php` and sends mail through PHPMailer. It loads environment variables with `vlucas/phpdotenv`. `SMTP_TO` is required; `SMTP_FROM` defaults to `SMTP_USER`.
 
-| Variable | Required | Description |
-| --- | --- | --- |
-| `SMTP_HOST` | yes | Outgoing SMTP hostname from cPanel's **Email Accounts → Connect Devices**, supplied as a bare hostname |
-| `SMTP_PORT` | yes | `465` for implicit SSL or `587` for STARTTLS |
-| `SMTP_USER` | yes | SMTP login username |
-| `SMTP_PASSWORD` | yes | SMTP login password |
-| `SMTP_FROM` | no | Sender address; defaults to `SMTP_USER` |
-| `SMTP_TO` | yes | Inquiry recipient address |
+| Variable        | Required | Description                                                                                            |
+| --------------- | -------- | ------------------------------------------------------------------------------------------------------ |
+| `SMTP_HOST`     | yes      | Outgoing SMTP hostname from cPanel's **Email Accounts → Connect Devices**, supplied as a bare hostname |
+| `SMTP_PORT`     | yes      | `465` for implicit SSL or `587` for STARTTLS                                                           |
+| `SMTP_USER`     | yes      | SMTP login username                                                                                    |
+| `SMTP_PASSWORD` | yes      | SMTP login password                                                                                    |
+| `SMTP_FROM`     | no       | Sender address; defaults to `SMTP_USER`                                                                |
+| `SMTP_TO`       | yes      | Inquiry recipient address                                                                              |
 
 Copy `.env.example` to `.env` and fill in the real values. Locally, place `.env` at the repository root. On cPanel, place `.env` in the directory **above** `public_html`, outside the public document root; the handler resolves that location automatically. Keep `.env` untracked and private. Environment variables configured directly in PHP/cPanel take precedence over values in `.env`.
 

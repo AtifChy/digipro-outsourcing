@@ -141,8 +141,7 @@
     linear-gradient(90deg, #041931 17%, #041931f2 30%, #062040b8 48%, #0038701a 80%),
     linear-gradient(180deg, #041933a6, transparent 36%, #003d741f 58%, #001329eb);
   --background-image-hero-compact:
-    linear-gradient(90deg, #02162df0, #062244b8),
-    linear-gradient(#03183570, transparent, #041831b8);
+    linear-gradient(90deg, #02162df0, #062244b8), linear-gradient(#03183570, transparent, #041831b8);
   --shadow-panel: var(--panel-shadow);
   --shadow-navbar: 0 8px 28px -8px rgb(0 12 32 / 38%);
   --color-sidebar-ring: var(--sidebar-ring);

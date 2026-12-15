@@ -24,7 +24,7 @@
   );
 </script>
 
-<div class="rounded-panel bg-surface-wash shadow-panel @container" bind:this={chart}>
+<div class="@container rounded-panel bg-surface-wash shadow-panel" bind:this={chart}>
   <div
     class="grid grid-cols-[39%_1fr] items-center gap-[6%] p-[5.5cqw] @max-[510px]:grid-cols-1 @max-[510px]:gap-4 @max-[510px]:p-6"
   >
@@ -35,7 +35,7 @@
         viewBox="0 0 200 200"
         aria-hidden="true"
         data-entered={view.current}
-        class="data-[entered=true]:motion-safe:animate-arrive absolute size-full -rotate-90"
+        class="absolute size-full -rotate-90 data-[entered=true]:motion-safe:animate-arrive"
       >
         {#each segments as { count, color, start }}
           <circle
@@ -51,8 +51,8 @@
           />
         {/each}
       </svg>
-      <h3 class="text-copy text-center text-[clamp(14px,8cqw,18px)] font-medium">
-        <strong class="text-brand-ink block text-[29cqw] leading-[1.05] tracking-[-.04em]">
+      <h3 class="text-center text-[clamp(14px,8cqw,18px)] font-medium text-copy">
+        <strong class="block text-[29cqw] leading-[1.05] tracking-[-.04em] text-brand-ink">
           <NumberTicker value={50} />+
         </strong> professionals
       </h3>
@@ -60,7 +60,7 @@
     <ul class="text-ink-secondary">
       {#each segments as { label, color }}
         <li
-          class="[&+li]:border-divider flex items-center gap-2.5 py-2.75 leading-tight @max-[510px]:py-2.25 [&+li]:border-t"
+          class="flex items-center gap-2.5 py-2.75 leading-tight @max-[510px]:py-2.25 [&+li]:border-t [&+li]:border-divider"
         >
           <span class="size-2.5 flex-none rounded-full" style:background={color}></span>{label}
         </li>
