@@ -17,6 +17,8 @@
   import { onMount } from "svelte";
   import { prefersReducedMotion } from "svelte/motion";
 
+  import Wordmark from "./Wordmark.svelte";
+
   const links = [
     ["Home", "home"],
     ["Services", "services"],
@@ -167,20 +169,7 @@
         ? 'h-19'
         : 'h-23.5 max-[901px]:h-19'}"
     >
-      <a
-        class="flex items-center gap-2.5 text-[29px] leading-none font-extrabold tracking-tight whitespace-nowrap max-[621px]:gap-1.5 max-[621px]:text-[22px]"
-        href="#home"
-        onclick={followNavLink}
-      >
-        <img src="/digipro.svg" class="max-[621px]:size-9" alt="" width="48" height="48" />
-        <span>
-          DigiPro<small
-            class="mt-1 block text-[10px] font-semibold tracking-widest uppercase max-[621px]:text-[8px]"
-          >
-            Outsourcing Ltd.
-          </small>
-        </span>
-      </a>
+      <Wordmark onclick={followNavLink} href="#home" />
       <nav class="flex items-center gap-[clamp(24px,3.3vw,60px)] font-semibold max-[901px]:hidden">
         {#each links as [name, id]}
           <a
@@ -208,7 +197,7 @@
         <Button
           href="#contact"
           variant="outline"
-          class="h-11 gap-3 border-white/70 bg-midnight/30 px-5 text-base font-semibold text-white hover:bg-white hover:text-midnight focus-visible:outline-white max-[621px]:gap-1 max-[621px]:px-3 max-[621px]:text-sm max-[376px]:hidden"
+          class="h-11 gap-3 border-white/70 bg-midnight/30 px-5 text-base font-semibold text-white hover:bg-white hover:text-midnight focus-visible:outline-white max-[621px]:gap-1 max-[621px]:px-3 max-[621px]:text-sm max-[400px]:hidden"
           onclick={followNavLink}
         >
           Get in Touch <ArrowUpRight class="size-5 max-[421px]:hidden" />

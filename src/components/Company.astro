@@ -12,11 +12,11 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
     <div class="grid grid-cols-[1fr_1.12fr] items-center gap-[7%] max-[900px]:grid-cols-1 max-[900px]:gap-8">
       <div>
         <h2 class="text-heading font-bold tracking-tight">About DigiPro</h2>
-        <p class="text-lede text-ink-secondary mt-5">
+        <p class="mt-5 text-lede text-ink-secondary">
           From Dhaka and Chattogram, our accountant-led teams manage finance and operations for some
           of Bangladesh’s largest enterprises.
         </p>
-        <p class="text-copy mt-5 text-lg leading-relaxed">
+        <p class="mt-5 text-lg leading-relaxed text-copy">
           We work in each client’s accounting, procurement. Our work ranges from tax and VAT
           reporting to testing financial controls and automating repetitive tasks.
         </p>
@@ -24,14 +24,14 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
       <TeamBreakdown client:visible={{ rootMargin: "160px" }} />
     </div>
 
-    <h3 class="border-divider text-heading-sm mt-[clamp(48px,5vw,84px)] mb-8 border-t pt-[clamp(36px,4vw,60px)] font-bold tracking-tight">
+    <h3 class="mt-[clamp(48px,5vw,84px)] mb-8 border-t border-divider pt-[clamp(36px,4vw,60px)] text-heading-sm font-bold tracking-tight">
       Our founders
     </h3>
 
     <div class="grid grid-cols-2 gap-[clamp(2rem,5vw,5rem)] max-[900px]:grid-cols-1 max-[900px]:gap-10">
       <article class="grid grid-cols-[104px_1fr] content-start items-center gap-x-5.5 max-[600px]:grid-cols-[80px_1fr] max-[600px]:gap-x-4">
         <img
-          class="bg-surface-wash row-span-2 aspect-square w-full rounded-full object-cover object-top [object-view-box:inset(0_16%_39%)]"
+          class="row-span-2 aspect-square w-full rounded-full bg-surface-wash object-cover object-top [object-view-box:inset(0_16%_39%)]"
           src="/founder-chairman.webp"
           alt="Mohammad Saif Uddin"
           loading="lazy"
@@ -39,16 +39,16 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
         <h4 class="self-end text-[clamp(1.35rem,2vw,1.8rem)] leading-[1.15] font-bold tracking-tight">
           Mohammad Saif Uddin
         </h4>
-        <p class="text-brand-ink mt-1.25 self-start text-lg font-semibold">Chairman</p>
-        <p class="text-ink-secondary col-span-full mt-3.5 text-base leading-relaxed font-semibold">
+        <p class="mt-1.25 self-start text-lg font-semibold text-brand-ink">Chairman</p>
+        <p class="col-span-full mt-3.5 text-base leading-relaxed font-semibold text-ink-secondary">
           CA (England and Wales, ICAB) · CISA
         </p>
-        <p class="text-copy col-span-full mt-3.5 text-lg leading-relaxed">
+        <p class="col-span-full mt-3.5 text-lg leading-relaxed text-copy">
           A former director at KPMG Bangladesh, Saif is a qualified Chartered Accountant (England
           and Wales, ICAB) and Certified Information Systems Auditor. He specializes in Bangladesh
           tax and VAT, with more than 25 years of experience across KPMG in Bangladesh and Malaysia.
         </p>
-        <p class="text-copy col-span-full mt-3.5 text-lg leading-relaxed">
+        <p class="col-span-full mt-3.5 text-lg leading-relaxed text-copy">
           He led audit, tax and advisory at KPMG’s Chattogram office for over eight years, managing
           outsourced back-office operations for foreign subsidiaries. His clients have included
           BATBC, Unilever, James Finlay, KAFCO and Youngone Group.
@@ -57,7 +57,7 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
 
       <article class="grid grid-cols-[104px_1fr] content-start items-center gap-x-5.5 max-[600px]:grid-cols-[80px_1fr] max-[600px]:gap-x-4">
         <img
-          class="bg-surface-wash row-span-2 aspect-square w-full rounded-full object-cover object-[center_22%]"
+          class="row-span-2 aspect-square w-full rounded-full bg-surface-wash object-cover object-[center_22%]"
           src="/founder-managing-director.webp"
           alt="Md. Soebul Islam"
           loading="lazy"
@@ -65,16 +65,16 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
         <h4 class="self-end text-[clamp(1.35rem,2vw,1.8rem)] leading-[1.15] font-bold tracking-tight">
           Md. Soebul Islam
         </h4>
-        <p class="text-brand-ink mt-1.25 self-start text-lg font-semibold">Managing Director</p>
-        <p class="text-ink-secondary col-span-full mt-3.5 text-base leading-relaxed font-semibold">
+        <p class="mt-1.25 self-start text-lg font-semibold text-brand-ink">Managing Director</p>
+        <p class="col-span-full mt-3.5 text-base leading-relaxed font-semibold text-ink-secondary">
           MBA (CU) · CA (Inter) · AFA (UK)
         </p>
-        <p class="text-copy col-span-full mt-3.5 text-lg leading-relaxed">
+        <p class="col-span-full mt-3.5 text-lg leading-relaxed text-copy">
           A BPO leader with 25 years of experience across telecom, outsourcing and consulting,
           including 20 years with Grameenphone and Telenor business units. He has also worked with
           Accenture and KPMG.
         </p>
-        <p class="text-copy col-span-full mt-3.5 text-lg leading-relaxed">
+        <p class="col-span-full mt-3.5 text-lg leading-relaxed text-copy">
           He led outsourcing work in Bangladesh and internationally, specializing in finance and
           accounting operations, transformation and process simplification. His assignments have
           included work for Unilever, Youngone Group and the Asian Development Bank.
@@ -86,7 +86,7 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
 
 <section
   id="contact"
-  class="bg-midnight bg-deep-wash overflow-hidden pt-[clamp(4.5rem,8vw,7.5rem)] pb-6 text-white"
+  class="overflow-hidden bg-midnight bg-deep-wash pt-[clamp(4.5rem,8vw,7.5rem)] pb-6 text-white"
 >
   <div class="wrap">
     <div class="grid grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] gap-[6%] pb-[clamp(4rem,7vw,6.5rem)] max-[900px]:grid-cols-1 max-[900px]:gap-14">
@@ -189,7 +189,7 @@ import TeamBreakdown from "./TeamBreakdown.svelte";
         www.digipro-outsourcing.com
       </a>
       <p class="m-0 text-xs text-slate-300 max-[600px]:basis-full">
-        © {new Date().getFullYear()} DigiPro Outsourcing Ltd.
+        © {new Date().getFullYear()} DigiPro Outsourcing Limited
       </p>
     </footer>
   </div>

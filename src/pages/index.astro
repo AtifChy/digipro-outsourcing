@@ -1,36 +1,44 @@
 ---
-import '../styles/global.css';
-import Hero from '../components/Hero.svelte';
-import Services from '../components/Services.svelte';
-import Company from '../components/Company.astro';
-import PlatformMarquee from '../components/PlatformMarquee.svelte';
+import "../styles/global.css";
+import Company from "../components/Company.astro";
+import Hero from "../components/Hero.svelte";
+import PlatformMarquee from "../components/PlatformMarquee.svelte";
+import Services from "../components/Services.svelte";
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<script is:inline>
-			try {
-				const theme = localStorage.getItem('digipro-theme');
-				document.documentElement.classList.toggle('dark',
-					theme ? theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
-			} catch {
-				document.documentElement.classList.toggle('dark', matchMedia('(prefers-color-scheme: dark)').matches);
-			}
-		</script>
-		<meta name="viewport" content="width=device-width" />
-		<title>DigiPro Outsourcing Ltd. | Business Process Outsourcing</title>
-		<meta name="description" content="DigiPro’s Bangladesh-based team provides finance and accounting, tax, payroll, audit support, IT and process automation services." />
-		<link rel="icon" href="/digipro.svg" />
-		<link rel="preload" as="image" href="/towers.webp" />
-	</head>
-	<body>
-		<main>
-			<Hero client:load />
-			<PlatformMarquee client:load />
-			<Services client:load />
-			<Company />
-		</main>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem("digipro-theme");
+        document.documentElement.classList.toggle(
+          "dark",
+          theme ? theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches,
+        );
+      } catch {
+        document.documentElement.classList.toggle(
+          "dark",
+          matchMedia("(prefers-color-scheme: dark)").matches,
+        );
+      }
+    </script>
+    <meta name="viewport" content="width=device-width" />
+    <title>DigiPro Outsourcing Limited | Business Process Outsourcing</title>
+    <meta
+      name="description"
+      content="DigiPro’s Bangladesh-based team provides finance and accounting, tax, payroll, audit support, IT and process automation services."
+    />
+    <link rel="icon" href="/digipro.svg" />
+    <link rel="preload" as="image" href="/towers.webp" />
+  </head>
+  <body>
+    <main>
+      <Hero client:load />
+      <PlatformMarquee client:load />
+      <Services client:load />
+      <Company />
+    </main>
+  </body>
 </html>

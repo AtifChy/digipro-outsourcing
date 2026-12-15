@@ -1,48 +1,98 @@
 ---
-import '../../styles/global.css';
-import { Button } from '$lib/components/ui/button';
-import Check from '@lucide/svelte/icons/check';
-import ArrowRight from '@lucide/svelte/icons/arrow-right';
+import "../../styles/global.css";
+import { Button } from "$lib/components/ui/button";
+import ArrowRight from "@lucide/svelte/icons/arrow-right";
+import ArrowUpRight from "@lucide/svelte/icons/arrow-up-right";
+import Phone from "@lucide/svelte/icons/phone";
+import ShieldCheck from "@lucide/svelte/icons/shield-check";
+
+import InquiryCheck from "../../components/InquiryCheck.svelte";
+import Wordmark from "../../components/Wordmark.svelte";
 ---
 
 <!doctype html>
 <html lang="en" class="dark">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Inquiry received | DigiPro Outsourcing Ltd.</title>
-		<meta name="robots" content="noindex" />
-		<link rel="icon" href="/digipro.svg" />
-	</head>
-	<body class="bg-midnight bg-deep-wash text-white antialiased">
-		<main class="wrap flex min-h-svh flex-col py-10 sm:py-14">
-			<a href="/" class="inline-flex w-fit items-center gap-2.5 text-[29px] leading-none font-extrabold tracking-tight focus-visible:outline-white">
-				<img src="/digipro.svg" class="size-12" alt="" width="48" height="48" />
-				<span>DigiPro<small class="mt-1 block text-[10px] font-semibold tracking-[.1em] uppercase">Outsourcing Ltd.</small></span>
-			</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inquiry received | DigiPro Outsourcing Limited</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#041931" />
+    <link rel="icon" href="/digipro.svg" />
+  </head>
+  <body class="bg-midnight bg-deep-wash text-white antialiased">
+    <div class="wrap flex min-h-svh flex-col py-6 sm:py-8">
+      <header class="flex items-center justify-between">
+        <Wordmark />
+      </header>
 
-			<div class="my-auto py-16">
-				<span class="inline-flex size-14 items-center justify-center rounded-full bg-aqua/15 text-aqua ring-1 ring-aqua/30">
-					<Check size={28} strokeWidth={2} aria-hidden="true" />
-				</span>
-				<h1 class="mt-7 max-w-[16ch] text-display font-bold tracking-tight text-balance">Thank you for your inquiry.</h1>
-				<p class="mt-6 max-w-[54ch] text-lede text-slate-100">
-					Your message has been sent to DigiPro. A member of our team will get back to you shortly.
-				</p>
-				<div class="mt-10 flex flex-wrap items-center gap-4">
-					<Button href="/" class="h-14 gap-3 bg-aqua px-7 text-base font-bold text-midnight shadow-lg shadow-midnight/40 hover:bg-cyan-200 focus-visible:outline-white">
-						Return home <ArrowRight class="size-5" aria-hidden="true" />
-					</Button>
-					<Button href="mailto:contact@digipro-outsourcing.com" variant="outline" class="h-14 border-white/40 bg-midnight/30 px-6 text-base font-semibold text-white hover:border-white hover:bg-white hover:text-midnight focus-visible:outline-white">
-						Email us
-					</Button>
-				</div>
-			</div>
+      <main class="flex flex-1 flex-col justify-center py-10">
+        <div class="mx-auto max-w-[42rem] text-center">
+          <span class="inline-flex size-14 items-center justify-center rounded-full bg-aqua/15 text-aqua ring-1 ring-aqua/30">
+            <InquiryCheck client:load />
+          </span>
+          <h1 class="mx-auto mt-7 max-w-[15ch] text-display font-bold tracking-tight text-balance">
+            Thank you for your inquiry.
+          </h1>
+          <p class="mx-auto mt-6 max-w-[54ch] text-lede text-slate-100">
+            Your message has reached DigiPro Outsourcing Limited. We’ll reply by email at the
+            address you gave us.
+          </p>
+          <p class="mx-auto mt-5 max-w-[40rem] text-sm leading-relaxed text-slate-300">
+            <ShieldCheck
+              class="mr-2 inline-block size-4.5 align-[-0.125em] text-aqua"
+              aria-hidden="true"
+            />
+            Your inquiry is handled confidentially. Every DigiPro employee signs a non-disclosure
+            agreement.
+          </p>
+          <div class="mt-9 flex flex-wrap items-center justify-center gap-x-7 gap-y-4">
+            <Button
+              href="/"
+              class="h-14 gap-3 bg-aqua px-7 text-base font-bold text-midnight shadow-lg shadow-midnight/40 hover:bg-cyan-200 focus-visible:outline-white"
+            >
+              Return home <ArrowRight class="size-5" aria-hidden="true" />
+            </Button>
+            <a
+              href="/#services"
+              class="inline-flex min-h-11 items-center gap-2 text-base font-semibold text-sky-200 hover:text-white focus-visible:outline-white"
+            >
+              Explore our services <ArrowUpRight class="size-5" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+      </main>
 
-			<footer class="flex flex-wrap items-center justify-between gap-4 border-t border-white/20 pt-6 text-sm text-slate-300">
-				<p>DigiPro Outsourcing Ltd.</p>
-				<a href="mailto:contact@digipro-outsourcing.com" class="inline-flex min-h-6 items-center hover:text-sky-200 focus-visible:outline-white">contact@digipro-outsourcing.com</a>
-			</footer>
-		</main>
-	</body>
+      <footer class="border-t border-white/20 pt-7">
+        <div class="flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
+          <div>
+            <h2 class="text-sm font-bold text-sky-200">Prefer to talk?</h2>
+            <div class="mt-1 flex flex-wrap gap-x-8">
+              <a
+                href="tel:+8801311506306"
+                class="inline-flex min-h-11 items-center gap-2.5 text-base font-semibold text-sky-200 hover:text-white focus-visible:outline-white"
+              >
+                <Phone class="size-4.5 shrink-0" aria-hidden="true" /> +880 13 1150 6306
+              </a>
+              <a
+                href="tel:+8801819380455"
+                class="inline-flex min-h-11 items-center gap-2.5 text-base font-semibold text-sky-200 hover:text-white focus-visible:outline-white"
+              >
+                <Phone class="size-4.5 shrink-0" aria-hidden="true" /> +880 18 1938 0455
+              </a>
+            </div>
+          </div>
+          <div class="text-sm text-slate-300 lg:text-right">
+            <p>© {new Date().getFullYear()} DigiPro Outsourcing Limited</p>
+            <a
+              href="https://www.digipro-outsourcing.com"
+              class="inline-flex min-h-11 items-center whitespace-nowrap hover:text-sky-200 focus-visible:outline-white"
+            >
+              www.digipro-outsourcing.com
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
 </html>
