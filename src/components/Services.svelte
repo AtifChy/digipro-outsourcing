@@ -165,7 +165,7 @@
       {#each services as [Icon, title, copy]}
         <Accordion.Item value={title} class="flex grow flex-col not-last:border-b">
           <Accordion.Trigger
-            class="items-center gap-3 py-5 text-lg font-semibold hover:text-brand-ink hover:no-underline **:data-[slot=accordion-trigger-icon]:size-[19px] **:data-[slot=accordion-trigger-icon]:text-brand-ink sm:px-6 sm:text-xl"
+            class="items-center gap-3 py-5 text-lg font-semibold hover:text-brand-ink hover:no-underline **:data-[slot=accordion-trigger-icon]:size-4.75 **:data-[slot=accordion-trigger-icon]:text-brand-ink sm:px-6 sm:text-xl"
           >
             <Icon aria-hidden="true" size={22} strokeWidth={1.7} class="shrink-0 text-brand-ink" />
             <span class="flex-1">{title}</span>

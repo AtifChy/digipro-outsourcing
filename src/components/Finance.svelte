@@ -129,7 +129,7 @@
         <!-- Share each row's intrinsic height across tabs, even as text wraps. -->
         <Tabs.Content
           value={name}
-          class="grid grid-rows-subgrid [grid-area:1/1/-1/2] [&[hidden]]:invisible motion-safe:[&:not([hidden])_ul]:animate-reveal"
+          class="grid grid-rows-subgrid [grid-area:1/1/-1/2] [[hidden]]:invisible motion-safe:[&:not([hidden])_ul]:animate-reveal"
         >
           <ul class="grid grid-rows-subgrid divide-y divide-divider [grid-area:1/1/-1/2]">
             {#each tasks as [Icon, title, copy]}
