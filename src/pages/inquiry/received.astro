@@ -3,7 +3,6 @@ import "../../styles/global.css";
 import { Button } from "$lib/components/ui/button";
 import ArrowRight from "@lucide/svelte/icons/arrow-right";
 import ArrowUpRight from "@lucide/svelte/icons/arrow-up-right";
-import Mail from "@lucide/svelte/icons/mail";
 import Phone from "@lucide/svelte/icons/phone";
 import ShieldCheck from "@lucide/svelte/icons/shield-check";
 
@@ -28,7 +27,7 @@ import Wordmark from "../../components/Wordmark.svelte";
       </header>
 
       <main class="flex flex-1 flex-col justify-center py-10">
-        <div class="mx-auto max-w-[42rem] text-center">
+        <div class="mx-auto max-w-2xl text-center">
           <span class="inline-flex size-14 items-center justify-center rounded-full bg-aqua/15 text-aqua ring-1 ring-aqua/30">
             <InquiryCheck client:load />
           </span>
@@ -39,7 +38,7 @@ import Wordmark from "../../components/Wordmark.svelte";
             Your message has reached DigiPro Outsourcing Limited. We’ll reply by email at the
             address you gave us.
           </p>
-          <p class="mx-auto mt-5 max-w-[40rem] text-sm leading-relaxed text-slate-300">
+          <p class="mx-auto mt-5 max-w-160 text-sm leading-relaxed text-slate-300">
             <ShieldCheck
               class="mr-2 inline-block size-4.5 align-[-0.125em] text-aqua"
               aria-hidden="true"
@@ -69,25 +68,18 @@ import Wordmark from "../../components/Wordmark.svelte";
         <div class="flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
           <div>
             <h2 class="text-sm font-bold text-sky-200">Prefer to talk?</h2>
-            <div class="mt-1 flex flex-wrap gap-x-8">
+            <div class="mt-1 flex flex-col flex-wrap gap-x-8 lg:flex-row">
               <a
                 href="tel:+8801311506306"
-                class="inline-flex min-h-11 items-center gap-2.5 text-base font-semibold text-sky-200 hover:text-white focus-visible:outline-white"
+                class="inline-flex min-h-10 items-center gap-2.5 text-base font-semibold text-sky-200 hover:text-white focus-visible:outline-white"
               >
                 <Phone class="size-4.5 shrink-0" aria-hidden="true" /> +880 13 1150 6306
               </a>
               <a
                 href="tel:+8801819380455"
-                class="inline-flex min-h-11 items-center gap-2.5 text-base font-semibold text-sky-200 hover:text-white focus-visible:outline-white"
+                class="inline-flex min-h-10 items-center gap-2.5 text-base font-semibold text-sky-200 hover:text-white focus-visible:outline-white"
               >
                 <Phone class="size-4.5 shrink-0" aria-hidden="true" /> +880 18 1938 0455
-              </a>
-              <a
-                href="mailto:contact@digipro-outsourcing.com"
-                class="inline-flex min-h-11 items-center gap-2.5 text-base font-semibold break-all text-sky-200 hover:text-white focus-visible:outline-white"
-              >
-                <Mail class="size-4.5 shrink-0" aria-hidden="true" />{" "}
-                contact@digipro-outsourcing.com
               </a>
             </div>
           </div>
