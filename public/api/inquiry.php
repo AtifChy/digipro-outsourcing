@@ -83,7 +83,7 @@ try {
     $mail->CharSet = 'UTF-8';
     $mail->isHTML(false);
 
-    $mail->setFrom($smtpFrom, 'DigiPro Outsourcing Website');
+    $mail->setFrom($smtpFrom, 'DigiPro Outsourcing');
     $mail->addAddress($recipientEmail);
     $mail->addReplyTo($email, $name);
 
