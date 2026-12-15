@@ -65,22 +65,23 @@
   let activeSection = $state("home");
   let navigationTimer: ReturnType<typeof setTimeout> | undefined;
 
-  // Keep the header visible until the anchor scroll settles.
-  function keepNavVisible() {
-    clearTimeout(navigationTimer);
-    hideNav = false;
-    navigationTimer = setTimeout(() => (navigationTimer = undefined), 150);
-  }
-
+  // Keep the header visible until the anchor scroll settles. Every scroll event
+  // extends the window, so this covers smooth scrolling as well as jumps.
   function followNavLink() {
     open = false;
-    keepNavVisible();
+    startNavigation();
+  }
+
+  function startNavigation() {
+    hideNav = false;
+    clearTimeout(navigationTimer);
+    navigationTimer = setTimeout(() => (navigationTimer = undefined), 150);
   }
 
   function updateNavigation() {
     const y = Math.max(0, window.scrollY);
     scrolled = y > 8;
-    if (navigationTimer !== undefined) keepNavVisible();
+    if (navigationTimer !== undefined) startNavigation();
     else if (y < 96 || y < previousY) hideNav = false;
     else if (y > previousY) hideNav = true;
     previousY = y;
@@ -97,6 +98,25 @@
     previousY = window.scrollY;
     updateNavigation();
     window.addEventListener("scroll", updateNavigation, { passive: true });
+
+    // The received page hands off the section it was heading for; follow it
+    // here so the arrival scrolls like a nav link instead of jumping.
+    const scrollTarget = document.documentElement.dataset.scrollTarget;
+    if (scrollTarget) {
+      delete document.documentElement.dataset.scrollTarget;
+      const section = document.getElementById(scrollTarget);
+      if (section) {
+        history.replaceState(null, "", `#${scrollTarget}`);
+        startNavigation();
+        requestAnimationFrame(() => {
+          section.scrollIntoView({
+            behavior: prefersReducedMotion.current ? "auto" : "smooth",
+            block: "start",
+          });
+        });
+      }
+    }
+
     return () => {
       clearTimeout(navigationTimer);
       window.removeEventListener("scroll", updateNavigation);

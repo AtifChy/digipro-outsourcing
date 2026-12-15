@@ -4,6 +4,7 @@ import Company from "../components/Company.astro";
 import Hero from "../components/Hero.svelte";
 import PlatformMarquee from "../components/PlatformMarquee.svelte";
 import Services from "../components/Services.svelte";
+import { NAVIGATION_KEY, NAVIGATION_TTL } from "../lib/navigation";
 ---
 
 <!doctype html>
@@ -22,6 +23,24 @@ import Services from "../components/Services.svelte";
           "dark",
           matchMedia("(prefers-color-scheme: dark)").matches,
         );
+      }
+    </script>
+    <script is:inline define:vars={{ NAVIGATION_KEY, NAVIGATION_TTL }}>
+      try {
+        const pending = JSON.parse(sessionStorage.getItem(NAVIGATION_KEY) ?? "null");
+        if (
+          pending &&
+          typeof pending.target === "string" &&
+          typeof pending.at === "number" &&
+          Date.now() - pending.at < NAVIGATION_TTL &&
+          location.hash.slice(1) === pending.target
+        ) {
+          history.replaceState(null, "", location.pathname + location.search);
+          document.documentElement.dataset.scrollTarget = pending.target;
+          sessionStorage.removeItem(NAVIGATION_KEY);
+        }
+      } catch {
+        // Fall back to the browser's own fragment navigation.
       }
     </script>
     <meta name="viewport" content="width=device-width" />

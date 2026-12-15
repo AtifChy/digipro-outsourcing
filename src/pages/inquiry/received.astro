@@ -3,6 +3,7 @@ import "../../styles/global.css";
 import { Button } from "$lib/components/ui/button";
 import ArrowRight from "@lucide/svelte/icons/arrow-right";
 import ArrowUpRight from "@lucide/svelte/icons/arrow-up-right";
+import Mail from "@lucide/svelte/icons/mail";
 import Phone from "@lucide/svelte/icons/phone";
 import ShieldCheck from "@lucide/svelte/icons/shield-check";
 
@@ -55,6 +56,7 @@ import Wordmark from "../../components/Wordmark.svelte";
             </Button>
             <a
               href="/#services"
+              data-nav-target="services"
               class="inline-flex min-h-11 items-center gap-2 text-base font-semibold text-sky-200 hover:text-white focus-visible:outline-white"
             >
               Explore our services <ArrowUpRight class="size-5" aria-hidden="true" />
@@ -80,6 +82,13 @@ import Wordmark from "../../components/Wordmark.svelte";
               >
                 <Phone class="size-4.5 shrink-0" aria-hidden="true" /> +880 18 1938 0455
               </a>
+              <a
+                href="mailto:contact@digipro-outsourcing.com"
+                class="inline-flex min-h-11 items-center gap-2.5 text-base font-semibold break-all text-sky-200 hover:text-white focus-visible:outline-white"
+              >
+                <Mail class="size-4.5 shrink-0" aria-hidden="true" />{" "}
+                contact@digipro-outsourcing.com
+              </a>
             </div>
           </div>
           <div class="text-sm text-slate-300 lg:text-right">
@@ -94,5 +103,23 @@ import Wordmark from "../../components/Wordmark.svelte";
         </div>
       </footer>
     </div>
+    <script>
+      import { markSectionNavigation } from "../../lib/navigation";
+
+      for (const link of document.querySelectorAll<HTMLAnchorElement>("[data-nav-target]")) {
+        link.addEventListener("click", (event) => {
+          if (
+            event.button !== 0 ||
+            event.metaKey ||
+            event.ctrlKey ||
+            event.shiftKey ||
+            event.altKey
+          ) {
+            return;
+          }
+          markSectionNavigation(link.dataset.navTarget ?? "");
+        });
+      }
+    </script>
   </body>
 </html>
